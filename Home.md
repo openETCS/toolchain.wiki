@@ -6,6 +6,7 @@ This represents openETCS WP3a (probably soon WP7)
 * **Goal:** Language Definition and Tool Chain Development
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
 * [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes)
+* [Project Management](wiki/Project-Management)
 
 # Description of Work
 
