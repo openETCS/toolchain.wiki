@@ -7,6 +7,7 @@ This represents openETCS WP3a (probably soon WP7)
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
 * [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes)
 * [Project Management](wiki/Project-Management)
+* [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a)
 
 # Description of Work
 
