@@ -1,8 +1,42 @@
-This page is work in progress and will eventually hold information regarding project management (backlogs, etc.)
+This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
+
+# Sprint 1 (15-Aug-2012 - 28-Aug-2012)
+
+* Attendance-Information: http://doodle.com/ydtsy2icd34qe9fe
+* This Sprint will be "interrupted" by the git/scrum workshop in Munich, 8/21-8/22
+
+## Participants
+
+Name | Company | Expertise | hours
+---- | ---- | ---- | ----
+Merlin Pokam | AEbt
+Klaus-Rüdiger Hase | DB
+Stanislas Pinte | ERTMS Solutions
+Uwe Steinke | Siemens
+Norbert Schäfer | AEbt
+Alexander Stante | FhG
+Michael Jastram | FM
+
+## Backlog
+
+* Organize the work package
+ * Create and review the Workpackage charter
+ * Complete the DoW by collaborating with the WP3b leader to make sure the separation of WP3a and WP3b is clearly defined
+ * Create a proper project or contribution for the work to be done.
+* Compile a list of WP3a deliverables and their deadlines
+ * Create backlog items, based on deliverables and in collaboration with product owner
+ * Identify dependencies to other WPs
+ * Identify backlog items with no or few dependencies (to be used for subsequent sprints)
+* Precompile a list of target tools
+ * Create list of tool evaluation criteria
+ * Create the infrastructure for documenting tools (Wiki? Latex? ...?)
+ * Compile a list of target tools
+ * For each tool: evaluate against criteria
+ * A place to record incoming suggestions, etc.
 
 # Inbox
 
-A place to record incoming suggestions, etc.
+Unprocessed relevant information goes here, for now.
 
 ## Questionnaire for M3.1.2
 
