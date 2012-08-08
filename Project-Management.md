@@ -12,7 +12,7 @@ Name | Company | Expertise | hours
 Merlin Pokam | AEbt
 Klaus-Rüdiger Hase | DB
 Stanislas Pinte | ERTMS Solutions
-Uwe Steinke | Siemens
+U. S. | 
 Norbert Schäfer | AEbt
 Alexander Stante | FhG
 Michael Jastram | FM
