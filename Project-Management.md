@@ -7,16 +7,16 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Participants
 
-Name | Company | Expertise | hours
----- | ---- | ---- | ----
-Merlin Pokam | AEbt
-Klaus-Rüdiger Hase | DB
-Stanislas Pinte | ERTMS Solutions
-U. S. | 
-Norbert Schäfer | AEbt
-Alexander Stante | FhG
-M. D. |
-Michael Jastram | FM
+For now, the complete list is distributed internally.
+
+* M. P.
+* K. H.
+* S. P.
+* U. S.
+* N. S.
+* A. S.
+* M. D.
+* M. J.
 
 ## Backlog
 
