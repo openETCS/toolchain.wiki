@@ -4,10 +4,11 @@ This represents openETCS WP3a (probably soon WP7)
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
+* **Team:** The [Team](wiki/team) members and their expertise
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
-* [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes)
-* [Project Management](wiki/Project-Management)
-* [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a)
+* **Minutes:** The [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes) contain information, decisions and tasks
+* **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
+* **Communication:** Please use the wp-specific [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a)
 
 # Description of Work
 
