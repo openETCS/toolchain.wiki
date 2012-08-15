@@ -1,6 +1,6 @@
-This page is the entry point for all tool chain related information.
+This page is the entry point for all toolchain related information.
 
-This represents openETCS WP3a (probably soon WP7)
+This represents openETCS **toochain work package** (WP3a, probably soon WP7)
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
