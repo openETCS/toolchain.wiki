@@ -1,6 +1,6 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Sprint 1 (15-Aug-2012 - 28-Aug-2012)
+# Sprint 1 (16-Aug-2012 - 29-Aug-2012)
 
 * Attendance-Information: http://doodle.com/ydtsy2icd34qe9fe
 * This Sprint will be "interrupted" by the git/scrum workshop in Munich, 8/21-8/22
