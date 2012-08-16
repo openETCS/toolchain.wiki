@@ -24,6 +24,23 @@ Michael Jastram | Formal Mind | yes |20
 
 ## Backlog
 
+### B-4 Familiarize ourselves with the tool chain
+
+**Note:** Considering the available resources and the state of the project, the best use of time is to get up to speed with the tools to be used, considering that most team members have no experience with it yet.
+
+ID | Task | Owner | h
+---- | ---- | ---- | ----
+T-11 | Create a personal gitHub account.  Familiarize youself with the account | all
+T-12 | Create a Repo on your gitHub account (this will be public, so don't add anything openETCS-specific).  | all
+T-13 | Create a few wiki pages on your repo, and cross-link them. | all
+T-14 | Explore the Issue tracker by creating an issue, and closing it. | all
+T-15 | If time permits: Get involved with other WP3a team members and clone someone else's repository.  Then make a change and find a way to commit those changes to the other repo. | all
+
+# Inbox
+
+Unprocessed relevant information goes here, for now.
+
+
 ### B-1 Organize the work package
 
 ID | Task | Owner | h
@@ -48,10 +65,6 @@ T-7 | Create list of tool evaluation criteria.
 T-8 | Create and document the infrastructure for documenting tools (Wiki? Latex? ...?).
 T-9 | Compile a list of target tools.
 T-10 | For each tool: evaluate against criteria.
-
-# Inbox
-
-Unprocessed relevant information goes here, for now.
 
 ## Questionnaire for M3.1.2
 
