@@ -25,6 +25,19 @@ I | Important to review the success of the approach - Scrum takes this into acco
 D | continue to use mailing list
 I | Clarify how global decisions with respect to project execution are made.
 I | Too much redundant information - excel tables on sharepoint, project proposal, etc.
+I | No clear separation between project ecosystem and toolchain ecosystem.  Proposing to clearly separate the two, and put the project ecosystem into WP1, if possible.
+I | As we are in the process of breaking WP3 up, we must ensure that the separation is not arbitrary, but that it makes sense.  This must be communicated clearly at tomorrow's telco.
+D | Work on a first definition of "done" - too early to do this, maybe at next sprint
+I | Who is product owner?  Mr. Hase is an appropriate proxy for now, in the long run, somebody else may take on this task.
+D | Careful about promising more than has already be promised (B-2)
+D | Define people responsible for Deliverables (long term)
+I | Scrum serves us, not the other way around.  We allow tasks to be created during the sprint (and picked up), we allow tasks to be assigned to more than one person.
+D | Use sprint as a learning phase
+D | This sprint is exclusively about getting familiar with tool infrastructure.
+D | Everybody gets a simple git task
+I | Responsible for infrastructure is Jonas Helming from EclipseSourece
+T | Uwe ping an Hase für Termine morgen
+T| moregen auf AGenda: Termine
 
 ### 3-Aug-2012 Telco
 
