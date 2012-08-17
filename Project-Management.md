@@ -20,6 +20,7 @@ Alexander Stante | FhG | yes
 Michael Ditze | TWT | ?
 Jens Gerlach | FhG | ?
 Michael Jastram | Formal Mind | yes |20
+Fabien Belmonte | Alstom | no | 8
 **Total** | | **6** |
 
 ## Backlog
