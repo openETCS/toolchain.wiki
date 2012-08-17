@@ -11,8 +11,8 @@ Expertise of the participants is documented on the [Team](team) page.
 
 Name | Company | Munich | hours
 ---- | ---- | ---- | ---- 
-Merlin Pokam | AEbt | yes |28
-Norbert Schäfer | AEbt | yes | 10
+Merlin Pokam | AEbt | yes |12
+Norbert Schäfer | AEbt | yes | 4
 Klaus-Rüdiger Hase | DB | yes |
 Stanislas Pinte | ERTMS Solutions | no | 28
 Uwe Steinke | Siemens | yes |8
@@ -20,7 +20,7 @@ Alexander Stante | FhG | yes
 Michael Ditze | TWT | ?
 Jens Gerlach | FhG | ?
 Michael Jastram | Formal Mind | yes |20
-**Total** | | **6** | **94**
+**Total** | | **6** |
 
 ## Backlog
 
