@@ -41,6 +41,24 @@ T-15 | If time permits: Get involved with other WP3a team members and clone some
 
 Unprocessed relevant information goes here, for now.
 
+## From David MENTRÉ
+
+A comment of older email sent in August.
+
+[ About Sprint Backlog ]
+Le 07/08/2012 23:22, Michael Jastram a écrit :
+> Compile a list of target tools
+
+Fernando Mejia of Alstom already compiled a pretty extensive list of available formal methods and presented it at an openETCS meeting. This should be used as starting point.
+
+Moreover, I am maintaining a list of Free Software that can be used for formal verification:
+  http://gulliver.eu.org/free_software_for_formal_verification
+
+This can also be used as input.
+
+Best regards,
+david 
+
 
 ### B-1 Organize the work package
 
