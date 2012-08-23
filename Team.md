@@ -66,7 +66,11 @@ Expertise in the railway sector
 * Active member of the working group Software, which is initiated and led of the German Federal Railway Authorities (EBA) 
 * Active member of the internal working group of the EBA for the definition of functional safety goals of railway vehicles
 
-## Stanislas Pinte (ERTMS Solutions)
+## Stanislas Pinte
+
+Company | gitHub
+---- | ----
+ERTMS Solutions (ERTMS) | stanpinte
 
 I took part in designing http://www.ertmssolutions.com/ertms-formalspecs/
 I am in contact with WP2 leaders (SNCF), and already suggested to include in their study our tool ERTMSFormalSpecs (http://www.ertmssolutions.com/ertms-formalspecs/). I suggest to include ERTMSFormalSpecs.
