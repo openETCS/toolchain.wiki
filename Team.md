@@ -6,6 +6,13 @@ Company | gitHub
 ---- | ----
 Frauenhofer Gesellschaft (FhG) | astante
 
+## David Mentre
+
+Company | gitHub
+---- | ----
+MITSUBISHI ELECTRIC R&D Centre Europe (MERCE) | MERCEmentre 
+
+
 ## Jens Gerlach (Frauenhofer)
 
 ## Jochen Krause (EclipseSource)
