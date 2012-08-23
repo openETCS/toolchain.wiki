@@ -23,11 +23,13 @@ D | *Project Structure:* For now our working hypothesis is, that the WP leaders 
 D | *Sprint Leadership:* Each Sprint should have an organization that leads the sprint, and this organization should appoint the sprint master for that sprint.  The underlying idea is that obstacles often appear locally, and removing them in a foreign organization is almost impossible.
 D | *Let it grow:* The above are guidelines that we consider useful right now, but are by no means prescriptive.  We'll observe how things develop over time and will adjust, as we see fit.
 D | *Meeting in person:* We will take advantage of every opportunity to meet in person, to communicate what we've learned, both on WP as well as on project level.
-T | *Weekly Newsletters:* 
+T | *Weekly Newsletters:* To manage the information (over)flow, it was suggested to aggregate the week's activities in a weekly newsletter.  At this point, this would make sense on the project level (as activity increases, maybe also on WP-level).  This should be brought up at Friday's telco. | kh | 24-Aug-2012
 D | *Valid information sources:* All WP3 descriptions that are currently circulating will be made obsolete, as soon as the WP3 split is complete.  Once the split is complete, financial information will reside on the itea web site, and WP descriptions will reside on gitHub.
 I | *WP1 support:* bj will support us with these challenges, and we should engage him as much as possible.
 D | *Sprint commitment:* We expect commitment from individuals during the sprints of at least 50%.  Only team members who can pledge that commitment during the sprint iteration can participate.
 D | *Upcoming sprints: WP7 DoW:* The focus of the next two sprints will be the clarification and elaboration of the WP7 DoW.  Sprint 2 will focus on creating a complete DoW, while Sprint 3 will focus on validation.  At the end of Sprint 3, we will have a WP7 DoW that includes subtasks, ideally in a form that is suitable as backlog items.  Dependencies to other WPs are clarified.
+T | *GitHub access:* In order to provide read access to gitHub, we need to enable accounts one by one.  All, please sign up for gitHub (if you have not done so already) and send your login name to mj. | all | 24-Aug-2012
+T | *WP2/WP3 communication:*  According to some DoWs and documents floating around, WP2 and WP3 are completely misaligned, with discrepancies of over a year.  This has to be fixed.  It involves communicating with the WP2 leader (on vacation until end of August).  Maybe DLR can help here, too, as they are involved significantly. | mj | 14-Sep-2012
 
 ### 16-Aug-2012 Sprint Kick-Off
 
