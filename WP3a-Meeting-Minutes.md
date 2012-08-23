@@ -3,6 +3,32 @@ We will chronologically record minutes of all WP3a meetings here.  We record as 
 * **Decisions** (D)
 * **Information** (I) - everything else of interest.
 
+### 22-Aug-2012 Munich Meeting
+
+Participants:
+* Alexander Stante (as)
+* Baseliyos Jacob (bj)
+* Jonas Helming (jh)
+* Klaus-Rüdiger Hase (kh)
+* Merlin Pokam (mp)
+* Michael Jastram (mj)
+* Uwe Steinke (us)
+
+Type | Description | Owner | Deadline
+---- | ---- | ---- | ----
+I | *Impediments were:* Lack of clarity regarding the WP3 split; Several team members felt that they were not up to date, for various reasons (information hard to find, not enough time, just returned from vacation); technical issues with the tools; legal issues.
+I | *WP3 split:* WP7 was created at itea (kh).  It is definite that WP3a will become WP7, and that WP3b will become WP3.
+I | *Spreadsheets:* There are two Excel spreadsheets circulating: One regarding the finances, and one regarding the elaboration on WP tasks into subtasks.
+D | *Project Structure:* For now our working hypothesis is, that the WP leaders take on the role of product owners.  We currently don't have task leaders and we won't nominate them, unless we decide that this would be useful.
+D | *Sprint Leadership:* Each Sprint should have an organization that leads the sprint, and this organization should appoint the sprint master for that sprint.  The underlying idea is that obstacles often appear locally, and removing them in a foreign organization is almost impossible.
+D | *Let it grow:* The above are guidelines that we consider useful right now, but are by no means prescriptive.  We'll observe how things develop over time and will adjust, as we see fit.
+D | *Meeting in person:* We will take advantage of every opportunity to meet in person, to communicate what we've learned, both on WP as well as on project level.
+T | *Weekly Newsletters:* 
+D | *Valid information sources:* All WP3 descriptions that are currently circulating will be made obsolete, as soon as the WP3 split is complete.  Once the split is complete, financial information will reside on the itea web site, and WP descriptions will reside on gitHub.
+I | *WP1 support:* bj will support us with these challenges, and we should engage him as much as possible.
+D | *Sprint commitment:* We expect commitment from individuals during the sprints of at least 50%.  Only team members who can pledge that commitment during the sprint iteration can participate.
+D | *Upcoming sprints: WP7 DoW:* The focus of the next two sprints will be the clarification and elaboration of the WP7 DoW.  Sprint 2 will focus on creating a complete DoW, while Sprint 3 will focus on validation.  At the end of Sprint 3, we will have a WP7 DoW that includes subtasks, ideally in a form that is suitable as backlog items.  Dependencies to other WPs are clarified.
+
 ### 16-Aug-2012 Sprint Kick-Off
 
 Participants:
