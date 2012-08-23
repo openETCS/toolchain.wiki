@@ -30,6 +30,7 @@ D | *Sprint commitment:* We expect commitment from individuals during the sprint
 D | *Upcoming sprints: WP7 DoW:* The focus of the next two sprints will be the clarification and elaboration of the WP7 DoW.  Sprint 2 will focus on creating a complete DoW, while Sprint 3 will focus on validation.  At the end of Sprint 3, we will have a WP7 DoW that includes subtasks, ideally in a form that is suitable as backlog items.  Dependencies to other WPs are clarified.
 T | *GitHub access:* In order to provide read access to gitHub, we need to enable accounts one by one.  All, please sign up for gitHub (if you have not done so already) and send your login name to mj. | all | 24-Aug-2012
 T | *WP2/WP3 communication:*  According to some DoWs and documents floating around, WP2 and WP3 are completely misaligned, with discrepancies of over a year.  This has to be fixed.  It involves communicating with the WP2 leader (on vacation until end of August).  Maybe DLR can help here, too, as they are involved significantly. | mj | 14-Sep-2012
+I | *GitHub write access:* Write access to gitHub can only be granted after a contributor agreement is signed.  Once the contributor agreement has been signed off, it will be distributed, and hopefully nobody will have too many hurdles to sign it.
 
 ### 16-Aug-2012 Sprint Kick-Off
 
