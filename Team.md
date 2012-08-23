@@ -1,6 +1,10 @@
 This page lists all known team members and their expertise in alphabetical order (by first name):
 
-## Alexander Stante (FhG)
+## Alexander Stante
+
+Company | gitHub
+---- | ----
+Frauenhofer Gesellschaft (FhG) | astante
 
 ## Jens Gerlach (Frauenhofer)
 
@@ -34,7 +38,12 @@ Expertise in the railway sector
 
 ## Michael Ditze (TWT)
 
-## Michael Jastram (Formal Mind GmbH)
+## Michael Jastram
+
+Company | gitHub
+---- | ----
+Formal Mind GmbH (FM) | jastram
+
 
 * Project lead of the toolchain workpackage (WP3a). 
 * Project lead of the Eclipse RMF project and extensive experience with the B and Event-B formalisms, as well as the Rodin platform for Event-B (Eclipse-based open source) and ProB (open source model checker for various formalisms. 
