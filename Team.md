@@ -13,7 +13,11 @@ Company | gitHub
 MITSUBISHI ELECTRIC R&D Centre Europe (MERCE) | MERCEmentre 
 
 
-## Jens Gerlach (Frauenhofer)
+## Jens Gerlach 
+
+Company | gitHub
+---- | ----
+Frauenhofer Gesellschaft (FhG) | mottainai
 
 ## Jochen Krause (EclipseSource)
 
@@ -22,6 +26,21 @@ MITSUBISHI ELECTRIC R&D Centre Europe (MERCE) | MERCEmentre
 ## Klaus-Rüdiger Hase (Deutsche Bahn)
 
 * Project Leader of openETCS 
+
+## Marielle Petit Doche
+
+Company | gitHub
+---- | ----
+Systerel | MariellePetitDoche
+
+* I'm looking who si going to participate to the project for Systerel asap, thus new persons will be added.
+* We will produce a white paper on Rodin and pluggins for the end of September.
+
+## Matthias Kummer
+
+Company | gitHub
+---- | ----
+Swiss Railway Engineering (SRE) | mkummer
 
 ## Merlin Pokam (AEbt)
 
@@ -43,7 +62,11 @@ Expertise in the railway sector
 * Active member of the working group Software, which is initiated and led of the German Federal Railway Authorities (EBA) 
 * Active member of the internal working group of the EBA for the definition of functional safety goals of railway vehicles
 
-## Michael Ditze (TWT)
+## Michael Ditze
+
+Company | gitHub
+---- | ----
+TWT GmbH (TWT) | mditze 
 
 ## Michael Jastram
 
@@ -54,6 +77,11 @@ Formal Mind GmbH (FM) | jastram
 
 * Project lead of the toolchain workpackage (WP3a). 
 * Project lead of the Eclipse RMF project and extensive experience with the B and Event-B formalisms, as well as the Rodin platform for Event-B (Eclipse-based open source) and ProB (open source model checker for various formalisms. 
+
+## Nico Laum
+Company | gitHub
+---- | ----
+Universität Rostock (Uni Rostock) | nclmde
 
 ## Norbert Schäfer (AEbt)
 
@@ -66,6 +94,12 @@ Expertise in the railway sector
 * Active member of the working group Software, which is initiated and led of the German Federal Railway Authorities (EBA) 
 * Active member of the internal working group of the EBA for the definition of functional safety goals of railway vehicles
 
+## Silvano Dal Zilio
+
+Company | gitHub
+---- | ----
+Vertics Group (Vertics) | dalzilio
+
 ## Stanislas Pinte
 
 Company | gitHub
@@ -75,6 +109,10 @@ ERTMS Solutions (ERTMS) | stanpinte
 I took part in designing http://www.ertmssolutions.com/ertms-formalspecs/
 I am in contact with WP2 leaders (SNCF), and already suggested to include in their study our tool ERTMSFormalSpecs (http://www.ertmssolutions.com/ertms-formalspecs/). I suggest to include ERTMSFormalSpecs.
 
-## Uwe Steinke (Siemens)
+## Uwe Steinke
+
+Company | gitHub
+---- | ----
+Siemens | UweSteinkeFromSiemens
 
 We are implementing safety related software for rail systems and want to bring in the tool chain user's point of view: Requirements to the tool chain, but not develop the tool chain ourselves. 
