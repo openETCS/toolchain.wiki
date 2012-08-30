@@ -6,6 +6,12 @@ Company | gitHub
 ---- | ----
 Frauenhofer Gesellschaft (FhG) | astante
 
+## Chokri Mraidha
+
+Company | gitHub
+---- | ----
+CEA | cmraidha
+
 ## David Mentre
 
 Company | gitHub
