@@ -48,7 +48,11 @@ Company | gitHub
 ---- | ----
 Swiss Railway Engineering (SRE) | mkummer
 
-## Merlin Pokam (AEbt)
+## Merlin Pokam
+
+Company | gitHub
+---- | ----
+Angewandte Eisenbahntechnik GmbH (AEbt) | MerlinPokam
 
 Expertise in the railway sector
 * Homologation of railway vehicles in Germany and Austria
