@@ -10,6 +10,6 @@ This represents openETCS **toochain work package** (WP3a, probably soon WP7)
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
 * **Communication:** Please use the wp-specific [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a) (subscribe by sending an email to wp3a+subscribe@openetc.org)
 * **WP3a and WP3b Proposals:** [WP3 Proposal](wiki/WP3 Proposal)
-* Toolchain [Description of Work](
+* **DoW:** Toolchain [Description of Work](
 https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDescriptionOfWork.pdf?raw=true
 )
