@@ -8,7 +8,7 @@ This represents openETCS **toochain work package** (WP3a, probably soon WP7)
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
 * **Minutes:** The [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes) contain information, decisions and tasks
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
-* **Communication:** Please use the wp-specific [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a)
+* **Communication:** Please use the wp-specific [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a) (subscribe by sending an email to wp3a+subscribe@openetc.org)
 * **WP3a and WP3b Proposals:** [WP3 Proposal](wiki/WP3 Proposal)
 
 # Description of Work
