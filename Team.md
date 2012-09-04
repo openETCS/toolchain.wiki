@@ -12,6 +12,12 @@ Company | gitHub
 ---- | ----
 CEA | cmraidha
 
+## Daniel Plagge
+
+Company | gitHub
+---- | ----
+Formal Mind GmbH (FM) | 
+
 ## David Mentre
 
 Company | gitHub
