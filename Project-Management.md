@@ -1,5 +1,36 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 2 (3-Sep-2012 - 14-Sep-2012)
+
+## Participants
+
+Expertise of the participants is documented on the [Team](team) page.
+
+Name | hours
+---- | ----
+Stanislas Pinte | 40h
+Jonas Helming | 40h
+Michael Jastram | 5h
+Daniel Plagge | 5h
+
+## Backlog
+
+Goal: "Adapt and refine the DoW as we see fit, coordinating with other WPs as needed"
+
+We won't practice proper Scrum at this time - for instance, trying to perform "Daily Scrums" currently does not make much sense.  Over time, we will adapt more and more Scrum practices, as we see fit.
+
+* [DoW (generated PDF)](https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDescriptionOfWork.pdf?raw=true)
+
+## Guidelines
+
+* If you participate in this sprint, please let the group know (via this list) how much time you will spend on this iteration.
+* Please go ahead and work on the document.  At least initially, please report your activities on the mailing list.
+* Don't ask to add new content, just do it.  If thinks are unclear or you want to comment, then please write these in the margin (the way I already did).
+* Whether you participate or not, please take advantage of this sprint to explore our tools: Make a clone of the repository and use Latex to modify the document.
+* I didn't apply the Latex template from Fabien yet.  Maybe someone would like to do this?
+* It's not clear to me what the best process for contributing is for those that are not committers yet.  The ecosystem project should be able to provide us with some guidance.  Please pose such question on the ecosystem mailing list.  For now, you can use gist to submit patches.
+* I'd like to use the Friday 11:00 slot for discussion.  Please let me know if you think we should have a telco sooner than that.
+
 # Sprint 1 (16-Aug-2012 - 29-Aug-2012)
 
 * Attendance-Information: http://doodle.com/ydtsy2icd34qe9fe
