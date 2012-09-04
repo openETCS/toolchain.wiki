@@ -16,7 +16,7 @@ CEA | cmraidha
 
 Company | gitHub
 ---- | ----
-Formal Mind GmbH (FM) | 
+Formal Mind GmbH (FM) | dplagge
 
 ## David Mentre
 
