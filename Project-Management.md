@@ -8,10 +8,11 @@ Expertise of the participants is documented on the [Team](team) page.
 
 Name | hours
 ---- | ----
-Stanislas Pinte | 40h
+Daniel Plagge | 5h
 Jonas Helming | 40h
 Michael Jastram | 5h
-Daniel Plagge | 5h
+Silvano dal Zilio | ??
+Stanislas Pinte | 40h
 
 ## Backlog
 
