@@ -1,6 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Sprint 2 (3-Sep-2012 - 14-Sep-2012)
+# Not yet started: Sprint 3 (17-Sep-2012 - 28-Sep-2012)
+
+## Participants
+
+Expertise of the participants is documented on the [Team](team) page.
+
+Name | hours
+---- | ----
+Marielle Petit-Doche | 40h
+Daniel Plagge | 10h
+
+## Backlog
+
+Goal: "Validate the DoW with all stakeholders"
+
+# Ongoing: Sprint 2 (3-Sep-2012 - 14-Sep-2012)
 
 ## Participants
 
