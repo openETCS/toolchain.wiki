@@ -17,6 +17,8 @@ Goal: "Validate the DoW with all stakeholders"
 
 # Ongoing: Sprint 2 (3-Sep-2012 - 14-Sep-2012)
 
+The "owner" of this sprint is Stanislas Pinte.
+
 ## Participants
 
 Expertise of the participants is documented on the [Team](team) page.
