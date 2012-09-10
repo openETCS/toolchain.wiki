@@ -12,6 +12,12 @@ Company | gitHub
 ---- | ----
 CEA | cmraidha
 
+## Christophe Gaston
+
+Company | gitHub
+---- | ----
+CEA | ChristopheGaston
+
 ## Daniel Plagge
 
 Company | gitHub
