@@ -23,12 +23,14 @@ Expertise of the participants is documented on the [Team](team) page.
 
 Name | hours
 ---- | ----
+Chokri Mraidha | ??
 Christophe Gaston | ??
 Daniel Plagge | 5h
 Jonas Helming | 40h
 Michael Jastram | 5h
 Silvano dal Zilio | ??
 Stanislas Pinte | 40h
+Virgile Prevosto | ??
 
 ## Backlog
 
