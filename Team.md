@@ -6,6 +6,12 @@ Company | gitHub
 ---- | ----
 Frauenhofer Gesellschaft (FhG) | astante
 
+## Cecile Braunstein
+
+Company | gitHub
+---- | ----
+University of Bremen (UBremen) | 
+
 ## Chokri Mraidha
 
 Company | gitHub
@@ -30,6 +36,11 @@ Company | gitHub
 ---- | ----
 MITSUBISHI ELECTRIC R&D Centre Europe (MERCE) | MERCEmentre 
 
+
+## Jan Peleska
+
+---- | ----
+University of Bremen (UBremen) | 
 
 ## Jens Gerlach 
 
