@@ -10,7 +10,7 @@ Frauenhofer Gesellschaft (FhG) | astante
 
 Company | gitHub
 ---- | ----
-University of Bremen (UBremen) | 
+University of Bremen (UBremen) | cecilebraun 
 
 ## Chokri Mraidha
 
