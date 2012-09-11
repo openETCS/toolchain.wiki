@@ -25,9 +25,11 @@ Expertise of the participants is documented on the [Team](team) page.
 
 Name | hours
 ---- | ----
+Cecile Braunstein | ??
 Chokri Mraidha | ??
 Christophe Gaston | ??
 Daniel Plagge | 5h
+Jan Peleska | ??
 Jonas Helming | 40h
 Michael Jastram | 5h
 Silvano dal Zilio | ??
