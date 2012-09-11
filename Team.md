@@ -39,6 +39,7 @@ MITSUBISHI ELECTRIC R&D Centre Europe (MERCE) | MERCEmentre
 
 ## Jan Peleska
 
+Company | gitHub
 ---- | ----
 University of Bremen (UBremen) | 
 
