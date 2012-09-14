@@ -30,6 +30,11 @@ Company | gitHub
 ---- | ----
 Formal Mind GmbH (FM) | dplagge
 
+I have experience with model based specification formalisms like (Event-)B, Z and TLA+.
+The main focus of my work is validation of specifications by animation and model checking
+(some key words: constraint solving, LTL (linear temporal logic), SAT solving).
+I'm one of the developers of the ProB animator and model checker.
+
 ## David Mentre
 
 Company | gitHub
