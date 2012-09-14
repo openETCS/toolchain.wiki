@@ -10,6 +10,7 @@ Participants: Not recorded.
 Type | Description | Owner | Deadline
 ---- | ---- | ---- | ----
 I | **Impediment: Clear Responsibilities** It would help to have clear responsibilities during the sprints.
+I | **Communication:** It was suggested to have two online sprint meetings, rather than one.  A second meeting on Wednesday may be beneficial. WP Leadership will try to offer this, maybe not yet next week.| Daniel Plagge / Michael Jastram | 01-Oct-2012
 D | **Responsibilities:** For Sprint 3, we will assign owners to the four subtasks in the DoW | Daniel Plagge | 17-Sep-2012
 T | **Responsibilities:** Jan Pelska takes Chapter 3 | Jan Pelska | during Sprint 3
 T | **Responsibilities:** Jonas Helming takes Chapter 4 | Jonas Helming | during Sprint 3
