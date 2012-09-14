@@ -12,10 +12,10 @@ Type | Description | Owner | Deadline
 I | **Impediment: Clear Responsibilities** It would help to have clear responsibilities during the sprints.
 D | **Responsibilities:** For Sprint 3, we will assign owners to the four subtasks in the DoW | Daniel Plagge | 17-Sep-2012
 T | **Responsibilities:** Jan Pelska takes Chapter 3 | Jan Pelska | during Sprint 3
-T | Jonas Helming takes Chapter 4 | Jonas Helming | during Sprint 3
-D | We will start using the gitHub tracker to make sure we do not loose information.  Noting things directly in Latex gets too messy.
-I | Two issues were raised by Jan Pelka: (1) Eventually a decision on an operation system API / Domain Framework has to be made.  Mr. Hase noted that this already exists. (2) Certification is an issue as well.
-T | The previous two issues must be recorded. | Jan Pelska | 17-Sep-2012
+T | **Responsibilities:** Jonas Helming takes Chapter 4 | Jonas Helming | during Sprint 3
+D | **Tracker:** We will start using the gitHub tracker to make sure we do not loose information.  Noting things directly in Latex gets too messy.
+I | **Domain Framework and Certification:** Two issues were raised by Jan Pelka: (1) Eventually a decision on an operation system API / Domain Framework has to be made.  Mr. Hase noted that this already exists. (2) Certification is an issue as well.
+T | **Responsibilities:** The previous two issues must be recorded. | Jan Pelska | 17-Sep-2012
 
 ### 22-Aug-2012 Munich Meeting
 
