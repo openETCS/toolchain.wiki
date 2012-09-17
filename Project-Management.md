@@ -1,6 +1,6 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Not yet started: Sprint 3 (17-Sep-2012 - 28-Sep-2012)
+# Ongoing: Sprint 3 (17-Sep-2012 - 28-Sep-2012)
 
 ## Participants
 
@@ -22,7 +22,7 @@ Owners of the chapters of the DoW:
 
 Goal: "Validate the DoW with all stakeholders"
 
-# Ongoing: Sprint 2 (3-Sep-2012 - 14-Sep-2012)
+# Sprint 2 (3-Sep-2012 - 14-Sep-2012)
 
 The "owner" of this sprint is Stanislas Pinte.
 
