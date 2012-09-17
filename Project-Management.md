@@ -11,6 +11,11 @@ Name | hours
 Marielle Petit-Doche | 40h
 Daniel Plagge | 10h
 
+1. Core Tool Chain Analyses and Recommendations: Stanislas Pinte
+2. Supporting Tools Analyses and Recommendations: ???
+3. Define and Develop Tool Chain: Jan Pelska
+4. Develop Open Source Ecosystem: Jonas Helming
+
 ## Backlog
 
 Goal: "Validate the DoW with all stakeholders"
