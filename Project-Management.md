@@ -11,6 +11,7 @@ Name | hours
 Marielle Petit-Doche | 40h
 Daniel Plagge | 10h
 
+Owners of the chapters of the DoW:
 1. Core Tool Chain Analyses and Recommendations: Stanislas Pinte
 2. Supporting Tools Analyses and Recommendations: ???
 3. Define and Develop Tool Chain: Jan Pelska
