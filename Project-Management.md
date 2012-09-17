@@ -11,6 +11,8 @@ Name | hours
 Marielle Petit-Doche | 40h
 Daniel Plagge | 10h
 Stanislas Pinte | 40h
+Stanislas Pinte | 20h
+
 
 Owners of the chapters of the DoW:
 
