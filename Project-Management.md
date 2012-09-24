@@ -8,10 +8,11 @@ Expertise of the participants is documented on the [Team](team) page.
 
 Name | hours
 ---- | ----
-Marielle Petit-Doche | 40h
 Daniel Plagge | 10h
-Stanislas Pinte | 40h
+Hardi Hungar | 12h
 Jonas Helming | 20h
+Marielle Petit-Doche | 40h
+Stanislas Pinte | 40h
 
 
 Owners of the chapters of the DoW:
