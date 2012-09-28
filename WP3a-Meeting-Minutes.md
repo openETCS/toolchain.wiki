@@ -3,6 +3,20 @@ We will chronologically record minutes of all WP3a meetings here.  We record as 
 * **Decisions** (D)
 * **Information** (I) - everything else of interest.
 
+### 28-Sep-2012 Friday WP3a Telco
+Participants: 
+* Daniel Plagge (dp)
+* Jonas Helming (jh)
+* Jan Peleska (jp)
+* Uwe Steinke (us)
+
+Type | Description | Owner | Deadline
+---- | ---- | ---- | ----
+I | **Document format**: Jonas Helming tried to set-up a document with LyX and came to the conclusion that it is not at all as user-friendly as assumed. Thus we'll use plain LaTeX in future if no objections are raised. |
+T | **Define and develop tool chain**: Until now, not much work has been done on Section 3 of the DoW. If there won't be other work until next Tuesday (2-Oct-2012), the team from Uni Bremen will insert a proposal for a model-based approach. | Jan Peleska | 02-Oct-2012
+D | **Slow progress in DoW**: The DoW should be cleaned up (comments incorporated or moved into issues). | Daniel Plagge / Michael Jastram | Oct-05-2012
+I | **WP2**: On the WP2 meeting on Tue, 25-Sep-2012, we presented the WP3a DoW and what input do we expect from WP2 and when. In short, a first draft of the state-of-art analysis will be available at the end of October. Preliminary requirements for the formalisms will be ready end of Oct, an interim report beginning of Nov, a report in Jan-2013. A subset of the functionality to model won't be ready before Mid-Jan 2013. It became apparent that there is still need for discussion in WP2, a workshop is planned for Oct/Nov.
+
 ### 14-Sep-2012 Friday WP3a Telco
 
 Participants: Not recorded.
