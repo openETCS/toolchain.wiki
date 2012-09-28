@@ -2,6 +2,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Ongoing: Sprint 3 (17-Sep-2012 - 28-Sep-2012)
 
+This time we split the ownership of the sprint between the different sections, see below.
+
 ## Participants
 
 Expertise of the participants is documented on the [Team](team) page.
@@ -18,7 +20,7 @@ Stanislas Pinte | 40h
 Owners of the chapters of the DoW:
 
 1. Core Tool Chain Analyses and Recommendations: Stanislas Pinte
-2. Supporting Tools Analyses and Recommendations: ???
+2. Supporting Tools Analyses and Recommendations: Marielle Petit-Doche
 3. Define and Develop Tool Chain: Jan Pelska
 4. Develop Open Source Ecosystem: Jonas Helming
 
