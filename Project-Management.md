@@ -1,6 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Ongoing: Sprint 3 (17-Sep-2012 - 28-Sep-2012)
+# Ongoing: Sprint 4 (08-Oct-2012 - 19-Oct 2012)
+
+In this sprint, the task managers are responsible for achieving their sprint goals.  At this point, this is:
+
+"Distill their task description in the DoW into a 1-page section that has well defined subtasks with inputs and outputs".
+
+## Task Leaders
+
+Name | Task
+---- | ----
+Christophe Gaston | T3.1
+TBD (from Alstom) | T3.2
+Jan Peleska | T3.3
+Jonas Helming | T3.4
+
+# Sprint 3 (17-Sep-2012 - 28-Sep-2012)
 
 This time we split the ownership of the sprint between the different sections, see below.
 
