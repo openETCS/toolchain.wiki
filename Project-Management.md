@@ -1,6 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Ongoing: Sprint 4 (08-Oct-2012 - 19-Oct 2012)
+# Ongoing: Sprint 5 (22-Oct-2012 - 02-Nov-2012)
+
+Goals:
+
+* Resolve all open tracker issues
+* Solicit feedback from interfacing work packages mainly (WP2 and WP3b)
+* Straighten out the schedule (inputs, outputs, dates) and validate with other work packages.
+
+# Sprint 4 (08-Oct-2012 - 19-Oct-2012)
 
 In this sprint, the task managers are responsible for achieving their sprint goals.  At this point, this is:
 
