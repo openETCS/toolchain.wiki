@@ -2,7 +2,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Ongoing: Sprint 5 (22-Oct-2012 - 02-Nov-2012)
 
-Goals:
+## Goals
 
 * Resolve all open tracker issues
 * Solicit feedback from interfacing work packages mainly (WP2 and WP3b)
