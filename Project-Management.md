@@ -1,6 +1,18 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Ongoing: Sprint 5 (22-Oct-2012 - 02-Nov-2012)
+# Ongoing: Sprint 6 (05-Nov-2012 - 05-Nov-2012)
+
+## Goals
+
+Same as for Sprint 5
+
+## Notes
+
+In particular due to the delay from WP3b (because of the missing WP leader), we extend the review of the DoW by one sprint iteration.
+
+Also, in order to actually start working, input from WP2 is needed (which is not yet available).  Therefore, this will be a relatively quiet sprint.
+
+# Sprint 5 (22-Oct-2012 - 16-Nov-2012)
 
 ## Goals
 
@@ -8,20 +20,15 @@ This page provides an overview of the project status of the openETCS toolchain w
 * Solicit feedback from interfacing work packages mainly (WP2 and WP3b)
 * Straighten out the schedule (inputs, outputs, dates) and validate with other work packages.
 
+## Result
+
+At the end of the sprint, there were still two tracker issues open.  We got some great feedback from WP2 (WP3b did not have a leader at that point).  The schedule was straightened out, except task 1.
+
 # Sprint 4 (08-Oct-2012 - 19-Oct-2012)
 
 In this sprint, the task managers are responsible for achieving their sprint goals.  At this point, this is:
 
 "Distill their task description in the DoW into a 1-page section that has well defined subtasks with inputs and outputs".
-
-## Task Leaders
-
-Name | Task
----- | ----
-Christophe Gaston | T3.1
-TBD (from Alstom) | T3.2
-Jan Peleska | T3.3
-Jonas Helming | T3.4
 
 # Sprint 3 (17-Sep-2012 - 28-Sep-2012)
 
