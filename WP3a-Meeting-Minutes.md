@@ -3,6 +3,14 @@ We will chronologically record minutes of all WP3a meetings here.  We record as 
 * **Decisions** (D)
 * **Information** (I) - everything else of interest.
 
+### 09-Nov-2012 Friday WP3a Telco
+
+Type | Description | Owner | Deadline
+---- | ---- | ---- | ----
+I | Open issues: Marc Pantel made some suggestions for resolving them, but these are not processed yet (due to tool issues
+I | Timeline inconsistencies.  Also, what to do after 2013?
+I | A number of inputs are expected NOW, according to the DoW.  Do we have them?
+
 ### 28-Sep-2012 Friday WP3a Telco
 Participants: 
 * Daniel Plagge (dp)
