@@ -1,6 +1,12 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Ongoing: Sprint 6 (05-Nov-2012 - 05-Nov-2012)
+# Ongoing: Sprint 7 (19-Nov-2012 - 30-Nov-2012)
+
+## Goals
+
+The WP2 meeting in Paris fell into the middle of this sprint.  Therefore, the goal of this sprint is validation of the DoW with all participants and validation of the timeline.
+
+# Sprint 6 (05-Nov-2012 - 16-Nov-2012)
 
 ## Goals
 
