@@ -1,5 +1,24 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Planned: Sprint 8 (03-Dec-2012 - 14-Dec-2012)
+
+The goal of this Sprint is to start work on the actual tasks.  This work is lead by the task leaders.
+
+## Acquisition of Representative Subset of ERTMS requirements
+
+A crucial input of the prototyping is a representative subset to be formalized.  Such a subset has not yet been defined yet (even though prototyping has already started, see below).  We need to work with WP2 to create such a subset as quickly as possibly, ideally taking the prototyping work already into account.
+
+## Prototyping
+
+There are already a number of prototyping activities underway.  It is important to align these activities.  Known activities are:
+
+Contact | Formalism / Tool | Subset used | Started? | Notes
+---- | ---- | ---- | ---- | ----
+Uwe Steinke (Siemens) | Scade | Version ???, Subset-026-3, 3.5 Management of Radio Communication" | yes | Results presented at WP2 meeting, Nov. 2012
+Stan Pinte (ERTMS Solutions) | ERTMSFormalSpecs | Version ??? | yes | Roughly a third formalized 
+Cyril Cornu (All4Tec) | CORE | Version ???, Subset-026 | yes
+Marielle Petit-doche (Systerel) | Rodin/Event-B | Version ??? | no | Will combine with ProR for requirements traceability
+
 # Ongoing: Sprint 7 (19-Nov-2012 - 30-Nov-2012)
 
 ## Goals
