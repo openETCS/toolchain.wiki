@@ -15,7 +15,7 @@ There are already a number of prototyping activities underway.  It is important 
 Contact | Formalism / Tool | Subset used | Started? | Notes
 ---- | ---- | ---- | ---- | ----
 Uwe Steinke (Siemens) | Scade | Version ???, Subset-026-3, 3.5 Management of Radio Communication" | yes | Results presented at WP2 meeting, Nov. 2012
-Stan Pinte (ERTMS Solutions) | ERTMSFormalSpecs | Version ??? | yes | Roughly a third formalized 
+Stan Pinte (ERTMS Solutions) | ERTMSFormalSpecs | Version ??? | yes | Roughly a third formalized. Workshop on 17.-18. Dec.
 Cyril Cornu (All4Tec) | CORE | Version ???, Subset-026 | yes
 Marielle Petit-doche (Systerel) | Rodin/Event-B | Version ??? | no | Will combine with ProR for requirements traceability
 
