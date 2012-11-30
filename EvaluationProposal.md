@@ -17,15 +17,30 @@ The selection of model languages is a core requirement of the openETCS projects.
 ## Initial Contribution
 **Are there already models you will initially bring into the model**
 
+* Why3 model (David Mentré, Mitsubishi Electric R&D Centre)
+
 ## Legal Issues
 **Are there any legal issues? To be precise: do you own the work you want to contribute initially?**
+
+* Why3 model: no legal issue. All code is licensed under EUPL v.1.1 and owned by MERCE
 
 ## Project Leads
 **Who wants to take the lead on this?**
 
+I (David Mentré) can take the lead if nobody else want.
+
 ## Committers
 **Please send me all people, who should have initial write access, following this format:**
 
+* Michael Jastram, Formal Mind
+* Uwe Steinke, Siemens
+* Stanislas Pinte, ERTMS Solution
+* Cyril Cornu, ALL4TEC
+* Marielle Petit-Doche, Systerel
+* Matthias Gudemann, Systerel
+* David Mentré, Mitsubishi Electric R&D Centre, MERCEmentre on GitHub
+* Cecile Braunstein, Uni. Bremen
+* Johannes Feuser, Uni. Bremen
 
 The following individuals are proposed as initial committers to the project:
 
