@@ -47,6 +47,8 @@ The following individuals are proposed as initial committers to the project:
 * Committer 1, Affiliation, Committer 1 is a committer on the *** project where he has made significant contributions over many years. S/he will be contribute to the *** functionality in this new project.
 * Committer 2, Affiliation, Committer 2 has significant knowledge in the area of this project. S/he will contribute to the XXX functionality in this new project. 
 
+* David Mentre, MERCE, GitHub Account: MERCEmentre, David is an expert for th Why3 Model
+
 We welcome additional committers and contributions.
 
 ## Mentors
