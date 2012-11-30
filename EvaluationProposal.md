@@ -1,5 +1,5 @@
 ##Proposal
-The **modelevaluation** project is a proposed open source project under the toolchain Container Project (WP3a).
+The **modelevaluation (is this a good name)** project is a proposed open source project under the toolchain Container Project (WP3a).
 
 This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
 
@@ -15,9 +15,16 @@ EN50128 constraints will be investigated.
 The selection of model languages is a core requirement of the openETCS projects.
 
 ## Initial Contribution
+**Are there already models you will initially bring into the model**
+
 ## Legal Issues
+**Are there any legal issues? To be precise: do you own the work you want to contribute initially?**
+
 ## Project Leads
+**Who wants to take the lead on this?**
+
 ## Committers
+**Please send me all people, who should have initial write access, following this format:**
 
 
 The following individuals are proposed as initial committers to the project:
@@ -26,6 +33,7 @@ The following individuals are proposed as initial committers to the project:
 * Committer 2, Affiliation, Committer 2 has significant knowledge in the area of this project. S/he will contribute to the XXX functionality in this new project. 
 
 We welcome additional committers and contributions.
+
 ## Mentors
 
 The following members will mentor this project:
@@ -34,8 +42,12 @@ The following members will mentor this project:
 * Mentor 2
 
 ## Interested Parties
+**Are there anymore interested parties?**
 The following individuals, organisations, companies and projects have expressed interest in this project:
 * Somebody, Affiliation
 * Somebody else, Affiliation
 
 ## Project Scheduling
+* Milestone 1 (Apr-13): Report on the candidate languages (sample model, evaluation
+against requirements and evolution needed)
+* Milestone 2 (May-13): Report on the ﬁnal language choice(s)
