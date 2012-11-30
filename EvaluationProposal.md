@@ -1,4 +1,3 @@
-NOTE: This template can be downloaded [here](https://github.com/openETCS/ecosystem/downloads) and edited with any text editor. Please keep the wiki syntax. To check if your proposals follows the MarkDown (wiki) syntaxt, please try it on [Gist](http://gist.github.com)
 ##Proposal
 The **modelevaluation** project is a proposed open source project under the toolchain Container Project (WP3a).
 
