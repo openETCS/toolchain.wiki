@@ -37,9 +37,9 @@ We welcome additional committers and contributions.
 ## Mentors
 
 The following members will mentor this project:
-
-* Mentor 1
-* Mentor 2
+**I would propose the Klaus-Ruediger and me do mentoring for now. Anyone disagrees, or wants to it instead?**
+* Klaus-Ruediger Hase (Deutsche Bahn)
+* Jonas Helming (EclipseSource München)
 
 ## Interested Parties
 **Are there anymore interested parties?**
