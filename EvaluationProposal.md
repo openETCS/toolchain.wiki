@@ -1,13 +1,20 @@
 NOTE: This template can be downloaded [here](https://github.com/openETCS/ecosystem/downloads) and edited with any text editor. Please keep the wiki syntax. To check if your proposals follows the MarkDown (wiki) syntaxt, please try it on [Gist](http://gist.github.com)
 ##Proposal
-The **evaluation project** is a proposed open source project under the toolchain Container Project (WP3a).
+The **modelevaluation** project is a proposed open source project under the toolchain Container Project (WP3a).
 
 This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
 
-## Background
-## Scope
 ## Description
+The goal of this project is to identify the modelling languages that could ﬁt the requirements associated to the speciﬁc needs of ETCS design and railway norms. Those needs will be deﬁned by the [requirements project](https://github.com/openetcs/requirements). Depending on recommendations, several languages may be necessary to handle the diﬀerent levels of abstraction of the whole design process.  For each candidate, a small subset of the ERTMS speciﬁcation will be modelled.  The languages may have to be adapted in the process. The identiﬁcation and deﬁnition will distinguish between wide-spectrum modelling languages suitable for a wide variety of modelling domains such as UML, SysML, B, and domain-speciﬁc languages (DSL) designed and optimised for application in a speciﬁc application domain only.  For wide-spectrum languages their metamodels1  will be analysed with respect to their expressive power and resulting adequateness for designing ERTMS models. For DSL candidates the associated meta-metamodels will be analysed with respect to their capabilities to support language extensions that may become necessary for novel releases of the ERTMS speciﬁcation the in the future. Since no language is universal (i.e. able to address all aspects of design needs) the proposed approach is likely to involve several modelling languages supporting diﬀerent viewpoints and working at diﬀerent levels of abstractions. With this kind of approach, we will need to check the compatibility of the semantics of the modelling languages that address overlapping viewpoints. There are two problems here. First, when dealing with a heterogeneous speciﬁcation, we need a common semantical basis to check the compatibility of the models.  More pragmatically, when we deal with two models (expressed in a diﬀerent language) that describe the same part of the system, we need to show that they are consistent with each other. Candidate languages will be subsequently evaluated against the requirements from WP2. If a suitable language is identiﬁed, but no partner steps up to model the prototype, it will not be considered.
+
+## Scope
+The experience with the tools will be recorded, and the tools will be evaluated against the
+requirements from WP2.  In particular, the compliance of the candidate tools with respect to
+EN50128 constraints will be investigated.
+
 ## Why openETCS?
+The selection of model languages is a core requirement of the openETCS projects.
+
 ## Initial Contribution
 ## Legal Issues
 ## Project Leads
