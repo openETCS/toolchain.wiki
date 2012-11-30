@@ -33,11 +33,11 @@ I (David Mentré) can take the lead if nobody else want.
 **Please add the missing information (see below)**
 
 * Michael Jastram, Formal Mind
-* Uwe Steinke, Siemens
+* Uwe Steinke, Siemens, GitHub: UweSteinkeFromSiemens
 * Stanislas Pinte, ERTMS Solution
 * Cyril Cornu, ALL4TEC
-* Marielle Petit-Doche, Systerel
-* Matthias Gudemann, Systerel
+* Marielle Petit-Doche, Systerel, GitHub: MariellePetitDoche 
+* Matthias Gudemann, Systerel, GitHub: MGudemann
 * David Mentré, Mitsubishi Electric R&D Centre, MERCEmentre on GitHub
 * Cecile Braunstein, Uni. Bremen
 * Johannes Feuser, Uni. Bremen
