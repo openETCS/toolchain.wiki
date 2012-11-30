@@ -1,5 +1,5 @@
 ##Proposal
-The **modelevaluation (is this a good name)** project is a proposed open source project under the toolchain Container Project (WP3a).
+The **modelevaluation (is this a good name?)** project is a proposed open source project under the toolchain Container Project (WP3a).
 
 This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
 
