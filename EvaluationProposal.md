@@ -20,12 +20,14 @@ The selection of model languages is a core requirement of the openETCS projects.
 * Classical B model (Marielle Petit-Doche, Systerel)
 * Event-B model (Matthias Güdemann, Systerel)
 * Why3 model (David Mentré, Mitsubishi Electric R&D Centre)
+* [ERTMSFormalSpecs](https://github.com/stanpinte/ERTMSFormalSpecs/) model, covering already 33% of Subset-026 (Laurent Ferier, Svitlana Lukicheva, Stanislas Pinte, ERTMS Solutions). note: ERTMSFormalSpecs already lives in its own github repository, and is also the subject of an OpenETCS project proposal. 
 
 ## Legal Issues
 **Are there any legal issues? To be precise: do you own the work you want to contribute initially?**
 
 * Classical B model and Event-B model: no legal issue. New code under EUPL v.1.1 developed for the project
 * Why3 model: no legal issue. All code is licensed under EUPL v.1.1 and owned by MERCE
+* ERTMSFormalSpecs model: No issue, as full code is under EUPL v.1.1
 
 ## Project Leads
 **Who wants to take the lead on this?**
