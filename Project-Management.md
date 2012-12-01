@@ -10,19 +10,7 @@ A crucial input of the prototyping is a representative subset to be formalized. 
 
 ## Prototyping
 
-There are already a number of prototyping activities underway.  It is important to align these activities.  Known activities are:
-
-Contact | Formalism / Tool | Subset used | Started? | Notes
----- | ---- | ---- | ---- | ----
-Uwe Steinke (Siemens) | SCADE 6.3.1 | SUBSET-026-3, ISSUE : 3.3.0, 3.5 Management of Radio Communication" | yes | Results presented at WP2 meeting, Nov. 2012
-Stan Pinte (ERTMS Solutions) | [ERTMSFormalSpecs](https://github.com/stanpinte/ERTMSFormalSpecs/) | Version 0.9, Subset-026 v3.2.0 | yes | 33% of Subset-026 formalized as of november 2012. Workshop on 17.-18. Dec.
-Cyril Cornu (All4Tec) | [CORE Workstation 5.1](http://www.vitechcorp.com/products/core.shtml) | SUBSET 026 ISSUE 3.3.0 | yes
-Marielle Petit-doche and Matthias Gudermann (Systerel) | Event-B / Rodin 2.7 with ProR, ProB or AnimB and toolkit of provers (AtelierB, SAT,...) | Subset 26 v3.3.0 | yes | Will combine with ProR for requirements traceability. 
-Marielle Petit-doche and Matthias Gudermann (Systerel) | ClassicalB / AtelierB 4.0.2 | Subset 26 v3.3.0 | no |  
-David Mentré (MERCE) | [Why3 0.80](http://why3.lri.fr/) | Subset-026 v3.3.0| yes | Trying various small parts of subset-026
-Cecile Braunstein (Uni. Bremen)| SysML/EA, [RT-Tester](http://www.verified.de/en/products/rt-tester)| SUBSET-026-3, ISSUE : 3.0.0, 3.5 Management of Radio Communication" | yes 
-|Johannes Feuser (Uni. Bremen) |GOPRR (GOPPRR) meta meta model / MetaEdit+ | {Subset-026 (Issue 2.3.0)/Levels: 0, 1/ETCS Modes: NP/SB/SF/IS/TR/PT/UN/SR/FS | yes (finished) | Not all functionality modelled. To be published in Ph.D. thesis approximately February 2013 and in J. Feuser and J. Peleska, “Dependability in Open Proof Software with Hardware Virtualization – The Railway Control Systems perspective,” 2012, under revision for Special Issue of Science of Computer Programming.
-
+There are already a number of prototyping activities underway.  It is important to align these activities.  Known activities are listed at [[EvaluationProposal]]
 
 # Ongoing: Sprint 7 (19-Nov-2012 - 30-Nov-2012)
 
