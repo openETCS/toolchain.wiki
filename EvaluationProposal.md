@@ -1,6 +1,8 @@
 ##Proposal
 The **modelevaluation (is this a good name?)** project is a proposed open source project under the toolchain Container Project (WP3a).
 
+(jastram) Alternative name: **modeval** (to keep it short, e.g. when used as part of a mailing list name)
+
 This proposal is in the Project Proposal Phase (as defined in the openETCS Development Process) and is written to declare its intent and scope. We solicit additional participation and input from the openETCS community. Please send all feedback to this mailing list proposal@openetcs.com.
 
 ## Description
@@ -14,13 +16,18 @@ EN50128 constraints will be investigated.
 ## Why openETCS?
 The selection of model languages is a core requirement of the openETCS projects.
 
-## Initial Contribution
-**Are there already models you will initially bring into the model**
+## Initial Contributions
 
-* Classical B model (Marielle Petit-Doche, Systerel)
-* Event-B model (Matthias Güdemann, Systerel)
-* Why3 model (David Mentré, Mitsubishi Electric R&D Centre)
-* [ERTMSFormalSpecs](https://github.com/stanpinte/ERTMSFormalSpecs/) model, covering already 33% of Subset-026 (Laurent Ferier, Svitlana Lukicheva, Stanislas Pinte, ERTMS Solutions). note: ERTMSFormalSpecs already lives in its own github repository, and is also the subject of an OpenETCS project proposal. 
+Contact | Formalism / Tool | Subset used | Started? | Notes
+---- | ---- | ---- | ---- | ----
+Uwe Steinke (Siemens) | SCADE 6.3.1 | SUBSET-026-3, ISSUE : 3.3.0, 3.5 Management of Radio Communication" | yes | Results presented at WP2 meeting, Nov. 2012
+Stan Pinte (ERTMS Solutions) | [ERTMSFormalSpecs](https://github.com/stanpinte/ERTMSFormalSpecs/) | Version 0.9, Subset-026 v3.2.0 | yes | 33% of Subset-026 formalized as of november 2012. Workshop on 17.-18. Dec.
+Cyril Cornu (All4Tec) | [CORE Workstation 5.1](http://www.vitechcorp.com/products/core.shtml) | SUBSET 026 ISSUE 3.3.0 | yes
+Marielle Petit-doche and Matthias Gudermann (Systerel) | Event-B / Rodin 2.7 with ProR, ProB or AnimB and toolkit of provers (AtelierB, SAT,...) | Subset 26 v3.3.0 | yes | Will combine with ProR for requirements traceability. 
+Marielle Petit-doche and Matthias Gudermann (Systerel) | ClassicalB / AtelierB 4.0.2 | Subset 26 v3.3.0 | no |  
+David Mentré (MERCE) | [Why3 0.80](http://why3.lri.fr/) | Subset-026 v3.3.0| yes | Trying various small parts of subset-026
+Cecile Braunstein (Uni. Bremen)| SysML/EA, [RT-Tester](http://www.verified.de/en/products/rt-tester)| SUBSET-026-3, ISSUE : 3.0.0, 3.5 Management of Radio Communication" | yes 
+|Johannes Feuser (Uni. Bremen) |GOPRR (GOPPRR) meta meta model / MetaEdit+ | {Subset-026 (Issue 2.3.0)/Levels: 0, 1/ETCS Modes: NP/SB/SF/IS/TR/PT/UN/SR/FS | yes (finished) | Not all functionality modelled. To be published in Ph.D. thesis approximately February 2013 and in J. Feuser and J. Peleska, “Dependability in Open Proof Software with Hardware Virtualization – The Railway Control Systems perspective,” 2012, under revision for Special Issue of Science of Computer Programming.
 
 ## Legal Issues
 **Are there any legal issues? To be precise: do you own the work you want to contribute initially?**
@@ -33,7 +40,7 @@ The selection of model languages is a core requirement of the openETCS projects.
 **Who wants to take the lead on this?**
 
 I (David Mentré) can take the lead if nobody else want.
-* OK for Marielle Petit-Doche and Matthias Güdemann
+* OK for Marielle Petit-Doche, Matthias Güdemann and Michael Jastram
 
 ## Committers
 **Please add the missing information (see below)**
@@ -63,7 +70,7 @@ The following members will mentor this project:
 **I would propose the Klaus-Ruediger and me do mentoring for now. Anyone disagrees, or wants to it instead?**
 * Klaus-Ruediger Hase (Deutsche Bahn)
 * Jonas Helming (EclipseSource München)
-* Proposed: Michael Jastram 
+* Michael Jastram (Formal Mind)
 
 ## Interested Parties
 **Are there anymore interested parties?**
