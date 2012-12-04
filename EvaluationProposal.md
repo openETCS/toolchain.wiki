@@ -52,7 +52,7 @@ I (David Mentré) can take the lead if nobody else want.
 * Marielle Petit-Doche, Systerel, GitHub: MariellePetitDoche 
 * Matthias Gudemann, Systerel, GitHub: MGudemann
 * David Mentré, Mitsubishi Electric R&D Centre, MERCEmentre on GitHub
-* Cecile Braunstein, Uni. Bremen
+* Cecile Braunstein, Uni. Bremen, Github: cecilebraun
 * Johannes Feuser, Uni. Bremen
 
 The following individuals are proposed as initial committers to the project:
