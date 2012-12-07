@@ -1,6 +1,6 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Planned: Sprint 8 (03-Dec-2012 - 14-Dec-2012)
+# Sprint 8 (03-Dec-2012 - 14-Dec-2012)
 
 The goal of this Sprint is to start work on the actual tasks.  This work is lead by the task leaders.
 
@@ -12,7 +12,7 @@ A crucial input of the prototyping is a representative subset to be formalized. 
 
 There are already a number of prototyping activities underway.  It is important to align these activities.  Known activities are listed at [[EvaluationProposal]]
 
-# Ongoing: Sprint 7 (19-Nov-2012 - 30-Nov-2012)
+# Sprint 7 (19-Nov-2012 - 30-Nov-2012)
 
 ## Goals
 
