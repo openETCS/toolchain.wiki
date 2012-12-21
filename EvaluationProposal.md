@@ -13,6 +13,11 @@ The experience with the tools will be recorded, and the tools will be evaluated 
 requirements from WP2.  In particular, the compliance of the candidate tools with respect to
 EN50128 constraints will be investigated.
 
+## Reference document for the SRS subset to model
+
+Following document of WP2 defines the SRS subset to model:
+https://github.com/openETCS/requirements/tree/master/ETCS-benchmark
+
 ### Input from WP2 (Guillaume Pottier)
 
 We suggest that the 3 priority models should be: 
