@@ -13,6 +13,14 @@ The experience with the tools will be recorded, and the tools will be evaluated 
 requirements from WP2.  In particular, the compliance of the candidate tools with respect to
 EN50128 constraints will be investigated.
 
+### Input from WP2 (Guillaume Pottier)
+
+We suggest that the 3 priority models should be: 
+
+* §3.13 : Braking Curves (Stanislas, David have you decided if 3.13.4 is enough or have you a concrete proposition to do ?)
+* §4.6.2 : Transitions table (SB to SH, SB to FS, SB to IS)
+* §5.9 : Procedure On-Sight (§5.6 can be deleted)
+
 ## Why openETCS?
 The selection of model languages is a core requirement of the openETCS projects.
 
