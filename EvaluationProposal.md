@@ -42,6 +42,7 @@ David Mentré (MERCE) | [Why3 0.80](http://why3.lri.fr/) | Subset-026 v3.3.0| ye
 Cecile Braunstein (Uni. Bremen)| SysML/EA, [RT-Tester](http://www.verified.de/en/products/rt-tester)| SUBSET-026 v3.3.0, 3.5 Management of Radio Communication" | yes 
 |Johannes Feuser (Uni. Bremen) |GOPRR (GOPPRR) meta meta model / MetaEdit+ | {Subset-026 (Issue 2.3.0)/Levels: 0, 1/ETCS Modes: NP/SB/SF/IS/TR/PT/UN/SR/FS | yes (finished) | Not all functionality modelled. To be published in Ph.D. thesis approximately February 2013 and in J. Feuser and J. Peleska, “Dependability in Open Proof Software with Hardware Virtualization – The Railway Control Systems perspective,” 2012, under revision for Special Issue of Science of Computer Programming.
 Stefan Rieger (TWT) | [Uppaal](http://www.uppaal.org) | ? | no | TWT will analyze the role of real-time aspects in the system and whether/how they can be modeled (e.g., based on timed automata) to allow for automatic verification.  
+Silvano DAL ZILIO (LAAS) | [Fiacre modelling language](http://projects.laas.fr/fiacre/) |  §4.6.2 of the SRS | yes | This is a specification language akin to a timed extensions of Petri Nets that is developed in our team. This should be quite similar--in scope--to the use of Uppaal by Stefan Rieger (TWT).
 ## Legal Issues
 **Are there any legal issues? To be precise: do you own the work you want to contribute initially?**
 
