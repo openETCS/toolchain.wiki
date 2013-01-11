@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 9 (07-Jan-2013 - 18-Jan-2013)
+
+The goal of this Sprint is to prepare for the change request meeting in Munich (1/15 and 1/16), and to take actions from the result of this meeting.
+
+Further, the prototyping efforts will continue.
+
+# Sprint Break (17-Dec-2012 - 4-Jan-2013)
+
+Happy Holidays!
+
 # Sprint 8 (03-Dec-2012 - 14-Dec-2012)
 
 The goal of this Sprint is to start work on the actual tasks.  This work is lead by the task leaders.
