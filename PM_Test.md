@@ -4,6 +4,10 @@ Testbed for checking capabilities of GitHub Wiki for Project Management.
 
 Please record here your requirements that are not implicitly captured by the mock-up below.
 
+* links back to related unclosed issues
+* the ability to fold away finished tasks could be useful
+* link to task owner
+
 # Mock-up
 
 # ![Y](http://mj01.net/openetcs/yellow.png) T3.1: Identify and define the potential means of description
