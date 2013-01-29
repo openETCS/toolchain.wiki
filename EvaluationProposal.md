@@ -1,3 +1,9 @@
+
+**Important:** This proposal has been accepted.  Therefore, this page is kept for historic reasons and may be outdated.  Please find the current working information at
+
+https://github.com/openETCS/model-evaluation/wiki
+
+
 ##Proposal
 The **modelevaluation (is this a good name?)** project is a proposed open source project under the toolchain Container Project (WP3a).
 
