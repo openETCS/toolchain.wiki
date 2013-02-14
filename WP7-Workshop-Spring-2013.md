@@ -1,5 +1,3 @@
-# April 2013
-
 Already in December, we discussed organizing a WP7 workshop.  Planning of this event didn't happen until now, because the project plan was in flux, and specifically, because the coordination to the other WPs was still work in progress.  We now have a much better understanding of this, and more important, a timeline.
 
 The most important WP for us is WP2.  They will provide three versions of each deliverable: a preliminary, an intermediate and a final version. 6 preliminary deliverables have been produced, the rest are due end of February. The intermediate deliverables will be available mid and end of March.
