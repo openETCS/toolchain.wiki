@@ -32,6 +32,14 @@ The following deliverables from WP2 are now available:
  * D2.8: Set of requirements for the tools used:
  * D2.9: Set of requirements for the verification and validation process:
 
+## Weekly Activities (07-Feb-2013)
+
+* **Model Evaluation Repository: (since Dec-12):** Please visit the model-evaluation project to follow the activities.  Currently, five evaluations have artefacts in git (Classical B, Event-B, SysML, GNATprove and Why3).  Also check out the wiki for information on how to contribute.
+* **Model Description Template:** Matthias Güdemann provided a template for the model description, which should facilitate comparing models. (Example, provide Feedback)
+* **Overall Project Plan / WP coordination: (since 14-Jan):** This week, another coordination meeting took place, this time  in Cologne.  The project office is currently aggregating the information.  Expect changes to the WP7 DoW next week to reflect the new information.
+* **WP7 workshop: (time tbd):** We are currently deciding whether there will be a stand-alone WP7 workshop, or whether it will be held together with another WP (WP2 or WP3).  Expect more information and a doodle next week.
+* **Open Workshop on Formal Methods (FM) for openETCS: (time tbd):** This is NOT a WP7 event, but an even organized by the project office.  (Doodle Poll)
+* **Requirements from WP2 (D2.3):** WP2 produced a draft deliverable, that is essential for the work in WP7.  They expect feedback by next week Friday (15-Feb).  Please provide feedback using this form.
 
 # Sprint 9 (07-Jan-2013 - 18-Jan-2013)
 
