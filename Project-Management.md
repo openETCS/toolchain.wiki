@@ -4,8 +4,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 Goals: Reviewing WP2 Deliverables
 
-## Activities
-
+## Weekly Activities (14-Feb-2013)
 
 *    **Project Plan Matures:** The Project Office distributed an aggregated version of the project schedule.  The DoW has been updated to reflect this information.  Particularly important for us are the WP2 deliverables.
 *    **WP2 Schedule:** WP2 will provide three versions of each deliverable: a preliminary, an intermediate and a final version. 6 preliminary deliverables have been produced, the rest are due end of February.  The intermediate deliverables will be available mid and end of March.
