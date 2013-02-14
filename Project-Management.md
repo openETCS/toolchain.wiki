@@ -4,6 +4,18 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 Goals: Reviewing WP2 Deliverables
 
+## Activities
+
+
+*    **Project Plan Matures:** The Project Office distributed an aggregated version of the project schedule.  The DoW has been updated to reflect this information.  Particularly important for us are the WP2 deliverables.
+*    **WP2 Schedule:** WP2 will provide three versions of each deliverable: a preliminary, an intermediate and a final version. 6 preliminary deliverables have been produced, the rest are due end of February.  The intermediate deliverables will be available mid and end of March.
+*    **WP2 Deliverables:** Methodology-Report (D2.1), Report on CENELEC EN 50128 compliance (D2.2) and Requirements Synthesis (D2.6, D2.7, D2.8, D2.9)
+*    **Feedback on WP2 Deliverables:** We promised high-level feedback on the requirements by tomorrow (Friday).  You can still give feedback.  As a preliminary result, the WP7 community seems to weakly accept it.  Weaknesses exist especially in Chapters 7 and 8.  The final result will be published tomorrow.
+*    **Model Evaluation:** Please note the updates on the wiki pages  of the model evaluation: And Benchmark activities.
+*    **WP7.1 Task leadership:** Last late year, CEA withdrew as task leader for WP7.1, and Systerel took over interim leadership.  CEA is now engaged again and is actively supporting Marielle.  Considering that the task will complete in the middle of this year anyway, we decided that it does not make sense to switch task leadership again.  Therefore, Systerel will take on permanent leadership of WP7.1.
+*    **WP7 workshop:** Announced for a long time, we can finally plan a WP7 workshop.  The reason for the delay was the pending project plan.  Due to the delivery schedule of WP2, it makes sense to plan the workshop in a way, such that we can give timely feedback to the intermediate WP2 deliverables. This would suggest early April (a separate email will be send shortly).
+
+
 # Sprint 10 (21-Jan-2013 - 8-Feb-2013)
 
 The goal of this Sprint is the finalization of the overall project plan, including time line and dependencies to other WPs.
