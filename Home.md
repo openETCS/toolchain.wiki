@@ -6,8 +6,8 @@ This represents openETCS **toochain work package** (WP3a, probably soon WP7)
 * **Goal:** Language Definition and Tool Chain Development
 * **Team:** The [Team](wiki/team) members and their expertise
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
- * Task Leader 1: Marielle Petit-Doche (Core Tool Chain Analyses and Recommendations)
- * Task Leader 2: Marielle Petit-Doche (Supporting Tools Analyses and Recommendations)
+ * Task Leader 1: Marielle Petit-Doche (Primary Tool Chain Analyses and Recommendations)
+ * Task Leader 2: Marielle Petit-Doche (Secondary Tools Analyses and Recommendations)
  * Task Leader 3: Jan Peleska (Define and Develop Tool Chain)
  * Task Leader 4: Jonas Helming (Develop Open Source Ecosystem)
 * **Minutes:** The [WP3a Meeting Minutes](wiki/WP3a-Meeting-Minutes) contain information, decisions and tasks
