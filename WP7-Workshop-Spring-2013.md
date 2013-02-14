@@ -14,9 +14,10 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
 
 * Day 1 afternoon
  * Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the following)
- * Presentation of the model evaluation efforts: As we have a dozen teams, this will be restricted to 15minutes  per team sharp.  There will be plenty of breaks, as these will be needed to process all the information.
+ * Presentation of the model evaluation efforts: As we have a dozen teams, this will be restricted to 15 minutes  per team sharp.  There will be plenty of breaks, as these will be needed to process all the information.
  * The format of two half days allows us to have an evening event
 * Day 2 morning
+ * Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
  * Break up into work groups for the various deliverables.
  * There will be a session 
 * To conclude, every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables.
