@@ -4,6 +4,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 Goals: Reviewing WP2 Deliverables
 
+## Weekly Activities (21-Feb-2013)
+
+* **WP7 Workshop:** There will be a WP7 Workshop in Munich from 4/15 (afternoon) - 4/16 (morning).  This event is co-hosted with the WP1 UnConference.  If you are participating in a WP7 method evaluation, we strongly encourage you to participate.
+* **WP1 UnConference:** The UnConference provides an opportunity for method evaluators to offer trainings and to continue networking.
+* **WP2 Requirements Review Feedback:** WP2 summarized some important disagreements on the requirements deliverable and will work on resolving these.  Please participate in the discussion if you are a stakeholder.
+* **WP2 Deliverables D2.1 and D2.2 accepted:** Quite a while ago, WP2 produced the two deliverables Methodology-Report (D2.1) and Report on CENELEC EN 50128 compliance (D2.2).  We consider these deliverables as accepted as well.
+
 ## Weekly Activities (14-Feb-2013)
 
 *    **Project Plan Matures:** The Project Office distributed an aggregated version of the project schedule.  The DoW has been updated to reflect this information.  Particularly important for us are the WP2 deliverables.
