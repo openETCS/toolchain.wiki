@@ -4,10 +4,6 @@ The most important WP for us is WP2.  They will provide three versions of each d
 
 To make a WP7 meeting effective, we should organize it shortly after WP2 completes their deliverables, as we will focus on these in the workshop.  It's too late to schedule an event to focus on the preliminary deliverables.  Therefore, I propose to focus on the intermediate deliverables, which are due March 15 (D2.1, D2.2, D2.3, D2.7, D2.8, D2.9) and March 31 (D2.4, D2.5, D2.6).
 
-## TODOs
-
-* Figure out when to invite Esterel regarding Scade-Licenses
-
 ## Organization
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
