@@ -25,7 +25,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 16:30 - 16:45 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  **To confirm**
  * 16:45 - 17:00 - Break
  * 17:00 - 17:15 - System C / UPPAAL -  Stefan Rieger (TWT) -  **To confirm**
- * 17:15 - 17:30 - GNAT Prove -  David Mentré (MERCE) -  **To confirm**
+ * 17:15 - 17:30 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
  * 17:30 - 17:45 - Conclusion, logistics of evening program
  * 17:45 - 18:30 - Session with Esterel to discuss whether we qualify for the academic program.
  * 19:00 - Dinner
