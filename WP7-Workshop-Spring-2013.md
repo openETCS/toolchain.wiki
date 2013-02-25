@@ -20,8 +20,8 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 15:15 - 15:30 - GoPPr - Johannes Feuser  -  **To confirm**
  * 15:30 - 15:45 - Scade - Uwe Steinke  -  **To confirm**
  * 15:45 - 16:00 - Break
- * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche -  Confirmed
- * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann - Confirmed
+ * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche -  _Confirmed_
+ * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann - _Confirmed_
  * 16:30 - 16:45 - Petri Net / Design /CPN -  Jan Welte  -  **To confirm**
  * 16:45 - 17:00 - Break
  * 17:00 - 17:15 - System C / UPPAAL -  Stefan Rieger  -  **To confirm**
