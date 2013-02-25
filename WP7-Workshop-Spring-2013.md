@@ -12,20 +12,20 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 13:00 - 13:10 - Welcome
  * 13:10 - 13:55 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the following)
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
- * 14:00 - 14:15 - SysML/ Papyrus - Alexander Stante -  **To confirm**
- * 14:15 - 14:30 - SysML/ EA, RT-Tester -  Cécile Braunstein -  **To confirm**
- * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte -  _Confirmed_
+ * 14:00 - 14:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  **To confirm**
+ * 14:15 - 14:30 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) -  **To confirm**
+ * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
  * 14:45 - 15:00 - Break
- * 15:00 - 15:15 - Core -  Cyril Cornu -  **To confirm**
- * 15:15 - 15:30 - GoPPr - Johannes Feuser  -  **To confirm**
- * 15:30 - 15:45 - Scade - Uwe Steinke  -  **To confirm**
+ * 15:00 - 15:15 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
+ * 15:15 - 15:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
+ * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  **To confirm**
  * 15:45 - 16:00 - Break
- * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche -  _Confirmed_
- * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann - _Confirmed_
- * 16:30 - 16:45 - Petri Net / Design /CPN -  Jan Welte  -  **To confirm**
+ * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
+ * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
+ * 16:30 - 16:45 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  **To confirm**
  * 16:45 - 17:00 - Break
- * 17:00 - 17:15 - System C / UPPAAL -  Stefan Rieger  -  **To confirm**
- * 17:15 - 17:30 - GNAT Prove -  David Mentré  -  **To confirm**
+ * 17:00 - 17:15 - System C / UPPAAL -  Stefan Rieger (TWT) -  **To confirm**
+ * 17:15 - 17:30 - GNAT Prove -  David Mentré (MERCE) -  **To confirm**
  * 17:30 - 17:45 - Conclusion, logistics of evening program
  * 17:45 - 18:30 - Session with Esterel to discuss whether we qualify for the academic program.
  * 19:00 - Dinner
