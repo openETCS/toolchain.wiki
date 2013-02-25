@@ -8,7 +8,7 @@ To make a WP7 meeting effective, we should organize it shortly after WP2 complet
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
 
-* Day 1 afternoon
+* Monday 15th of April afternoon
  * 13:00 - 13:10 - Welcome
  * 13:10 - 13:55 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the following)
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
@@ -29,7 +29,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 17:30 - 17:45 - Conclusion, logistics of evening program
  * 17:45 - 18:30 - Session with Esterel to discuss whether we qualify for the academic program.
  * 19:00 - Dinner
-* Day 2 morning
+* Tuesday 16th  of April morning
  * Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
  * Break up into work groups for the various deliverables.
  * There will be a session 
