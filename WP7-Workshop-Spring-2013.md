@@ -14,7 +14,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 14:00 - 14:15 - SysML/ Papyrus - Alexander Stante -  **To confirm**
  * 14:15 - 14:30 - SysML/ EA, RT-Tester -  Cécile Braunstein -  **To confirm**
- * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte -  **To confirm**
+ * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte -  _Confirmed_
  * 14:45 - 15:00 - Break
  * 15:00 - 15:15 - Core -  Cyril Cornu -  **To confirm**
  * 15:15 - 15:30 - GoPPr - Johannes Feuser  -  **To confirm**
