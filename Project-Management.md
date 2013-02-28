@@ -4,9 +4,9 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (28-Feb-2013)
 
-* *WP7 workshop:* The workshop now stands, the various model evaluation teams are assigned to time slots (this effort is lead by Marielle).  Please make sure that you have accommodation, if you decide to attend.  DB will help with accommodation.
-* *Project Plan Matures:* The WP leaders and the Project Office are almost done with the overall project plan.  WP7 coordination with all other WPs is complete.
-* *Benchmarking Activities:* Preparation for the benchmarking has started, lead by Marielle.
+* *WP7 workshop:** The workshop now stands, the various model evaluation teams are assigned to time slots (this effort is lead by Marielle).  Please make sure that you have accommodation, if you decide to attend.  DB will help with accommodation.
+* **Project Plan Matures:** The WP leaders and the Project Office are almost done with the overall project plan.  WP7 coordination with all other WPs is complete.
+* **Benchmarking Activities:** Preparation for the benchmarking has started, lead by Marielle.
 
 # Sprint 11 (11-Jan-2013 - 22-Feb-2013)
 
