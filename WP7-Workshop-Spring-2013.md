@@ -18,7 +18,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 14:45 - 15:00 - Break
  * 15:00 - 15:15 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
  * 15:15 - 15:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
- * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  **To confirm**
+ * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
  * 15:45 - 16:00 - Break
  * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
  * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
