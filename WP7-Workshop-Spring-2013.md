@@ -16,7 +16,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 14:15 - 14:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
  * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
  * 14:45 - 15:00 - Break
- * 15:00 - 15:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  **To confirm** 
+ * 15:00 - 15:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
  * 15:15 - 15:30 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
  * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
  * 15:45 - 16:00 - Break
