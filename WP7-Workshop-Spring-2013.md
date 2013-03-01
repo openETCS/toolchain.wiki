@@ -12,12 +12,12 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 13:00 - 13:10 - Welcome
  * 13:10 - 13:55 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the following)
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
- * 14:00 - 14:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  **To confirm**
- * 14:15 - 14:30 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_
+ * 14:00 - 14:15 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
+ * 14:15 - 14:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
  * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
  * 14:45 - 15:00 - Break
- * 15:00 - 15:15 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
- * 15:15 - 15:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
+ * 15:00 - 15:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  **To confirm** 
+ * 15:15 - 15:30 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
  * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
  * 15:45 - 16:00 - Break
  * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
