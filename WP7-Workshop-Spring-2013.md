@@ -9,25 +9,25 @@ To make a WP7 meeting effective, we should organize it shortly after WP2 complet
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
 
 * Monday 15th of April afternoon
- * 13:00 - 13:10 - Welcome
- * 13:10 - 13:55 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the following)
+ * 13:00 - 13:15 - Welcome
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
- * 14:00 - 14:15 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
- * 14:15 - 14:30 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
- * 14:30 - 14:45 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
- * 14:45 - 15:00 - Break
- * 15:00 - 15:15 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
- * 15:15 - 15:30 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
- * 15:30 - 15:45 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
- * 15:45 - 16:00 - Break
- * 16:00 - 16:15 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
- * 16:15 - 16:30 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
- * 16:30 - 16:45 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  **To confirm**
- * 16:45 - 17:00 - Break
- * 17:00 - 17:15 - System C / UPPAAL -  Stefan Rieger (TWT) -  _Confirmed_
- * 17:15 - 17:30 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
- * 17:30 - 17:45 - Conclusion, logistics of evening program
- * 17:45 - 18:30 - Session with Esterel to discuss whether we qualify for the academic program.
+ * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
+ * 13:30 - 13:45 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
+ * 13:45 - 14:00 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
+ * 14:00 - 14:15 - Break
+ * 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
+ * 14:45 - 15:00 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
+ * 15:00 - 15:15 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
+ * 15:15 - 15:30 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
+ * 15:30 - 15:45 - Break
+ * 15:45 - 16:00 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
+ * 16:00 - 16:15 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
+ * 16:15 - 16:30 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  **To confirm**
+ * 16:30 - 16:45 - Break
+ * 16:45 - 17:00 - System C / UPPAAL -  Stefan Rieger (TWT) -  _Confirmed_
+ * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
+ * 17:15 - 17:30 - Conclusion, logistics of evening program
+ * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
  * 19:00 - Dinner
 * Tuesday 16th  of April morning
  * Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
