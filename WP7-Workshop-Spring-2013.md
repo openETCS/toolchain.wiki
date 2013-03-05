@@ -22,7 +22,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 15:30 - 15:45 - Break
  * 15:45 - 16:00 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
  * 16:00 - 16:15 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
- * 16:15 - 16:30 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  **To confirm**
+ * 16:15 - 16:30 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  _Confirmed_
  * 16:30 - 16:45 - Break
  * 16:45 - 17:00 - System C / UPPAAL -  Stefan Rieger (TWT) -  _Confirmed_
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
