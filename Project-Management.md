@@ -2,6 +2,20 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 12 (25-Feb-2013 - 08-Mar-2013)
 
+## Weekly Activities (07-Mar-2013)
+
+* **WP2 Deliverables:** There are preliminary versions of WP2 deliverables available.  The intermediate versions are due mid March.  The aim is to launch a discussion of the contents of these documents.  To do so, please respond to the messages that were sent by Mariellle, Sylvain and Guillaume. The deliverables are:
+
+ * D2.3 (Definition of the overall process for the formal description of ETCS and the rail system it works in)
+ * D2.4 (Definition of the methods used to perform the formal description)
+ * D2.5 (Methods and tools benchmarking methodology)
+
+* **QA Plan:** An intermediate version of the QA plan is available.  Feedback is requested by Rico by March 18.
+* **Eclipse Platform Evaluation Propsal:**  The Proposal got accepted.
+* **Governement Proposal:** There is a new Proposal by Bernd Hekele (DB)
+* **API Requirements:** Pierre-Francois Jauquet distributed a preliminary API Requirements documents.  As of this writing, it was only distributed via email.
+* **Paris Workshop March 11-13:** There will be a workshop on "requirements on API" and "safety strategy" in Paris.  For WP7, Marielle will attend.  If you have questions or would like to attend, please coordinate with Marielle.  The program is  confirmed (apart from a few minor issues).
+
 ## Weekly Activities (28-Feb-2013)
 
 * **WP7 workshop:** The workshop now stands, the various model evaluation teams are assigned to time slots (this effort is lead by Marielle).  Please make sure that you have accommodation, if you decide to attend.  DB will help with accommodation.
