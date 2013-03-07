@@ -5,11 +5,9 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (07-Mar-2013)
 
 * **WP2 Deliverables:** There are preliminary versions of WP2 deliverables available.  The intermediate versions are due mid March.  The aim is to launch a discussion of the contents of these documents.  To do so, please respond to the messages that were sent by Mariellle, Sylvain and Guillaume. The deliverables are:
-
  * D2.3 (Definition of the overall process for the formal description of ETCS and the rail system it works in)
  * D2.4 (Definition of the methods used to perform the formal description)
  * D2.5 (Methods and tools benchmarking methodology)
-
 * **QA Plan:** An intermediate version of the QA plan is available.  Feedback is requested by Rico by March 18.
 * **Eclipse Platform Evaluation Propsal:**  The Proposal got accepted.
 * **Governement Proposal:** There is a new Proposal by Bernd Hekele (DB)
