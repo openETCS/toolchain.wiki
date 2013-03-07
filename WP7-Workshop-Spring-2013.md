@@ -12,7 +12,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 13:00 - 13:15 - Welcome
  *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
- * 13:30 - 13:45 - GoPPr - Johannes Feuser (Uni Bremen) -  **To confirm**
+ * 13:30 - 13:45 - GoPPr - Jan Peleska (Uni Bremen) -  _Confirmed_
  * 13:45 - 14:00 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
  * 14:00 - 14:15 - Break
  * 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
