@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 13 (11-Mar-2013 - 22-Mar-2013)
+
+## Weekly Activities (14-Mar-2013)
+
+*    **Paris Workshop:** This week was dominated by the paris workshop, results are being disseminated.  There were few other activities this week.
+*    **Userstories:** The userstories have been published (Sharepoint).
+*    **Glossary/Terminology:** WP2 (Jan Welte) distributed via email a first catalogue of word from the English and German FPP, which will serve as the starting point for a glossary.
+*    **New deliverables from WP2:** There were some announcements on WP2 deliverables.  Next week, I'll create a summary of the updated deliverables that are relevant for WP2.
+
 # Sprint 12 (25-Feb-2013 - 08-Mar-2013)
 
 ## Weekly Activities (07-Mar-2013)
