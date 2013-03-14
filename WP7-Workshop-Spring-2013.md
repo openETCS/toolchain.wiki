@@ -30,10 +30,17 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
  * 19:00 - Dinner
 * Tuesday 16th  of April morning
- * Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
- * Break up into work groups for the various deliverables.
- * There will be a session 
-* To conclude, every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables.
+ * 9:00 - 9:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
+ * 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
+ * 10:15 - 10:30 - Break
+ * 10:30 - 12:00 -  Open session on works around SysML **- time slot and program to confirm -**
+  * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
+  * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
+  * SysML and Event-B (Rodin) - Systerel
+  * ....
+ * 12:00 - 13:00 - Lunch
+
+ * 16:30 - 17:00 - Conclusion
 
 Due to the strong overlap with of topics with WP2, we're currently discussing whether it makes sense to have a joint WP2-WP7 event.  However, whether we will do this or not does not change much what has been said so far.
 
