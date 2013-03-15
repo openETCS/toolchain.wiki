@@ -34,12 +34,12 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
  * 10:15 - 10:30 - Break
  * 10:30 - 12:00 -  Open session on works around SysML **- time slot and program to confirm -**
-   ** Quick introduction to SysML -** who ?**
-   ** Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D
-   ** SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
-   ** SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
-   ** SysML and Event-B (Rodin) - Systerel
-   ** ....
+    * Quick introduction to SysML -** who ?**
+    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D
+    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
+    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
+    * SysML and Event-B (Rodin) - Systerel
+    * ....
  * 12:00 - 13:00 - Lunch
 
  * 16:30 - 17:00 - Conclusion
