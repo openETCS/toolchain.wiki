@@ -8,41 +8,41 @@ To make a WP7 meeting effective, we should organize it shortly after WP2 complet
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
 
-* Monday 15th of April afternoon
- * 13:00 - 13:15 - Welcome
- *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
+## Monday 15th of April afternoon
+* 13:00 - 13:15 - Welcome
+*  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
  * 13:30 - 13:45 - GoPPr - Jan Peleska (Uni Bremen) -  _Confirmed_
  * 13:45 - 14:00 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
- * 14:00 - 14:15 - Break
- * 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
+* 14:00 - 14:15 - Break
+* 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
  * 14:45 - 15:00 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
  * 15:00 - 15:15 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
  * 15:15 - 15:30 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
- * 15:30 - 15:45 - Break
+* 15:30 - 15:45 - Break
  * 15:45 - 16:00 - Classical B / Atelier B -  Marielle Petit-Doche (Systerel) -  _Confirmed_
  * 16:00 - 16:15 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
  * 16:15 - 16:30 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  _Confirmed_
- * 16:30 - 16:45 - Break
+* 16:30 - 16:45 - Break
  * 16:45 - 17:00 - System C / UPPAAL -  Stefan Rieger (TWT) -  _Confirmed_
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
- * 17:15 - 17:30 - Conclusion, logistics of evening program
- * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
- * 19:00 - Dinner
-* Tuesday 16th  of April morning
- * 9:00 - 9:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
- * 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
- * 10:15 - 10:30 - Break
- * 10:30 - 12:00 -  Open session on works around SysML **- time slot and program to confirm -**
+* 17:15 - 17:30 - Conclusion, logistics of evening program
+* 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
+* 19:00 - Dinner
+## Tuesday 16th  of April morning
+* 9:00 - 9:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
+* 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
+* 10:15 - 10:30 - Break
+* 10:30 - 12:00 -  Open session on works around SysML **- time slot and program to confirm -**
     * Quick introduction to SysML -** who ?**
     * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D
     * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
     * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
     * SysML and Event-B (Rodin) - Systerel
     * ....
- * 12:00 - 13:00 - Lunch
+* 12:00 - 13:00 - Lunch
 
- * 16:30 - 17:00 - Conclusion
+* 16:30 - 17:00 - Conclusion
 
 Due to the strong overlap with of topics with WP2, we're currently discussing whether it makes sense to have a joint WP2-WP7 event.  However, whether we will do this or not does not change much what has been said so far.
 
