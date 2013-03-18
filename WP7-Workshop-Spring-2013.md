@@ -1,8 +1,6 @@
-Already in December, we discussed organizing a WP7 workshop.  Planning of this event didn't happen until now, because the project plan was in flux, and specifically, because the coordination to the other WPs was still work in progress.  We now have a much better understanding of this, and more important, a timeline.
+The openETCS Workpackage 7 will hold a workshop from April 15, 13:00 to April 16, 12:00.  The activities on April 15 are open to the public, the ones on April 16 are not.
 
-The most important WP for us is WP2.  They will provide three versions of each deliverable: a preliminary, an intermediate and a final version. 6 preliminary deliverables have been produced, the rest are due end of February. The intermediate deliverables will be available mid and end of March.
-
-To make a WP7 meeting effective, we should organize it shortly after WP2 completes their deliverables, as we will focus on these in the workshop.  It's too late to schedule an event to focus on the preliminary deliverables.  Therefore, I propose to focus on the intermediate deliverables, which are due March 15 (D2.1, D2.2, D2.3, D2.7, D2.8, D2.9) and March 31 (D2.4, D2.5, D2.6).
+There will be additional WP1 activities (UnConference), starting on April 16.
 
 ## Organization
 
@@ -28,7 +26,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
 * 17:15 - 17:30 - Conclusion, logistics of evening program
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
-* 19:00 - Dinner
+* 19:00 - Dinner, drinks and networking, on site, probably provided by DB (tbd)
 
 ## Tuesday 16th  of April morning
 * WP7 orgnaization session :
@@ -46,8 +44,18 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
 * WP7 Task 2 organization session : How to organize the benchmark and choice of secondary tools ?
 * 16:30 - 17:00 - Conclusion
 
-Due to the strong overlap with of topics with WP2, we're currently discussing whether it makes sense to have a joint WP2-WP7 event.  However, whether we will do this or not does not change much what has been said so far.
-
 ## Schedule and Location
 
-Besides finding a time early April, we could schedule this event in parallel to or after the Un-Conference and Training in Munich (4/15 - 4/17).  Provided, of course, that DB could accommodate this event.  Considering that a fair is taking place in Munich at this time does complicate things as well.  Discussing possible time slots and locations will be topic of tomorrow's telco.
+The event is hosted by DB and takes place at:
+`Room B001
+Völckerstr. 5
+80939 München
+GERMANY`
+
+# Background
+
+Already in December, we discussed organizing a WP7 workshop.  Planning of this event didn't happen until now, because the project plan was in flux, and specifically, because the coordination to the other WPs was still work in progress.  We now have a much better understanding of this, and more important, a timeline.
+
+The most important WP for us is WP2.  They will provide three versions of each deliverable: a preliminary, an intermediate and a final version. 6 preliminary deliverables have been produced, the rest are due end of February. The intermediate deliverables will be available mid and end of March.
+
+To make a WP7 meeting effective, we should organize it shortly after WP2 completes their deliverables, as we will focus on these in the workshop.  It's too late to schedule an event to focus on the preliminary deliverables.  Therefore, I propose to focus on the intermediate deliverables, which are due March 15 (D2.1, D2.2, D2.3, D2.7, D2.8, D2.9) and March 31 (D2.4, D2.5, D2.6).
