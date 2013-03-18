@@ -3,7 +3,7 @@ This page is the entry point for all toolchain related information.
 This represents openETCS **toochain work package** (WP3a, probably soon WP7)
 
 # Work Package Summary
-* ** Upcoming Event:** [WP7 Workshop April 15/16](wiki/WP7-Workshop-Spring-2013)
+* **Upcoming Event:** [WP7 Workshop April 15/16](wiki/WP7-Workshop-Spring-2013)
 * **Goal:** Language Definition and Tool Chain Development
 * **Team:** The [Team](wiki/team) members and their expertise
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
