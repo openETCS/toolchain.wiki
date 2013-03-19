@@ -2,6 +2,24 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 13 (11-Mar-2013 - 22-Mar-2013)
 
+## Status Deliverables
+
+In March, a number of WP2 deliverables are due.  The deliverables can be found in the [WP2 repository](https://github.com/openETCS/requirements/).
+
+Note that technically, three intermediate deliverables are delayed, and three intermediate deliverables will be revised once more.  This is no big deal. We now expect all deliverables end of March.
+
+ID | Description | Due | Status
+---- | ---- | ---- | ----
+D2.1b | Report on existing methodologies | 15-Mar-2013 | delayed (preliminary version delivered)
+D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-Mar-2013 | delayed (preliminary version delivered)
+D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 15-Mar-2013 | delayed (preliminary version delivered)
+D2.7b | intermediate Set of requirements for API | 15-Mar-2013 | delivered (but intermediate revision in work)
+D2.8b | Set of requirements for the tools used | 15-Mar-2013 | delivered (but intermediate revision in work)
+D2.9b | Set of requirements for the tools used | 15-Mar-2013 | delivered but (intermediate revision in work)
+D2.4b | Definition of the methods used to perform the formal description | 31-Mar-2013 | not yet due (preliminary version delivered)
+D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  not yet due (preliminary version delivered)
+D2.6b | Set of requirements for the model used and the modeling process:| 31-Mar-2013 |  not yet due (preliminary version delivered)
+
 ## Weekly Activities (14-Mar-2013)
 
 *    **Paris Workshop:** This week was dominated by the paris workshop, results are being disseminated.  There were few other activities this week.
