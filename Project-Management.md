@@ -8,15 +8,15 @@ In March, a number of WP2 deliverables are due.  The deliverables can be found i
 
 Note that technically, three intermediate deliverables are delayed, and three intermediate deliverables will be revised once more.  This is no big deal. We now expect all deliverables end of March.
 
-ID | Description | Due | Status
----- | ---- | ---- | ----
-D2.1b | Report on existing methodologies | 15-Mar-2013 | delayed (preliminary version delivered)
-D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-Mar-2013 | delayed (preliminary version delivered)
-D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 15-Mar-2013 | delayed (preliminary version delivered)
-D2.7b | intermediate Set of requirements for API | 15-Mar-2013 | delivered (but intermediate revision in work)
-D2.8b | Set of requirements for the tools used | 15-Mar-2013 | delivered (but intermediate revision in work)
-D2.9b | Set of requirements for the tools used | 15-Mar-2013 | delivered but (intermediate revision in work)
-D2.4b | Definition of the methods used to perform the formal description | 31-Mar-2013 | not yet due (preliminary version delivered)
+ID | Description | Due | Status | Notes
+---- | ---- | ---- | ---- | ----
+D2.1b | Report on existing methodologies | 15-Mar-2013 | delayed (preliminary version delivered) | Waiting for Silvain on whether the current version is the intermediate version.
+D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-Mar-2013 | delayed (preliminary version delivered) | intermediate version expected any day now. 
+D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-Mar-2013 |  not yet due (preliminary version delivered)
+D2.7b | Intermediate Set of requirements for API | 15-Mar-2013 | delayed (but intermediate revision in work) | Wrong due date? May be March 31
+D2.8b | Set of requirements for the tools used | 15-Mar-2013 | delayed (but intermediate revision in work) | Wrong due date? May be March 31
+D2.9b | Set of requirements for the tools used | 15-Mar-2013 | delayed but (intermediate revision in work) | Wrong due date? May be March 31
+D2.4b | Definition of the methods used to perform the formal description | 31-Mar-2013 | not yet due (preliminary version delivered) | According to Sylvain, it's due mid April
 D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  not yet due (preliminary version delivered)
 D2.6b | Set of requirements for the model used and the modeling process:| 31-Mar-2013 |  not yet due (preliminary version delivered)
 
