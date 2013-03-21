@@ -10,15 +10,15 @@ Note that technically, three intermediate deliverables are delayed, and three in
 
 ID | Description | Due | Status | Notes
 ---- | ---- | ---- | ---- | ----
-D2.1b | Report on existing methodologies | 15-Mar-2013 | delayed (preliminary version delivered) | Waiting for Silvain on whether the current version is the intermediate version.
+D2.1b | Report on existing methodologies | 15-Mar-2013 | delivered | This is almost the final version, which will provide informations on the interviews. It should not alter the summaries on the methods.
 D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-Mar-2013 | delayed (preliminary version delivered) | intermediate version expected any day now. 
-D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-Mar-2013 |  not yet due (preliminary version delivered)
-D2.7b | Intermediate Set of requirements for API | 15-Mar-2013 | delayed (but intermediate revision in work) | Wrong due date? May be March 31
-D2.8b | Set of requirements for the tools used | 15-Mar-2013 | delayed (but intermediate revision in work) | Wrong due date? May be March 31
-D2.9b | Set of requirements for the tools used | 15-Mar-2013 | delayed but (intermediate revision in work) | Wrong due date? May be March 31
-D2.4b | Definition of the methods used to perform the formal description | 31-Mar-2013 | not yet due (preliminary version delivered) | According to Sylvain, it's due mid April
-D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  not yet due (preliminary version delivered)
-D2.6b | Set of requirements for the model used and the modeling process:| 31-Mar-2013 |  not yet due (preliminary version delivered)
+D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-Mar-2013 |  not yet due
+D2.4b | Definition of the methods used to perform the formal description | 31-Mar-2013 | not yet due | According to Sylvain, it's due mid April; Marielle: "I think it is better to wait the results of WP7 Task1 to write this document, thus my proposal was to postpone its date. For the moment nothing is clearly decided."
+D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered
+D2.6b | Set of requirements for the model used and the modeling process:| 31-Mar-2013 |  not yet due
+D2.7b | Intermediate Set of requirements for API | 31-Mar-2013 | not yet due 
+D2.8b | Set of requirements for the tools used | 31-Mar-2013 | not yet due 
+D2.9b | Set of requirements for the tools used | 31-Mar-2013 | not yet due 
 
 ## Weekly Activities (14-Mar-2013)
 
