@@ -2,6 +2,14 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 13 (11-Mar-2013 - 22-Mar-2013)
 
+## Weekly Activities (21-Mar-2013)
+
+
+*    **Toolchain repository is now public:** As decided by the PMB
+*    **Status of WP2 Deliverables:** All intermediate deliverables will be available end of March, the precise status is, documented here.
+*    **Use of a semi-formal model:** One result of the safety-meeting in Paris was the there will be a semi-formal model as an intermediate to the final model.
+*    **QA document:** A revised version of the QA document is available.  As this affects our work (even though it is not a direct input), we have to make sure it fits our needs.
+
 ## Status Deliverables
 
 In March, a number of WP2 deliverables are due.  The deliverables can be found in the [WP2 repository](https://github.com/openETCS/requirements/).
