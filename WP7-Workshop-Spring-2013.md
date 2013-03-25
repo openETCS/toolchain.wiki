@@ -2,6 +2,8 @@ The openETCS Workpackage 7 will hold a workshop from April 15, 13:00 to April 16
 
 There will be additional WP1 activities (UnConference), starting on April 16.
 
+You can sign up to both, the WP7 workshop and the UnConference, in [this doodle](http://www.doodle.com/duch76cu24guu3e5)
+
 ## Organization
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
