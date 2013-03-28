@@ -1,9 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 14 (25-Mar-2013 - 05-Apr-2013)
+
+## Weekly Activities (28-Mar-2013)
+*    **QA Document:** Work on the QA document document continued.
+*    *Safety Strategy Minutes:** The Minutes of the Paris meeting have been published.  The minutes are complemented by a figure provided by Mr. Jauquet (attached).  It has been planned to incorporate the figure into the minutes.  The results from the meeting will be used to revise the WP2 deliverables.
+*    **Status Deliverables WP2:** Three documents that are relevant for WP7 have been delivered.  Note that the requirements repository is private.  Therefore, the links will only work if you are logged into gitHub and if you have read access to the repository.
+ *        **D2.1b Report on existing methodologies:** This is almost the final version, which will provide informations on the interviews. It should not alter the summaries on the methods.
+ *        **D2.2b Set of requirements to be fulfilled according to CENELEC standards:** The current version states "preliminary" in the document, even though it should be intermediate.
+ *       **D2.5b Methods and tools benchmarking methodology:** This deliverable is already the final deliverable, ahead of time.  Thanks!
+*    **WP7 Workshop, Day 1:** The agenda of the workshop on April 15th is now complete.  The activities on the 15th are open to the public, so please spread the word (the link provided is public, too).  Please make sure that your attendance status in the Doodle is correct.
+*    **WP7 Workshop, Day 2:** The WP7 activities on the second day are coordinated by Marielle and also documented on the workshop page.
+*    **WP1 UnConference:** The activities for the UnConference are coordinated by Mr. Jacob and Dr. Hase and are currently documented in the doodle. (check the comments).  One definite activity is the 1-day ERTMSFormalSpecs training on the 17th (please update the doodle if you plan to attend).
+
 # Sprint 13 (11-Mar-2013 - 22-Mar-2013)
 
 ## Weekly Activities (21-Mar-2013)
-
 
 *    **Toolchain repository is now public:** As decided by the PMB
 *    **Status of WP2 Deliverables:** All intermediate deliverables will be available end of March, the precise status is, documented here.
