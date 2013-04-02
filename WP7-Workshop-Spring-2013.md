@@ -28,7 +28,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
 * 17:15 - 17:30 - Conclusion, logistics of evening program
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
-* 19:00 - Dinner, drinks and networking, on site, probably provided by DB (tbd)
+* 19:00 - Dinner, drinks and networking, on site, probably provided by DB  **To confirm **
 
 ## Tuesday 16th  of April morning
 * WP7 orgnaization session :
@@ -43,7 +43,7 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
     * SysML and Event-B (Rodin) - Systerel
     * ....
 * 12:00 - 13:00 - Lunch
-* WP7 Task 2 organization session : How to organize the benchmark and choice of secondary tools ?
+* Session on formal methods ?
 * 16:30 - 17:00 - Conclusion
 
 ## Schedule and Location
