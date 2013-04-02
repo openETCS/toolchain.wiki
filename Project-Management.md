@@ -2,6 +2,24 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 14 (25-Mar-2013 - 05-Apr-2013)
 
+## Status Deliverables
+
+As of April, all updated deliverables should be available.  The deliverables can be found in the [WP2 repository](https://github.com/openETCS/requirements/).
+
+Note that technically, three intermediate deliverables are delayed, and three intermediate deliverables will be revised once more.  This is no big deal. We now expect all deliverables end of March.
+
+ID | Description | Due | Status | Notes
+---- | ---- | ---- | ---- | ----
+D2.1b | Report on existing methodologies | 15-Mar-2013 | delivered | This is almost the final version, which will provide informations on the interviews. It should not alter the summaries on the methods.
+D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-Mar-2013 | delivered | The current version states "preliminary" in the document, even though it should be intermediate.
+D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-Mar-2013 |  overdue(?)
+D2.4b | Definition of the methods used to perform the formal description | 15-Apr-2013 | not yet due | According to Sylvain, it's due mid April; Marielle: "I think it is better to wait the results of WP7 Task1 to write this document, thus my proposal was to postpone its date. For the moment nothing is clearly decided."
+D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered | This deliverable is also the **final** deliverable.
+D2.6b | Set of requirements for the model used and the modeling process:| 31-Mar-2013 |  overdue (?)
+D2.7b | Intermediate Set of requirements for API | 31-Mar-2013 |  overdue (?)
+D2.8b | Set of requirements for the tools used | 31-Mar-2013 |  overdue (?)
+D2.9b | Set of requirements for the tools used | 31-Mar-2013 |  overdue (?)
+
 ## Weekly Activities (28-Mar-2013)
 *    **QA Document:** Work on the QA document document continued.
 *    *Safety Strategy Minutes:** The Minutes of the Paris meeting have been published.  The minutes are complemented by a figure provided by Mr. Jauquet (attached).  It has been planned to incorporate the figure into the minutes.  The results from the meeting will be used to revise the WP2 deliverables.
