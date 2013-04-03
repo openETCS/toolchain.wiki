@@ -11,10 +11,10 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
 ## Schedule and Location
 
 The event is hosted by DB and takes place at:
-`Room B001
-Völckerstr. 5
+
+DB Netz, Room B001,
+Völckerstr. 5,
 80939 München
-GERMANY`
 
 ## Monday 15th of April afternoon
 * 13:00 - 13:15 - Welcome
