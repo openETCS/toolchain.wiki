@@ -8,6 +8,14 @@ You can sign up to both, the WP7 workshop and the UnConference, in [this doodle]
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
 
+## Schedule and Location
+
+The event is hosted by DB and takes place at:
+`Room B001
+Völckerstr. 5
+80939 München
+GERMANY`
+
 ## Monday 15th of April afternoon
 * 13:00 - 13:15 - Welcome
 *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
@@ -46,13 +54,6 @@ We have limited time, so it is crucial to have clear goals for the workshops.  M
 * Session on formal methods ?
 * 16:30 - 17:00 - Conclusion
 
-## Schedule and Location
-
-The event is hosted by DB and takes place at:
-`Room B001
-Völckerstr. 5
-80939 München
-GERMANY`
 
 # Background
 
