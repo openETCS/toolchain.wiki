@@ -56,6 +56,12 @@ Völckerstr. 5,
 * 15:15 - 15:30 - Break
 * 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
 
+## Wednesday 16th of April - All day
+
+1-day ERTMSFormalSpecs training - How to model Subset-026 requirements using ERTMSFormalSpecs, step-by-step tutorial
+
+Contact: info@ertmssolutions.com 
+About ERTMSFormalSpecs: http://www.ertmssolutions.com/ertms-formalspecs/ 
 
 # Background
 
