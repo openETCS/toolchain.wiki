@@ -56,6 +56,12 @@ Völckerstr. 5,
 * 15:15 - 15:30 - Break
 * 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
 
+To arrange in the afternoon :
+* Open Session on formal methods :
+   * Formal methods to design braking curves (SNCF) - 15 min
+   * logical B and Event B for railway design (Systerel)
+
+
 ## Wednesday 16th of April - All day - 09:00-16:00
 
 1-day ERTMSFormalSpecs training - How to model Subset-026 requirements using ERTMSFormalSpecs, step-by-step tutorial
