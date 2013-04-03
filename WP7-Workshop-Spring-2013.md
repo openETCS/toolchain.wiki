@@ -16,7 +16,7 @@ DB Netz, Room B001,
 Völckerstr. 5,
 80939 München
 
-## Monday 15th of April afternoon
+## Monday 15th of April (afternoon)
 * 13:00 - 13:15 - Welcome
 *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
@@ -38,21 +38,23 @@ Völckerstr. 5,
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
 * 19:00 - Dinner, drinks and networking, on site, probably provided by DB  **To confirm **
 
-## Tuesday 16th  of April morning
-* WP7 orgnaization session :
+## Tuesday 16th of April
+* WP7 organization session (not open to the public):
  * 9:00 - 9:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
  * 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
 * 10:15 - 10:30 - Break
-* 10:30 - 12:00 -  Open session on works around SysML **- time slot and program to confirm -**
+* 10:30 - 12:00 -  Open session on works around SysML (public)
+    * **- time slot and program to confirm -**
     * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D
     * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D
     * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
     * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
     * SysML and Event-B (Rodin) - Systerel
-    * ....
-* 12:00 - 13:00 - Lunch
-* Session on formal methods ?
-* 16:30 - 17:00 - Conclusion
+* 12:00 - 13:15 - RT-Tester/Uni Bremen
+* 13:15 - 14:00 - Lunch
+* 14:00 - 15:15 - SCADE / Uwe Steinke
+* 15:15 - 15:30 - Break
+* 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
 
 
 # Background
