@@ -15,10 +15,10 @@ D2.2b | Set of requirements to be fulfilled according to CENELEC standards | 15-
 D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 12-Apr-2012 |  postponed | A review version will be distributed by Marielle on April 12.
 D2.4b | Definition of the methods used to perform the formal description | 15-Apr-2013 | not yet due | According to Sylvain, it's due mid April; Marielle: "I think it is better to wait the results of WP7 Task1 to write this document, thus my proposal was to postpone its date. For the moment nothing is clearly decided."
 D2.5b | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered | This deliverable is also the **final** deliverable.
-D2.6b | Set of requirements for the model used and the modeling process:| n/a |  Sylvain:  D2.6 to 9 is delayed in order to reflect what was decided on the safety strategy. It will not cause change in the main “requirements” part, but mostly on the process part (and it should be minor). I do not have an ETA for the moment, because I will wait  for the MoM of Charleroi workshop to be finalized before updating my document.
-D2.7b | Intermediate Set of requirements for API | n/a |
-D2.8b | Set of requirements for the tools used | n/a |
-D2.9b | Set of requirements for the tools used | n/a |
+D2.6b | Set of requirements for the model used and the modeling process:| n/a | postponed | Sylvain:  D2.6 to 9 is delayed in order to reflect what was decided on the safety strategy. It will not cause change in the main “requirements” part, but mostly on the process part (and it should be minor). I do not have an ETA for the moment, because I will wait  for the MoM of Charleroi workshop to be finalized before updating my document.
+D2.7b | Intermediate Set of requirements for API | n/a | postponed | see above
+D2.8b | Set of requirements for the tools used | n/a | postponed | see above
+D2.9b | Set of requirements for the tools used | n/a | postponed | see above
 
 ## Weekly Activities (28-Mar-2013)
 *    **QA Document:** Work on the QA document document continued.
