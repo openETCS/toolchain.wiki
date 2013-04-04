@@ -71,12 +71,12 @@ _Second proposition for Tuesday :_
     * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
     *  Discussion - 20 min
 * 10:40 - 11:00 - Break
-* 11:00 - 12:30 -  Open session on works around SysML (1)
+* 11:00 - 12:30 -  Open session on formal methods (1)
     * Logical B and Event B for railway design - Systerel - 30 min
     * Formal methods to design braking curves - SNCF - 30 min
     * UPPAAL -  TWT GmbH - 30 min
 * 12:30 - 13:30 - Lunch
-* 13:30 - 15:15 -  Open session on works around SysML (2)
+* 13:30 - 15:15 -  Open session on formal methods (2)
     * RT-Tester/Uni Bremen - 30 min
     * SCADE / Uwe Steinke - 75 min
 * 15:15 - 15:30 - Break
