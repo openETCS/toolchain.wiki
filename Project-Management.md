@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 14 (25-Mar-2013 - 05-Apr-2013)
 
+## Weekly Activities (4-Apr-2013)
+
+*    **Munich Workshop:**  All information regarding the Munich workshop (starting Monday, April 15) can be found in the WP7 wiki.  Please make sure that the information shown there is up to date, especially if you offering a talk or a training.
+*    **Dinner on Monday, April 15:** We are happy to announce that DB Netz will sponsor a dinner on Monday, April 15 in Munich on site - thank you very much. If you intend to stay for dinner, please indicate this on the following Doodle by Monday, April 8, so that we know how much food to order.
+*    **WP2 Deliverables:** Due to the safety strategy discussions, the delivery of some WP2 deliverables was postponed - here is the status of the 9 deliverables. Others have already been delivered in their final (or almost final) version (D2.1, D2.5).
+
 ## Status Deliverables
 
 As of April, all updated deliverables should be available.  The deliverables can be found in the [WP2 repository](https://github.com/openETCS/requirements/).
