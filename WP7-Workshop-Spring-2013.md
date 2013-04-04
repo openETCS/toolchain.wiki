@@ -59,6 +59,7 @@ Völckerstr. 5,
 To arrange in the afternoon :
 * Open Session on formal methods :
    * Formal methods to design braking curves (SNCF) - 20 min
+   * UPPAAL (Stefan Rieger) - 30 min
    * logical B and Event B for railway design (Systerel) - 30 min
 
 
