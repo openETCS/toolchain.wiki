@@ -8,6 +8,10 @@ You can sign up to both, the WP7 workshop and the UnConference, in [this doodle]
 
 We have limited time, so it is crucial to have clear goals for the workshops.  My goals are (1) communication with respect to the model evaluation efforts and (2) feedback with respect to the deliverables.  As a format, I propose two half days:
 
+## Dinner
+
+We are happy to announce that DB Netz will sponsor a dinner on Monday, April 15 in Munich on site - thank you very much.  If you intend to stay for dinner, please indicate this on the following Doodle by Monday, April 8, so that we know how much food to order: http://doodle.com/6a96um7kgqkq433f
+
 ## Schedule and Location
 
 The event is hosted by DB and takes place at:
