@@ -62,6 +62,27 @@ To arrange in the afternoon :
    * UPPAAL (Stefan Rieger) - 30 min
    * logical B and Event B for railway design (Systerel) - 30 min
 
+Second proposition for Tuesday :
+
+* 9:00 - 10:40 -  Open session on works around SysML (public)
+    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min
+    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min 
+    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min
+    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
+    *  Discussion - 20 min
+* 10:40 - 11:00 - Break
+* 11:00 - 12:30 -  Open session on works around SysML (1)
+    * Logical B and Event B for railway design - Systerel - 30 min
+    * Formal methods to design braking curves - SNCF - 30 min
+    * UPPAAL -  TWT GmbH - 30 min
+* 12:30 - 13:30 - Lunch
+* 13:30 - 15:15 -  Open session on works around SysML (2)
+    * RT-Tester/Uni Bremen - 30 min
+    * SCADE / Uwe Steinke - 75 min
+* 15:15 - 15:30 - Break
+* 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
+
+
 
 ## Wednesday 16th of April - All day - 09:00-16:00
 
