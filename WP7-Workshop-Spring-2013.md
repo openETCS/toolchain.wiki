@@ -21,6 +21,9 @@ Völckerstr. 5,
 80939 München
 
 ## Monday 15th of April (afternoon)
+* WP7 organization session (not open to the public):
+ * 11:00 - 11:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
+ * 11:30 - 12:00 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (30 minutes)
 * 13:00 - 13:15 - Welcome
 *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
@@ -43,30 +46,6 @@ Völckerstr. 5,
 * 19:00 - Dinner, drinks and networking, on site, provided by DB
 
 ## Tuesday 16th of April
-* WP7 organization session (not open to the public):
- * 9:00 - 9:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
- * 9:30 - 10:15 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (45 minutes)
-* 10:15 - 10:30 - Break
-* 10:30 - 12:00 -  Open session on works around SysML (public)
-    * **- time slot and program to confirm -**
-    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min
-    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min 
-    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min
-    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
-    * SysML and Event-B (Rodin) - Systerel - _to put in the formal session_
-* 12:00 - 13:15 - RT-Tester/Uni Bremen - 30 min
-* 13:15 - 14:00 - Lunch
-* 14:00 - 15:15 - SCADE / Uwe Steinke - 75 min
-* 15:15 - 15:30 - Break
-* 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
-
-To arrange in the afternoon :
-* Open Session on formal methods :
-   * Formal methods to design braking curves (SNCF) - 20 min
-   * UPPAAL (Stefan Rieger) - 30 min
-   * logical B and Event B for railway design (Systerel) - 30 min
-
-_Second proposition for Tuesday :_
 
 * 9:00 - 10:40 -  Open session on works around SysML (public)
     * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min
