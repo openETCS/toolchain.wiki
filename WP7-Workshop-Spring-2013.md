@@ -45,21 +45,21 @@ Völckerstr. 5,
 * 10:15 - 10:30 - Break
 * 10:30 - 12:00 -  Open session on works around SysML (public)
     * **- time slot and program to confirm -**
-    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D
-    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D
-    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech
-    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen
-    * SysML and Event-B (Rodin) - Systerel
-* 12:00 - 13:15 - RT-Tester/Uni Bremen
+    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min
+    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min 
+    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min
+    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
+    * SysML and Event-B (Rodin) - Systerel - _to put in the formal session_
+* 12:00 - 13:15 - RT-Tester/Uni Bremen - 30 min
 * 13:15 - 14:00 - Lunch
-* 14:00 - 15:15 - SCADE / Uwe Steinke
+* 14:00 - 15:15 - SCADE / Uwe Steinke - 75 min
 * 15:15 - 15:30 - Break
 * 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
 
 To arrange in the afternoon :
 * Open Session on formal methods :
-   * Formal methods to design braking curves (SNCF) - 15 min
-   * logical B and Event B for railway design (Systerel)
+   * Formal methods to design braking curves (SNCF) - 20 min
+   * logical B and Event B for railway design (Systerel) - 30 min
 
 
 ## Wednesday 16th of April - All day - 09:00-16:00
