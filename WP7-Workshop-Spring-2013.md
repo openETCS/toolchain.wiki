@@ -24,7 +24,7 @@ Völckerstr. 5,
 * WP7 organization session (not open to the public):
  * 11:00 - 11:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
  * 11:30 - 12:00 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (30 minutes)
-* 13:00 - 13:15 - Welcome
+* 13:00 - 13:15 - Welcome (Michael Jastram)
 *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
  * 13:30 - 13:45 - GoPPr - Jan Peleska (Uni Bremen) -  _Confirmed_
@@ -39,7 +39,8 @@ Völckerstr. 5,
  * 16:00 - 16:15 - EventB / Rodin - Matthias Güdemann (Systerel) - _Confirmed_
  * 16:15 - 16:30 - Petri Net / Design /CPN -  Jan Welte (TU-BS) -  _Confirmed_
 * 16:30 - 16:45 - Break
- * 16:45 - 17:00 - System C / UPPAAL -  Stefan Rieger (TWT) -  _Confirmed_
+ * 16:45 - 17:00 - System C / UPPAAL -  Stefan Rieger (TWT) und Frank Golatowski
+(Uni Rostock) -  _Confirmed_
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
 * 17:15 - 17:30 - Conclusion, logistics of evening program
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
