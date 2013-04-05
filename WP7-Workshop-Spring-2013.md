@@ -16,7 +16,7 @@ We are happy to announce that DB Netz will sponsor a dinner on Monday, April 15 
 
 The event is hosted by DB and takes place at:
 
-DB Netz, Room B001,
+DB Netz, Room B001,(Großer Medienraum)
 Völckerstr. 5,
 80939 München
 
@@ -44,7 +44,8 @@ Völckerstr. 5,
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
 * 17:15 - 17:30 - Conclusion, logistics of evening program
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
-* 19:00 - Dinner, drinks and networking, on site, provided by DB
+ * 18:15 - 19:00 - R. B 002 (PCC members only): Special PCC planning meeting: "Schedule Options 1, 2, or 3")
+* 18:30 - 20:00 - Bavarian Buffet & drinks networking dinner on site, provided by DB
 
 ## Tuesday 16th of April
 
@@ -65,6 +66,7 @@ Völckerstr. 5,
     * SCADE  - Siemens - Uwe Steinke - 75 min
 * 15:15 - 15:30 - Break
 * 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
+* 18:30 - 20:00 - Drinks & snacks networking get-together on site, provided by DB
 
 
 
