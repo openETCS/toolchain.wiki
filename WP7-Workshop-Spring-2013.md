@@ -62,10 +62,11 @@ Völckerstr. 5,
     * UPPAAL -  TWT GmbH - 30 min
 * 12:30 - 13:30 - Lunch
 * 13:30 - 15:15 -  Open session on formal methods (2)
+    * Tool Verification - VALIDAS - Osca Slotosch - 60 min
     * RT-Tester - Uni Bremen - 30 min
-    * SCADE  - Siemens - Uwe Steinke - 75 min
-* 15:15 - 15:30 - Break
-* 15:30 - 18:00 - Evaluation Matrix (Klaus-Rüdiger Hase)
+    * SCADE  - Siemens - Uwe Steinke - 30 min
+* 15:30 - 15:45 - Break
+* 15:45 - 18:15 - Evaluation Matrix (Klaus-Rüdiger Hase)
 * 18:30 - 20:00 - Drinks & snacks networking get-together on site, provided by DB
 
 
