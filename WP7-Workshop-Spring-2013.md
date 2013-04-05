@@ -75,6 +75,22 @@ Völckerstr. 5,
 Contact: info@ertmssolutions.com 
 About ERTMSFormalSpecs: http://www.ertmssolutions.com/ertms-formalspecs/ 
 
+## Monday 22nd of April - Half day - 13:00-17:00
+
+1/2-day FRAMA-C training - How to make use of FRAMA-C for modelling Subset-026. This is a step-by-step tutorial including tool installation on your Windows PC and first step formalization work.
+
+Contact: jens.gerlach@fokus.fraunhofer.de ; benjamin.monate@cea.fr 
+About FRAMA-C: http://frama-c.com/
+Manual: http://frama-c.com/download/frama-c-user-manual.pdf
+
+## Tuesday 23rd of April - All day - 09:00-17:00
+
+1-day SCADE training & workshop - How to model Subset-026 requirements using ESTEREL's SCADE, step-by-step tutorial and workshop. SCADE(Safety Critical Application Development Environment)is a tool-set already widely used in aviation, automotive and the railway sector (interlocking, signalling). It is a commercial tool and not yet available under a OSS license.
+
+Contact: tobias.knostmann@esterel-technologies.com 
+About ESTREL: http://www.esterel-technologies.com/
+
+
 # Background
 
 Already in December, we discussed organizing a WP7 workshop.  Planning of this event didn't happen until now, because the project plan was in flux, and specifically, because the coordination to the other WPs was still work in progress.  We now have a much better understanding of this, and more important, a timeline.
