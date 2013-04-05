@@ -30,7 +30,7 @@ Völckerstr. 5,
  * 13:30 - 13:45 - GoPPr - Jan Peleska (Uni Bremen) -  _Confirmed_
  * 13:45 - 14:00 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
 * 14:00 - 14:15 - Break
-* 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
+ * 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
  * 14:45 - 15:00 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
  * 15:00 - 15:15 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
  * 15:15 - 15:30 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
