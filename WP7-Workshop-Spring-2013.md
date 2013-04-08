@@ -1,4 +1,4 @@
-The openETCS Workpackage 7 will hold a workshop from April 15, 13:00 to April 16, 12:00.  The activities on April 15 are open to the public, the ones on April 16 are not.
+The openETCS Workpackage 7 will hold a workshop from April 15, 13:00 to April 16, 12:00.  Most (but not all) activities will be open to the public.
 
 There will be additional WP1 activities (UnConference), starting on April 16.
 
