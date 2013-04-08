@@ -71,7 +71,7 @@ Völckerstr. 5,
 
 
 
-## Wednesday 16th of April - All day - 09:00-16:00
+## Wednesday 17th of April - All day - 09:00-16:00
 
 1-day ERTMSFormalSpecs training - How to model Subset-026 requirements using ERTMSFormalSpecs, step-by-step tutorial
 
