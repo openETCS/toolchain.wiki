@@ -21,9 +21,7 @@ Völckerstr. 5,
 80939 München
 
 ## Monday 15th of April (afternoon)
-* WP7 organization session (not open to the public):
- * 11:00 - 11:30 - WP7 planning and next activities (every team gets 5 minutes sharp to summarize the state of each of the 9 deliverables)
- * 11:30 - 12:00 - Session on implementation (WP7.3): analyze the partners which are going to participate to the toolchain development, the time they can spend to  it and on which subjects. (30 minutes)
+* 11:00 - 12:00 - WP7 organization session (not open to the public)
 * 13:00 - 13:15 - Welcome (Michael Jastram)
 *  Following: Presentation of the model evaluation efforts: As we have roughly a dozen teams, this will be restricted to 15 minutes  per team sharp: 10 minutes presentations, 5 minutes questions.  If we have fewer than 11 teams, we will end the day sooner.
  * 13:15 - 13:30 - Core -  Alexandre Ginisty (All4Tec) -   _Confirmed_
