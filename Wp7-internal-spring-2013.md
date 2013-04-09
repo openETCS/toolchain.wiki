@@ -15,6 +15,6 @@ WP7 Internal Organization on April 15, 11:00 - 12:00
  * interoperability mechanism
  * qualification process
 * **Internal Tooling:** This is a question to Cecile on what (internal) tool platform to use for the development.  In addition to gitHub, we now have access to OnDemand from Atlassian
-* define a first basic toolchain for the semi-formal starting from the SSRS without explicitly name tools, this task will be refine with the results of the modelling evaluation effort and the others tool  evaluation tasks.
-* Check  the effort needed  for the next evaluation task on tools for V&V ...
-* Identify possible participant in "work groups" to work on data, control and process integration (how to share data, tool services and how to support engineering process  in the tool chain) 
+* **Define a first basic toolchain** for the semi-formal starting from the SSRS without explicitly name tools, this task will be refine with the results of the modelling evaluation effort and the others tool  evaluation tasks.
+* **Check  the effort needed**  for the next evaluation task on tools for V&V ...
+* **Identify possible participant** in "work groups" to work on data, control and process integration (how to share data, tool services and how to support engineering process  in the tool chain) 
