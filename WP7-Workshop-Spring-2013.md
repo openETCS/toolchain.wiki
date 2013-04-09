@@ -30,7 +30,8 @@ Völckerstr. 5,
  * 13:30 - 13:45 - GoPPr - Jan Peleska (Uni Bremen) -  _Confirmed_
  * 13:45 - 14:00 - ERTMSFormal Spec - Stanislas Pinte (ERTMS Solutions)-  _Confirmed_
 * 14:00 - 14:15 - Break
- * 14:15 - 14:45 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
+ * 14:15 - 14:25 - Invited Session by WP2 covering D2.5: Methods and tools benchmarking methodology (to set the stage for the evaluations)
+ * 14:25 - 14:45 - Formal methods to design braking curves - Marc Antoni (SNCF) - _Confirmed_ 
  * 14:45 - 15:00 - SysML/ Papyrus - Alexander Stante (Fraunhofer) -  _Confirmed_  
  * 15:00 - 15:15 - SysML/ EA, RT-Tester -  Cécile Braunstein (Uni Bremen) - _Confirmed_ 
  * 15:15 - 15:30 - Scade - Uwe Steinke (Siemens)  -  _Confirmed_
@@ -58,15 +59,15 @@ Völckerstr. 5,
 * 10:40 - 11:00 - Break
 * 11:00 - 12:30 -  Open session on formal methods (1)
     * Logical B and Event B for railway design - Systerel - 30 min
-    * Formal methods to design braking curves - SNCF - 30 min
     * UPPAAL -  TWT GmbH - 30 min
+    * Verification of temporal properties - IRIT/LAAS - 30 min
 * 12:30 - 13:30 - Lunch
-* 13:30 - 15:15 -  Open session on formal methods (2)
+* 13:30 - 15:30 -  Open session on formal methods (2)
     * Tool Verification - VALIDAS - Osca Slotosch - 60 min
     * RT-Tester - Uni Bremen - 30 min
     * SCADE  - Siemens - Uwe Steinke - 30 min
-* 15:30 - 15:45 - Break
-* 15:45 - 18:15 - Evaluation Matrix (Klaus-Rüdiger Hase)
+* 15:45 - 16:00 - Break
+* 16:00 - 18:15 - Evaluation Matrix (Klaus-Rüdiger Hase)
 * 18:30 - 20:00 - Drinks & snacks networking get-together on site, provided by DB
 
 
