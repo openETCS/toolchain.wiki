@@ -49,8 +49,8 @@ Völckerstr. 5,
 ## Tuesday 16th of April
 
 * 9:00 - 10:40 -  Open session on works around SysML (public)
-    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min
-    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min 
+    * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min - _Confirmed_
+    * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min - _Confirmed_
     * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min
     * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
     *  Discussion - 20 min
