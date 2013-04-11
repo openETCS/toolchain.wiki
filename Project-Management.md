@@ -1,5 +1,18 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 15 (8-Apr-2013 - 19-Apr-2013)
+
+## Weekly Activities (11-Apr-2013)
+
+*    **Reviews of WP2 Deliverables:** Please provide feedback on the completed WP2 deliverables by Friday, April 12:
+ *        D2.1 Methodologies (almost final version). https://docs.google.com/forms/d/1lkOtecm4jWrG971s5YLCH4WrqKuoX3z-WYfLFitHIT0/viewform
+ *        D2.2 CENELEC requirements (intermediate). https://docs.google.com/forms/d/1xJ5Hf-fnbBuP_-GmJYOu0tjN-HEZn-9wxnBxrIifAoI/viewform
+ *        D2.5 Benchmarking Methodology (final). https://docs.google.com/forms/d/150D_mnXuu5ra1rO4vdJ1kwRW6pJ1veplgiebn1Dc9cU/viewform
+*    **WP7 Workshop:** The agenda received further updates - please check for the latest information.  In particular, the events for April 22 and 23 were added.  Please update your attendance status accordingly.
+*    **Criteria:** Marielle created a first draft of tool evaluation criteria.  It is my understanding that this list will be further discussed on April 16 at the evaluation matrix session at 16:00.
+*    **Method Evaluation Presentations:** Marielle created a guildeline for the content to be presented.  We encourage the presenters to structure their content as shown there, to aid the comparison of methods.  Further, we encourage presenters to create and/or maintain a wiki page describing their approach following this template.
+*    **Assessors wanted:** We need volunteers to assess the model evaluations.  Please contact Marielle if you would like to volunteer.  In particular, we need assessors for Core, Classical B, Gnat Prove and GoPRR.
+
 # Sprint 14 (25-Mar-2013 - 05-Apr-2013)
 
 ## Weekly Activities (4-Apr-2013)
