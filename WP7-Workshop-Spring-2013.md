@@ -61,7 +61,7 @@ Völckerstr. 5,
     * Verification of temporal properties - IRIT/LAAS - 30 min   _Confirmed_
 * 12:30 - 13:30 - Lunch
 * 13:30 - 15:30 -  Open session on formal methods (2)
-    * Tool Verification - VALIDAS - Osca Slotosch - 60 min
+    * Tool Verification - VALIDAS - Osca Slotosch - 60 min-  _Confirmed_
     * RT-Tester - Uni Bremen - 30 min   _Confirmed_
     * SCADE  - Siemens - Uwe Steinke - 30 min   _Confirmed_
 * 15:45 - 16:00 - Break
