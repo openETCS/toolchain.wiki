@@ -51,19 +51,19 @@ Völckerstr. 5,
 * 9:00 - 10:40 -  Open session on works around SysML (public)
     * Quick introduction to SysML - David Mentre / Mitsubishi Electric R&D -20 min - _Confirmed_
     * Benchmark on sysML with Topcased and EA -  Mitsubishi Electric R&D - 20 min - _Confirmed_
-    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min
-    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min
+    * SysML/UML (papyrus), Core and Matelo - CEA / All4Tech - 20 min   _Confirmed_
+    * SysML (EA)  and model based testing (RT-tester tool) -  Uni Bremen - 20 min   _Confirmed_
     *  Discussion - 20 min
 * 10:40 - 11:00 - Break
 * 11:00 - 12:30 -  Open session on formal methods (1)
-    * Logical B and Event B for railway design - Systerel - 30 min
-    * UPPAAL -  TWT GmbH - 30 min
-    * Verification of temporal properties - IRIT/LAAS - 30 min
+    * Logical B and Event B for railway design - Systerel - 30 min   _Confirmed_
+    * UPPAAL -  TWT GmbH - 30 min   _Confirmed_
+    * Verification of temporal properties - IRIT/LAAS - 30 min   _Confirmed_
 * 12:30 - 13:30 - Lunch
 * 13:30 - 15:30 -  Open session on formal methods (2)
     * Tool Verification - VALIDAS - Osca Slotosch - 60 min
-    * RT-Tester - Uni Bremen - 30 min
-    * SCADE  - Siemens - Uwe Steinke - 30 min
+    * RT-Tester - Uni Bremen - 30 min   _Confirmed_
+    * SCADE  - Siemens - Uwe Steinke - 30 min   _Confirmed_
 * 15:45 - 16:00 - Break
 * 16:00 - 18:15 - Evaluation Matrix (Klaus-Rüdiger Hase)
 * 18:30 - 20:00 - Drinks & snacks networking get-together on site, provided by DB
