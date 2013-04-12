@@ -43,7 +43,7 @@ Völckerstr. 5,
  * 17:00 - 17:15 - GNAT Prove -  David Mentré (MERCE) -  _Confirmed_
 * 17:15 - 17:30 - Conclusion, logistics of evening program
 * 17:30 - 18:15 - Session with Esterel to discuss whether we qualify for the academic program.
- * 18:15 - 19:00 - R. B 002 (PCC members only): Special PCC planning meeting: "Schedule Options 1, 2, or 3")
+* 18:15 - 19:00 - R. B 002 (PCC members only): Special PCC planning meeting: "Schedule Options 1, 2, or 3")
 * 18:30 - 20:00 - Bavarian Buffet & drinks networking dinner on site, provided by DB
 
 ## Tuesday 16th of April
