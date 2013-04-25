@@ -1,6 +1,38 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 16 (22-Apr-2013 - 03-May-2013)
+
+## Weekly Activities (25-Apr-2013)
+
+## Evaluation Results of WP2 Deliverables
+
+We just closed the evaluations of three deliverables that are important for WP7.  You find the raw feedback and snapshots of the deliverables on gitHub.  You find a summary of the feedback below.  The rating took place on a scale from 2 (Accept) to -2 (Reject).
+
+*    D2.1 Methodologies (almost final version)
+ *       The deliverable was accepted with a score of 1.5.  There were 6 people evaluating it.
+ *       At least one reviewer considers the document preliminary: "I miss more details on support tools such as requirement tracing, team organization and versionning. These are considered as 1 criteria and such kind of tools are not explicitly covered. "
+ *       While another rates it as excellent on all aspects: "Excellent state of the art document"
+ *       Considering the relatively consistent rating (almost all scores were 1 or 2), we consider this deliverable sufficient for our WP7 activities.
+*    D2.2 CENELEC requirements (intermediate)
+ *       The deliverable was weakly accepted with a score of 1.17.    However, this is due to one rating of -1, while all others were 1 or 2. There were 6 people evaluating it.
+ *       The negative rating was associated with low confidence of the reviewer (Jonas Helming).  I would suggest for Merlin and Jonas to get in touch to understand the concerns.
+ *       One reviewer (Marc Behrens) posed a number of specific questions that should be addressed in the next version of this document
+ *       Considering the relatively consistent rating (almost all scores were 1 or 2), we consider this a sufficient intermediate deliverable for our WP7 activities.
+*    D2.5 Benchmarking Methodology (final)
+ *       The deliverable was weakly accepted with a score of 1.17.    There were 7 people evaluating it.
+ *       The strongest criticism was with respect to the scope.  The reviewer (Stefan Rieger) found the content of the document incomplete with respect to its title (and by extension, I would guess, with respect to the FPP).  He states that "it does not contain any process or methodology for benchmarking as the title suggests. Thus, in my opinion it is an incomplete and not a final document".
+ *       Considering that this is a final deliverable, we need to discuss further within WP7 on whether this deliverable can serve as the foundation for benchmarking in its current form.
+
+
 # Sprint 15 (8-Apr-2013 - 19-Apr-2013)
+
+## Weekly Activities (18-Apr-2013)
+
+* **WP7 Workshop:** The workshop this week in Munich was very constructive.  Workshop artefacts (minutes, videos, etc.) are being circulated right now.
+* **Upload your Workshop slides:** Marielle created a repository location for the presenter's slides - please upload your materials, ideally converted to PDFs.
+* **WP1 UnConference:** More activities will take place next week Monday and Tuesday.
+* **Next WP7 Workshop on July 4 in Paris:** We decided to organize WP7 workshop right after the itea review in Paris, so please save the date.  This event will take place right after the decision on method, tools and tool platform have been made. So the objective of this workshop will be the dissemination of the results of the corresponding deliverables (D7.1 and D7.2).
+* **Reviews of WP2 Deliverables:** Please provide feedback on the completed WP2 deliverables by Monday, April 22.
 
 ## Weekly Activities (11-Apr-2013)
 
