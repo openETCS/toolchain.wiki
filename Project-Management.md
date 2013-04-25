@@ -4,6 +4,17 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (25-Apr-2013)
 
+* **WP7 Workshop Materials:** The materials from the workshop are now online - enjoy.
+* **Review of Review Template (O7.1.3):** Please provide feedback by  May 3 to Marielle.
+* **Evaluation Matrices:** The  session on April 16 in Munich initiated a lot of activities and discussions regarding this topic.  Amongst others, it was decided to create a tool artifact matrix and a compliance matrix.  So right now, there are three matricees:
+ *    WP2: Requirements to be fulfilled by Tools to be used within openETCS by Merlin as part of D2.2.  The review period for D2.2 has been extended to 3-May-2013.
+ *    WP4: Jan Welte distributed a Safety Evaluation Criteria Matrix via email.
+ *    WP4 Marc Behrens distributed a V&V Evaluation Criteria Matrix via email.
+* **Subsystem-Requirements Specification:** There is now a repository for these activities.
+* **QA Plan:** A revised QA-Plan is available, feedback is requested by Friday to DB (Rico and Baseliyos)
+Review results of D2.1, D2.2 and D2.5: We closed collecting feedback on the deliverables and distributed a summary of the results.  The raw feedback is also available.  Parallel to this, there was the announcement that D2.1 and D2.5 are being updated again.
+* **Assessors:** We are still looking for assessors for some of the methods being evaluated.  Please check the model evaluation wiki for what's missing and contact Marielle if you would like to volunteer.
+
 ## Evaluation Results of WP2 Deliverables
 
 We just closed the evaluations of three deliverables that are important for WP7.  You find the raw feedback and snapshots of the deliverables on gitHub.  You find a summary of the feedback below.  The rating took place on a scale from 2 (Accept) to -2 (Reject).
