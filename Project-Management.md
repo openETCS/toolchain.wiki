@@ -2,6 +2,15 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 16 (22-Apr-2013 - 03-May-2013)
 
+## Weekly Activities (02-May-2013)
+
+*    **Review of Requirement document:** WP2 produced a preliminary requirements document (D2.6 to D2.9).  The review is scheduled until May 15 - please be sure to participate, if you have a stake in this document.
+*    **Status of D2.3** (Definition of the overall process for the formal description of ETCS and the rail system it works in): This deliverable will be made within a day or two for review.  This will be the draft for the final (rather than intermediate) deliverable.
+*    **Review Template and Evaluation Matrices:** Marielle is currently working on a revision of the Review Template, which will also clarify the roles of the various matrices, see next item.
+*    **Evaluation Document:** Marielle started the creation of O7.1.3 (Evaluation of the models against the WP2 requirements) and O7.1.7 (Evaluation of the tools against the WP2 requirements) - feel free to check it out and comment.
+*    **Review & Sign-off Process:** There has been quite a bit of discussion regarding the review process and the (now renamed) sign-off, that has been taking place for deliverables to WP7.  It is important that we have a clear understanding of a defined process and follow it.  This issue has been escalated to the project office.
+*    **Assessors:** We got new assessors, but are still looking for assessors for some of the methods being evaluated. Please check the model evaluation wiki for what's missing and contact Marielle if you would like to volunteer.
+
 ID | Description | Due | Status | Notes
 ---- | ---- | ---- | ---- | ----
 D2.1c | Report on existing methodologies | 31-May-2013 | not yet due | There will be few differences to the intermediate version.
