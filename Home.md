@@ -11,7 +11,6 @@ and-tools):** Maintained by Marielle
  * Task Leader 2: Marielle Petit-Doche (Secondary Tools Analyses and Recommendations)
  * Task Leader 3: Jan Peleska (Define and Develop Tool Chain)
  * Task Leader 4: Jonas Helming (Develop Open Source Ecosystem)
-* **Minutes:** The [WP7 Meeting Minutes](wiki/WP3a-Meeting-Minutes) contain information, decisions and tasks
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
 * **[Evaluation Timetable](https://github.com/openETCS/model-evaluation/wiki/Benchmark--to-evaluate-model-
 * **Communication:** Please use the wp-specific [Mailing List: wp3a@openetcs.org](https://groups.google.com/a/openetcs.org/forum/?hl=en&fromgroups#!forum/wp3a) (subscribe by sending an email to wp3a+subscribe@openetcs.org)
