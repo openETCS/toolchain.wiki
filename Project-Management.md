@@ -15,13 +15,14 @@ ID | Description | Due | Status | Notes
 ---- | ---- | ---- | ---- | ----
 D2.1c | Report on existing methodologies | 31-May-2013 | not yet due | There will be few differences to the intermediate version.
 D2.2c | Set of requirements to be fulfilled according to CENELEC standards | 31-May-2013 | not yet due |
-D2.3b | Definition of the overall process for the formal description of ETCS and the rail system it works in | 12-Apr-2012 | delayed | A review version will be distributed by Marielle on April 12.
-D2.4b | Definition of the methods used to perform the formal description | 15-Apr-2013 | overdue | According to Sylvain, it's due mid April; Marielle: "I think it is better to wait the results of WP7 Task1 to write this document, thus my proposal was to postpone its date. For the moment nothing is clearly decided."
+D2.3c | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-May-2013 | not due yet| Review until 18-May-2013.
+D2.4b | Definition of the methods used to perform the formal description | 31-May-2013 | not yet due| Review until 18-May-2013. According to Sylvain, it's due mid April; Marielle: "I think it is better to wait the results of WP7 Task1 to write this document, thus my proposal was to postpone its date. For the moment nothing is clearly decided."
+D2.4c | Definition of the methods used to perform the formal description | 30-Sep-2013 | not yet due|
 D2.5c | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered | This deliverable is also the **final** deliverable.
-D2.6b | Set of requirements for the model used and the modeling process:| 15-May-2013 | postponed |
-D2.7b | Intermediate Set of requirements for API | 15-May-2013 | postponed | 
-D2.8b | Set of requirements for the tools used | 15-May-2013 | postponed |
-D2.9b | Set of requirements for the tools used | 15-May-2013 | postponed |
+D2.6c | Set of requirements for the model used and the modeling process:| 15-May-2013 | not yet due| Review until 15-May-2013.  D2.6 - D2.9 are contained in one document (in the D2.6 folder)
+D2.7c | Intermediate Set of requirements for API | 31-May-2013 | not yet due| 
+D2.8c | Set of requirements for the tools used | 31-May-2013 | not yet due|
+D2.9c | Set of requirements for the tools used | 31-May-2013 | not yet due|
 
 ## Weekly Activities (25-Apr-2013)
 
