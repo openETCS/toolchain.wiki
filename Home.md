@@ -3,6 +3,7 @@ This page is the entry point for all toolchain related information.
 This represents openETCS **toochain work package** (WP7)
 
 # Work Package Summary
+* **[Evaluation Timetable](https://github.com/openETCS/model-evaluation/wiki/Benchmark--to-evaluate-model-and-tools):** Maintained by Marielle
 * **Goal:** Language Definition and Tool Chain Development
 * **Team:** The [Team](wiki/team) members and their expertise
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
