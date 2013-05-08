@@ -1,5 +1,24 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 17 (06-Apr-2013 - 17-May-2013)
+
+## Weekly Activities (08-May-2013)
+
+* **New shared Calendar:** The Project Office is transitioning to a new shared calendar.  IMPORTANT: You need to request read access from the project office.
+ *    You will NOT receive calendar invitations for WP7 events any more - instead, they will just pop up in your calendar.
+ *   As no invitations are sent any more, important events or changes will be announced on the mailing list.
+* **Shorter Friday meetings:** The PMB decided to shorten the Friday meetings to 15 minutes.  The WP7 Telco will take place from 11:00 - 11:15.  This is already reflected in the new shared calendar.
+Reviews: The following reviews are currently taking place (please let me know if I have forgotten any).  Please be sure to participate in the review process if you are a stakeholder!
+ *    Until May 18th: D2.3 OpenETCS process proposed a description of the design process to  apply during the project. This is a final version of the document.
+ *   Until May 18th: D2.4 OpenETCS methods gives an introduction to  formal methods and will be complete after the decision meeting of July. This is an intermediate version of the document. 
+ *   Until May 15th: D2.6 - D2.9 (Requirements).  Please send your review results to Sylvain via the Review sheet (Excel)
+* **Evaluations:** Marielle initiated the next step of the benchmark evaluations:
+ *     Files are available for O7.1.3_O7.1.7_O7.1.9. Participating partners are invited to fill the corresponding Latex file by May 17th. 
+ *   Also, please check  that all the elements necessary for the assessment are available on the model-evaluation repository and the wiki pages are updated.  
+ *   When you have finished please to  inform the assessors and Marielle that the assessment phase can start.
+ *   The evaluations are taking advantage of the gitHub issue tracker for their work.  Please check it out if you are interested in the activities.
+* **WP3 Meeting:** Pierre-Francois Jauquet is currently evaluating the need for a WP3 meeting end of May/early June.  Should such a workshop take place, WP7 should be prepared to use it to ensure that WP3 needs are incorporated into our method evaluation (beyond what's documented in the WP2 deliverables).
+
 # Sprint 16 (22-Apr-2013 - 03-May-2013)
 
 ## Weekly Activities (02-May-2013)
