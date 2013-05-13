@@ -5,7 +5,6 @@ This represents openETCS **toochain work package** (WP7)
 # Work Package Summary
 and-tools):** Maintained by Marielle
 * **Goal:** Language Definition and Tool Chain Development
-* **Team:** The [Team](wiki/team) members and their expertise
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
  * Task Leader 1: Marielle Petit-Doche (Primary Tool Chain Analyses and Recommendations)
  * Task Leader 2: Marielle Petit-Doche (Secondary Tools Analyses and Recommendations)
