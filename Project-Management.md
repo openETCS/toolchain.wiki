@@ -2,6 +2,23 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 17 (06-Apr-2013 - 17-May-2013)
 
+## Weekly Activities (16-May-2013)
+
+* Model Evaluation (Marielle)
+ *    **Urgent: model evaluators, please fill in list of criteria:** Tomorrow (Friday) has been set as the deadline to provide information about your method/tool.  Please provide this information by tomorrow, and contact Marielle if you have questions.
+ *   **Benchmark activities on "secondary" means and tools:** These activities have started and can be tracked on their wiki page. A corresponding email has been sent by Marielle.  Please contact her if you would like to participate in these activities.
+ *   **SCADE-Model available for assessment:** Uwe officially announced the Scade model to be ready for assessment. He will assist anybody interested in the assessment process.
+* Ongoing Reviews (WP2)
+ *   **Review of D2.6 - D2.9 (final):** The review has been officially closed.The aggregated review comments are not yet available.  The final version of D2.6 - D2.9 will be published ty 30-Sep-2013
+ *   **Review of D2.4 (intermediate):** The review comments have been aggregated, one item is still open.  The review will continue until 18-May-2013.  This is the review of the intermediate version, which will be published by 31-May-2013. The final version of D2.4 is due 30-Sep-2013.
+ *   **Review of D2.1, D2.2 and D2.3. (final):** No news here, to the best of my knowledge, reviews continue until 18-May-2013. 
+ *   **Status of ongoing reviews:** Some of the ongoing reviews are documented int he governance repo.  Finding a central place for documenting all ongoing reviews is under consideration.
+* Project Management (Michael)
+ *   **Please ensure your effort for WP7:** We have a lot of activities coming up in WP7: Marielle (T7.1 and T7.2) needs help with the model evaluations, and Cecille (T7.3) is preparing the implementation phase.  We need to know who is going to provide resources for this work.  The project office (Baseliyos) is currently updating their numbers and will announce it next week.  Once the numbers are distributed, please check them and report errors back.  Some numbers have been floating around the past few days, but we're still waiting for the official numbers.
+ *   **Face-to-Face meeting:** We were hoping that WP3 would organize a workshop that we could tag onto for some of our own activities, as well for a knowledge exchange with WP3.  It seems that no WP3 workshop will take place.  As none of the WP7 tasks leaders sees the need for a face-to-face meeting before our 4-Jul-2013 workshop, there will not be one.
+ *   **Glossary and Bibliography:** Cecille made a shared glossary and bibliography available (in Latex), please take advantage of it.
+ *   **FPP and PCA:** Updated versions of these documents are now available.
+
 ## Weekly Activities (08-May-2013)
 
 * **New shared Calendar:** The Project Office is transitioning to a new shared calendar.  IMPORTANT: You need to request read access from the project office.
