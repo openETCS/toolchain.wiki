@@ -1,5 +1,24 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 18 (20-Apr-2013 - 31-May-2013)
+
+## Weekly Activities (30-May-2013)
+
+*    **SSRS Activities:** This week's SSRS Activities will directly affect WP7s activities.  No results from the Munich workshop have been published yet.
+*    **Requirements Tool for SSRS:** In order to start their activities, the SSRS team needs a compliant tool for requirements engineering.  Finding such a tool is part of T7.2 (secondary tool chain).  We may need to accelerate T7.2 activities to support the SSRS team.
+*    **WP2 deliverables:** A number of WP2 deliverables are due by the end of this month (i.e. Friday), including D2.1 (final), D2.2 (final), D2.3 (final), D2.4 (intermediate), D2.6 - D2.9 (final).  Once officially delivered, we should make sure they fulfill our expectations.
+*    **Benchmark activities:** We are now late on the first step : providing items to the assessment (initial date was 17th of May).
+ *       Ready for assessment: SCADE, ERTMSFormalSpec, EA-SysML, Event-B
+ *       Not ready for assessment: CORE, Classical-B, Gnat-Prove, Papyrus- sysML, System C, Why3
+ *       Noting on gitHub: GOPPR, PetriNet
+
+## Weekly Activities (23-May-2013)
+
+* **Evaluation Document:** Marielle started the creation of O7.1.3 (Evaluation of the models against the WP2 requirements) and O7.1.7 (Evaluation of the tools against the WP2 requirements) - feel free to check it out and comment.
+* **Benchmark activities:** We are still looking for assessors for some of the methods being evaluated. Please check the model evaluation wiki for what's missing and contact Marielle if you would like to volunteer.
+* **No face-to-face WP7 meeting until July 4th:** For the upcoming WP7 activities, we will not organize a face-to-face meeting.  But please be prepared for an increased number of online meetings to bring T7.1 and T7.2 to conclusion.
+* **Final Review of PCA:** The PCA will be finalized soon and the review continues until June 4th.  PCA and FPP can be found in the management repository.
+
 # Sprint 17 (06-Apr-2013 - 17-May-2013)
 
 ## Weekly Activities (16-May-2013)
