@@ -1,4 +1,18 @@
 The workshop will be held in Paris on July 4th, 2013, following the openETCS itea review.
+The meeting will take place at the UIC headquarters in Paris ([google maps](https://maps.google.de/maps?q=16+Rue+Jean+Rey,+75015+Paris,+France&hl=en&ie=UTF8&sll=48.85527,2.291907&sspn=0.011789,0.027874&oq=16+rue+Jean+Rey,++75015+Paris&hnear=16+Rue+Jean+Rey,+75015+Paris,+%C3%8Ele-de-France,+France&t=m&z=16)):
+
+UNION INTERNATIONALE DES CHEMINS DE FER (HQ)
+16 rue Jean Rey
+75015 Paris
+FRANCE
+
+The UIC office can be reached by public transportation:
+
+    Metro: Line 6, Bir Hakeim
+    RER: Line C, Champ de Mars
+    Bus: 42, 69, 82, 87
+
+You may also have a look at the [UIC website](http://www.uic.org/spip.php?article1164&lang=en) for travel information.
 
 # Preliminary Workshop agenda
 
