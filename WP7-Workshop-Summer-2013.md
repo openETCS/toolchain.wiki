@@ -24,7 +24,7 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
 * 11:00 Break
 * 11:30 Block 2
 * 12:00 Lunch
-* 13:30 Block 3 : Task 7.3
+* 13:30 Block 3 : Task 7.3 kick off : Define and develop the tool chain
   * 30 min state of the art on tool chain and tool integration
   * 15 min Definition of the work groups
   * 30 min Each work groups define its agenda
