@@ -24,11 +24,11 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
 * 11:00 Break
 * 11:30 Block 2
 * 12:00 Lunch
-* 13:30 Block 3
-* * 30 min : state of the art on tool chain and tool integration
-* * 15 min Definition of the working groups
-* * 30 min  Each working group define its agenda
-* * 15 min  Fixing Agenda altogether
+* 13:30 Block 3 : Task 7.3
+  * 30 min state of the art on tool chain and tool integration
+  * 15 min Definition of the work groups
+  * 30 min Each work groups define its agenda
+  * 15 min Fixing the global Agenda 
 * 15:00 Break (optional)
 * 15:30 Block 4 (optional)
 * 17:00 Good Bye (Michael)
