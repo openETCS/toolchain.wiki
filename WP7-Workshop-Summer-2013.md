@@ -26,6 +26,7 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
 
 * 9:00 Arrival
 * 9:15 Welcome (Michael)
+* 9:xx (15 mins) Tentative: Visitor from Crystal project for possible collaboration: http://www.artemis-ia.eu/project/index/view/?project=46
 * 9:30 Block 1 :  Decision meeting on primary toolchain (T7.1) (Marielle)
  * 9:30 : Quick presentation on the proposed approach and benchmark results
  * 9:45 : First round to define a short list of candidate (ie. eliminate the approach and tools out of the scope of the project or which do not fill some important criteria)
