@@ -1,3 +1,9 @@
+# RSVP
+
+Please indicate your attendance here: http://www.doodle.com/9e8z3ih8mhyy5car
+
+# Location
+
 The workshop will be held in Paris on July 4th, 2013, following the openETCS itea review.
 The meeting will take place at the UIC headquarters in Paris ([google maps](https://maps.google.de/maps?q=16+Rue+Jean+Rey,+75015+Paris,+France&hl=en&ie=UTF8&sll=48.85527,2.291907&sspn=0.011789,0.027874&oq=16+rue+Jean+Rey,++75015+Paris&hnear=16+Rue+Jean+Rey,+75015+Paris,+%C3%8Ele-de-France,+France&t=m&z=16)):
 
@@ -20,15 +26,15 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
 
 * 9:00 Arrival
 * 9:15 Welcome (Michael)
-* 9:30 Block 1 :  Decision meeting on primary toolchain (T7.1)
+* 9:30 Block 1 :  Decision meeting on primary toolchain (T7.1) (Marielle)
  * 9:30 : Quick presentation on the proposed approach and benchmark results
  * 9:45 : First round to define a short list of candidate (ie. eliminate the approach and tools out of the scope of the project or which do not fill some important criteria)
  * 10:00 : Second round to decide the list of approaches and tools maintain for the first release
  * 10:30 : Tool platform evaluation results
 * 11:00 Break
-* 11:30 Block 2 :Secondary tools (T7.2) : Activities and planning 
+* 11:30 Block 2 :Secondary tools (T7.2) (Marielle) : Activities and planning 
 * 12:00 Lunch
-* 13:30 Block 3 : Task 7.3 kick off : Define and develop the tool chain
+* 13:30 Block 3 : Task 7.3 kick off (Cecile): Define and develop the tool chain
   * 30 min state of the art on tool chain and tool integration
   * 15 min Definition of the work groups
   * 30 min Each work groups define its agenda
