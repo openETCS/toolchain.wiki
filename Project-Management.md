@@ -1,5 +1,24 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 19 (3-Jun-2013 - 14-Jun-2013)
+
+ID | Description | Due | Status | Notes
+---- | ---- | ---- | ---- | ----
+D2.1c | Report on existing methodologies | 31-May-2013 | overdue | There will be few differences to the intermediate version.
+D2.2c | Set of requirements to be fulfilled according to CENELEC standards | 31-May-2013 | overdue |
+D2.3c | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-May-2013 | delivered| 
+D2.4c | Definition of the methods used to perform the formal description | 30-Sep-2013 | not yet due|
+D2.5c | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered |
+D2.6c - D2.9.c | Requirements| 15-May-2013 | delivered | Aggregate of D2.6c - D2.9c
+
+## Weekly Activities (6-Jun-2013)
+
+*    **T7.1: Benchmark on means and tools:** we have started the assessment phase. Assessors, please fill the document O7.1.3_O7.1.7 by the 15th of June
+*    **T7.2: Benchmark on secondary tools:** we are starting to investigate which examples are appropriate for the benchmark. Please check and update the wiki page.
+*    **Tools for SSRS activities:** The choice of tools to support the SSRS activites has now a high priority level, Marielle created a wiki page for this purpose.  Please check and complete your proposal.
+*    **Missing information:** We are still missing benchmark information.  Please complete asap CORE and Gnat Prove information.
+*    **Review of Requirement document:** WP2 produced a preliminary requirements document (D2.6 to D2.9).  The review is scheduled until May 15 - please be sure to participate, if you have a stake in this document.
+
 # Sprint 18 (20-Apr-2013 - 31-May-2013)
 
 ## Weekly Activities (30-May-2013)
