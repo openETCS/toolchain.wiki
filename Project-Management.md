@@ -6,7 +6,7 @@ ID | Description | Due | Status | Notes
 ---- | ---- | ---- | ---- | ----
 D2.1c | Report on existing methodologies | 31-May-2013 | overdue | There will be few differences to the intermediate version.
 D2.2c | Set of requirements to be fulfilled according to CENELEC standards | 31-May-2013 | overdue |
-D2.3c | Definition of the overall process for the formal description of ETCS and the rail system it works in | 31-May-2013 | delivered| 
+D2.3c | Definition of the overall process for the formal description of ETCS and the rail system it works in | 10-Jun-2013 | not yet due | 
 D2.4c | Definition of the methods used to perform the formal description | 30-Sep-2013 | not yet due|
 D2.5c | Methods and tools benchmarking methodology | 31-Mar-2013 |  delivered |
 D2.6c - D2.9.c | Requirements| 15-May-2013 | delivered | Aggregate of D2.6c - D2.9c
