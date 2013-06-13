@@ -31,7 +31,7 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
  * 9:30 : Quick presentation on the proposed approach and benchmark results
  * 9:45 : First round to define a short list of candidate (ie. eliminate the approach and tools out of the scope of the project or which do not fill some important criteria)
  * 10:00 : Second round to decide the list of approaches and tools maintain for the first release
- * 10:30 : Tool platform evaluation results
+ * 10:30 : Tool platform evaluation results (Cecile)
 * 11:00 Break
 * 11:30 Block 2 :Secondary tools (T7.2) (Marielle) : Activities and planning 
 * 12:00 Lunch
