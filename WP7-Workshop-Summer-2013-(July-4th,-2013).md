@@ -41,7 +41,7 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
   * 30 min Each work groups define its agenda
   * 15 min Fixing the global Agenda 
 * 15:00 Break 
-* 15:30 Block 4  : Means and tools dedicated to SSRS activities 
+* 15:30 Block 4  : Means and tools dedicated to SSRS activities  (Marielle)
  * 15:30 : Presentation of the needs for SSRS activities and planning to decide on the choice of the tools
  * 16:00 : Presentation of the candidates
  * 16:30 : Discussion on the means, tools and way to store and exchange informations (text, excel sheet, xml files,...)
