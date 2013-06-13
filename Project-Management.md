@@ -2,6 +2,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 19 (3-Jun-2013 - 14-Jun-2013)
 
+## Status of WP2 deliverables
+
 ID | Description | Due | Status | Notes
 ---- | ---- | ---- | ---- | ----
 D2.1c | Report on existing methodologies | 31-May-2013 | delivered | 
