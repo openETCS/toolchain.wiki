@@ -42,7 +42,7 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
  * 13:30 - Secondary tools (T7.2): Activities and planning  (Marielle)
  * 14:00 - Quick overview of V&V Process and Safety Process (Marc)
  * 14:15 - Present first draft of criteria (Marielle)
- * 14:30 Present categories of tools and how they may fit together in process and tool chain, prelimnary planning on doing this online. (Marielle)
+ * 14:30 Present categories of tools and how they may fit together in process and tool chain, preliminary planning on doing this online. (Marielle)
 * 15:00 Break
 * **15:30 - 17:00 Block 4: Means and tools dedicated to SSRS activities**
  * 15:30 : Presentation of the needs for SSRS activities and planning to decide on the choice of the tools (Marc)
