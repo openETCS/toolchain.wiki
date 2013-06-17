@@ -4,7 +4,7 @@ This represents openETCS **toochain work package** (WP7)
 
 # Work Package Summary
 * **[Evaluation Timetable](https://github.com/openETCS/model-evaluation/wiki/Benchmark--to-evaluate-model-and-tools):** Maintained by Marielle
-* **Next Event:** [WP7 Workshop Summer 2013](wiki/WP7-Workshop-Summer-2013)
+* **Next Event:** [WP7 Workshop Summer 2013](wiki/WP7-Workshop-Summer-2013-(July-4th,-2013))
 * **Goal:** Language Definition and Tool Chain Development
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
  * Task Leader 1: Marielle Petit-Doche (Primary Tool Chain Analyses and Recommendations)
