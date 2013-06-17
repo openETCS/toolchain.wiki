@@ -1,3 +1,5 @@
+July 4th, 2013 in Paris
+
 # RSVP
 
 Please indicate your attendance here: http://www.doodle.com/9e8z3ih8mhyy5car
