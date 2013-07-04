@@ -10,7 +10,7 @@ I  | Closed Source: Closed source on the critical path is okay if the inputs and
 T | Is SysML formal, and can breaking curves be modelled with it?  Jan Peleska will provide material next month | Jan Peleska | 1-Aug-2013
 D | SysML will be the starting point for a high-level design.  All other means of description will we consider for continuing the tool chain further down. | | No vote against
 T | Over the next weeks, everybody is invited to propose constellations of tools to complete the primary tool chain.  Marielle will distribute further information about this process, and we will discuss the status of this at next week's telco. | Marielle / All | 12-Jul-2013
-I | Alstom supports the choice of SysML, as their internal evaluation concluded that the SysML-Scade tool chain was a viable option.  ERTMS Formal Specs is their backup solution.
+I | **Note: Will be rephrased by Alstom and ERTMS Solutions: ** Alstom supports the choice of SysML, as their internal evaluation concluded that the SysML-Scade tool chain was a viable option.  ERTMS Formal Specs is their backup solution.
 T | As Scade is still in the evaluation, its underlying platform architecture should be considered and evaluated as part of the platform evaluation | Uwe | 12-Jul-2013
 D | Eclipse with the modeling tools will be the development platform. | | No vote against.
 D | If Frameworks are added to Eclipse, the justification should be documented. | | No vote against.
@@ -34,5 +34,6 @@ I | SNCF: Observer / collect WP2 feedback for requirements
 I | EclipseSource: Support implementation, contribute EMF expertise, distribution, QA
 I | Alstom: Enduser
 I | Systerel: End-user, V&V-partner, participate a little to integration (Rodin/Eclipse), analyze tools.
+T | Aggregate the previous items for T7.3, and broadcast the request for support on the mailing list, to make sure that those partners not present have a chance to define their contributions | Cecille | 12-Jul-2013
 T | Clarification needed on how to deal with closed-source solutions.  Do we allow closed-source tools to be on the critical part without alternatives?  Clear no from Klaus-Rüdiger Hase.
 I | Hase: Any closed-source tool can only be a plan B, for every closed-source tool there must be a feasible open source alternative. Steinke: No, this will undo today's work | | 
