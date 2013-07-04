@@ -42,3 +42,4 @@ T | Who volunteers in secondary tool criteria definition?  Who is willing to ass
 T | Bernd will assemble a small team to capture requirements for SSRS tool functionality and data model. | Bernd | 9-Jul-2013
 I | Highest priority with the SSRS is the data model.
 D | First tool to be used for SSRS will be excel
+I | Decision on SSRS tooling will be made by the end of September
