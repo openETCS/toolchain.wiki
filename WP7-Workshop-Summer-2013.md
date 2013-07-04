@@ -4,6 +4,10 @@ July 4th, 2013 in Paris
 
 Please indicate your attendance here: http://www.doodle.com/9e8z3ih8mhyy5car
 
+# Minutes
+
+You find the minutes [here](Wp7-workshop-summer-2013-minutes)
+
 # Location
 
 The workshop will be held in Paris on July 4th, 2013, following the openETCS itea review.
