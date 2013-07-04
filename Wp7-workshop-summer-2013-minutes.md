@@ -26,7 +26,11 @@ I | All4Tec: development of specific user layer (EMF based or similar) Scade and
 I | DB: Early user of tool chain, review, feedback, testing
 I | LAAS: Activity-diagram and state-machine-based model checking, Petri-Net based black-box testing possible as well
 I | Mitshubishi: Enduser of modeling tools, experiments with code generation
-I | Frauenhofer: Executable models in conjunction with Papyrus.
-I | Frauenhofer: End-user, code verification, abstract interpretation, using Frama-C tools
-I | CEA: support Frauenhofer and ERSA with Frama-C.
-I |
+I | Fraunhofer: Executable models in conjunction with Papyrus.
+I | Fraunhofer: End-user, code verification, abstract interpretation, using Frama-C tools
+I | CEA: support Fraunhofer and ERSA with Frama-C.
+I | Institute Telecom: End user of secondary tool chain
+I | SNCF: Observer / collect WP2 feedback for requirements
+I | EclipseSource: Support implementation, contribute EMF expertise, distribution, QA
+I | Alstom: Enduser
+I | Systerel: End-user, V&V-partner, participate a little to integration (Rodin/Eclipse), analyze tools.
