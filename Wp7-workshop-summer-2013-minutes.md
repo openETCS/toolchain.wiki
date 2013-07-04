@@ -37,3 +37,5 @@ I | Systerel: End-user, V&V-partner, participate a little to integration (Rodin/
 T | Aggregate the previous items for T7.3, and broadcast the request for support on the mailing list, to make sure that those partners not present have a chance to define their contributions | Cecille | 12-Jul-2013
 T | Clarification needed on how to deal with closed-source solutions.  Do we allow closed-source tools to be on the critical part without alternatives?  Clear no from Klaus-Rüdiger Hase.
 I | Hase: Any closed-source tool can only be a plan B, for every closed-source tool there must be a feasible open source alternative. Steinke: No, this will undo today's work | | 
+I | WP4 will use SysML (Papyrus) and Scade for their first round in V&V
+
