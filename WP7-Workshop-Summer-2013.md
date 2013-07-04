@@ -22,7 +22,7 @@ The UIC office can be reached by public transportation:
 
 You may also have a look at the [UIC website](http://www.uic.org/spip.php?article1164&lang=en) for travel information.
 
-# Preliminary Workshop agenda
+# Workshop agenda
 
 Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could finish early at 15:00
 
