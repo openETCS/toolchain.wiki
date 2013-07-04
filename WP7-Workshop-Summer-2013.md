@@ -6,7 +6,7 @@ Please indicate your attendance here: http://www.doodle.com/9e8z3ih8mhyy5car
 
 # Minutes
 
-You find the minutes [here](Wp7-workshop-summer-2013-minutes)
+You find the minutes [here](Wp7-workshop-summer-2013-minutes).
 
 # Location
 
