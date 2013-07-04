@@ -45,3 +45,4 @@ D | First tool to be used for SSRS will be excel
 I | Decision on SSRS tooling will be made by the end of September
 I | Stan disagrees with the "First proposal" picture that outlines a SysML - SCADE toolchain.
 I | We have to find out at what point ("going down") SysML has to stop.  Stan states that for im SysML is not usable below "System analysis" stage.
+T | We are open to proposals for alternative tool chains (compared to SysML/SCADE) from system analysis to code generation.
