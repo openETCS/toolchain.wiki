@@ -38,4 +38,4 @@ T | Aggregate the previous items for T7.3, and broadcast the request for support
 T | Clarification needed on how to deal with closed-source solutions.  Do we allow closed-source tools to be on the critical part without alternatives?  Clear no from Klaus-Rüdiger Hase.
 I | Hase: Any closed-source tool can only be a plan B, for every closed-source tool there must be a feasible open source alternative. Steinke: No, this will undo today's work | | 
 I | WP4 will use SysML (Papyrus) and Scade for their first round in V&V
-
+T | Who volunteers in secondary tool criteria definition?  Who is willing to assess?  Please contact Marielle | All, Marielle | 12-Jul-2013
