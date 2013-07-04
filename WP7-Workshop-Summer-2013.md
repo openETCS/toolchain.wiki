@@ -39,9 +39,9 @@ Note: Depending on how much time is needed for T7.1, T7.2 and T7.3, we could fin
  * 11:45 - Task 7.3: Define and develop the tool chain  (Cecile)
 * 12:15 Lunch
 * **13:30 - 15:00 Block 3: Secondary tools, related activities and process**
- * 13:30 - Secondary tools (T7.2): Activities and planning  (Marielle)
- * 14:00 - Quick overview of V&V Process and Safety Process (Marc)
- * 14:15 - Decisions: What tool chain to proceed with for the preliminary V&V Process evaluation? (10 mins, Marc + Jan)
+ * 13:30 - Quick overview of V&V Process and Safety Process (Marc)
+ * 13:45 - Decisions: What tool chain to proceed with for the preliminary V&V Process evaluation? (10 mins, Marc + Jan)
+ * 13:55 - Secondary tools (T7.2): Activities and planning  (Marielle)
  * 14:25 - Present first draft of criteria (Marielle)
  * 14:40 Present categories of tools and how they may fit together in process and tool chain, preliminary planning on doing this online. (Marielle)
 * 15:10 Break
