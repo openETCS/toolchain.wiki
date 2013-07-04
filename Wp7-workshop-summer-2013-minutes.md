@@ -6,7 +6,7 @@ Type | Description | Owner | Deadline
 ---- | ---- | ---- | ----
 I    | Already dropped out: CORE, Why3, GOPPRR, Color Petri Nets 
 D    | We will use Papyrus for SysML modeling (Enterprise Architect will be a fallback in case we encounter a showstopper with Papyrus) | | Vote: 0 in favor of Enterprise Architect
-I  | Closed Source: Closed source on the critical path is okay if the inputs and outputs are documented.  David Metre and Jonas Helming did not agree with this statement.
+I  | Closed Source: Closed source on the critical path is okay if the inputs and outputs are documented.  David Mentré and Jonas Helming did not agree with this statement.
 T | Is SysML formal, and can breaking curves be modelled with it?  Jan Peleska will provide material next month | Jan Peleska | 1-Aug-2013
 D | SysML will be the starting point for a high-level design.  All other means of description will we consider for continuing the tool chain further down. | | No vote against
 T | Over the next weeks, everybody is invited to propose constellations of tools to complete the primary tool chain.  Marielle will distribute further information about this process, and we will discuss the status of this at next week's telco. | Marielle / All | 12-Jul-2013
@@ -25,7 +25,7 @@ I | CEA: Interface incoming and outgoing flows (SysML), possibly with Petri-Nets
 I | All4Tec: development of specific user layer (EMF based or similar) Scade and petri-net based testing, many more ideas.
 I | DB: Early user of tool chain, review, feedback, testing
 I | LAAS: Activity-diagram and state-machine-based model checking, Petri-Net based black-box testing possible as well
-I | Mitshubishi: Enduser of modeling tools, experiments with code generation
+I | Mitsubishi Electric: Enduser of modeling tools, experiments with code generation
 I | Fraunhofer: Executable models in conjunction with Papyrus.
 I | Fraunhofer: End-user, code verification, abstract interpretation, using Frama-C tools
 I | CEA: support Fraunhofer and ERSA with Frama-C.
