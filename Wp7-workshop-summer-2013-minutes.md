@@ -14,4 +14,19 @@ I | Alstom supports the choice of SysML, as their internal evaluation concluded 
 T | As Scade is still in the evaluation, its underlying platform architecture should be considered and evaluated as part of the platform evaluation | Uwe | 12-Jul-2013
 D | Eclipse with the modeling tools will be the development platform. | | No vote against.
 D | If Frameworks are added to Eclipse, the justification should be documented. | | No vote against.
-
+I | Uni Bremen: Interface with RT Tester
+I | Siemens: Review & Test
+I | ERTMS Solutions: Integration of ERTMS Formal Specs, according to the project's needs
+I | TWT: Eclipse Integration Work (ideally with System C)
+I | Uni Rostock: Support executable Models (also with System C)
+I | Uni Braunschweig: Feedback, Petri-net based safety modeling
+I | DLR: Produce common test database to reduce redundancy in testing, make fit for laboratory use
+I | CEA: Interface incoming and outgoing flows (SysML), possibly with Petri-Nets
+I | All4Tec: development of specific user layer (EMF based or similar) Scade and petri-net based testing, many more ideas.
+I | DB: Early user of tool chain, review, feedback, testing
+I | LAAS: Activity-diagram and state-machine-based model checking, Petri-Net based black-box testing possible as well
+I | Mitshubishi: Enduser of modeling tools, experiments with code generation
+I | Frauenhofer: Executable models in conjunction with Papyrus.
+I | Frauenhofer: End-user, code verification, abstract interpretation, using Frama-C tools
+I | CEA: support Frauenhofer and ERSA with Frama-C.
+I |
