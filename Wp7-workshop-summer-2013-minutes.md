@@ -43,3 +43,5 @@ T | Bernd will assemble a small team to capture requirements for SSRS tool funct
 I | Highest priority with the SSRS is the data model.
 D | First tool to be used for SSRS will be excel
 I | Decision on SSRS tooling will be made by the end of September
+I | Stan disagrees with the "First proposal" picture that outlines a SysML - SCADE toolchain.
+
