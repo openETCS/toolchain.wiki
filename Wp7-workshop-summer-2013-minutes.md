@@ -4,4 +4,5 @@
 
 Type | Description | Owner | Deadline
 ---- | ---- | ---- | ----
-D    | Can we select a single SysML tool? | Marielle
+I    | Already dropped out: CORE, Why3, GOPPRR, Color Petri Nets 
+D    | We will use Papyrus for SysML modeling (Enterprise Architect will be a fallback in case we encounter a showstopper with Papyrus) | Vote: 0 in favor of Enterprise Architect
