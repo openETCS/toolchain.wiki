@@ -38,6 +38,7 @@ T | Aggregate the previous items for T7.3, and broadcast the request for support
 T | Clarification needed on how to deal with closed-source solutions.  Do we allow closed-source tools to be on the critical part without alternatives?  Clear no from Klaus-Rüdiger Hase.
 I | Hase: Any closed-source tool can only be a plan B, for every closed-source tool there must be a feasible open source alternative. Steinke: No, this will undo today's work | | 
 I | WP4 will use SysML (Papyrus) and Scade for their first round in V&V
+I | Jonas Helming raised the concern, that once we have chosen a closed source alternative first and start to work with it, that there will be ever a valuable open source alternative
 T | Who volunteers in secondary tool criteria definition?  Who is willing to assess?  Please contact Marielle | All, Marielle | 12-Jul-2013
 T | Bernd will assemble a small team to capture requirements for SSRS tool functionality and data model. | Bernd | 9-Jul-2013
 I | Highest priority with the SSRS is the data model.
