@@ -12,6 +12,7 @@ D | SysML will be the starting point for a high-level design.  All other means o
 T | Over the next weeks, everybody is invited to propose constellations of tools to complete the primary tool chain.  Marielle will distribute further information about this process, and we will discuss the status of this at next week's telco. | Marielle / All | 12-Jul-2013
 I | **Note: Will be rephrased by Alstom and ERTMS Solutions: ** Alstom supports the choice of SysML, as their internal evaluation concluded that the SysML-Scade tool chain was a viable option.  ERTMS Formal Specs is their backup solution.
 T | As Scade is still in the evaluation, its underlying platform architecture should be considered and evaluated as part of the platform evaluation | Uwe | 12-Jul-2013
+T | Uwe will lead the initiative that is analyzing how SysML and Scade can be integrated, and how this fits into the OpenETCS process. Marielle will help him, due to the link with D2.4 and D7.1. | Uwe | 12-Jul-2013
 D | Eclipse with the modeling tools will be the development platform. | | No vote against.
 D | If Frameworks are added to Eclipse, the justification should be documented. | | No vote against.
 I | Uni Bremen: Interface with RT Tester
@@ -44,6 +45,7 @@ T | Bernd will assemble a small team to capture requirements for SSRS tool funct
 I | Highest priority with the SSRS is the data model.
 D | First tool to be used for SSRS will be excel
 I | Decision on SSRS tooling will be made by the end of September
+T | Volunteers wanted for SSRS tools and SSRS support.  Please respond asap. | All | 12-Jul-2013
 I | Stan disagrees with the "First proposal" picture that outlines a SysML - SCADE toolchain.
 I | We have to find out at what point ("going down") SysML has to stop.  Stan states that for im SysML is not usable below "System analysis" stage.
 T | We are open to proposals for alternative tool chains (compared to SysML/SCADE) from system analysis to code generation.
