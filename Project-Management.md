@@ -1,6 +1,64 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 21 (1-Jul-2013 - 12-Jul-2013)
+
+## Weekly Activities (11-Jul-2013)
+
+*    **Preparation of D7.1:** The Paris Workshop kicked off the creation of D7.1., which is due by the end of the month.  We will follow the following timeline:
+ *       19-Jul-2013: The Review version of D7.1 will be complete
+ *       14-Aug-2013: The final version will be released (technically with a 2-week delay, but I believe that this is acceptable in order to have enough time for the review).
+ *       The Tool Selection Process has been described for a while
+*    **Action Items from Paris:** We recorded a number of tasks (see minutes, please note that I updated them once more with IDs).
+ *       T2: You have until Friday to propose alternative toolchains, in particular if they compensate for the lack of openness in Scade.  One alternative has been proposed (see below)
+ *       T6: We need to clarify on how we will deal with closed-source solutions.  This should be captured in D7.1.
+ *       T7: Who volunteers in secondary tool criteria definition? Who is willing to assess? Please contact Marielle.
+ *       T9: Volunteers wanted for SSRS tools and SSRS support. Please respond asap to Marielle.
+*    **Alternative Open-Source tool chain with EFS und Xtend:** On Thursday, Stan proposed an alternative tool chain based on EFS and Eclipse Xtend.
+*    **Telco on D7.1 Monday, 10:00:** We reserved a 2-hour timeslot on Monday to kick off the D7.1 activities.
+
+## Weekly Activities (4-Jul-2013)
+
+* **Paris:** Many of you spent time in Paris this week for PCA, itea review and WP7.
+* **itea Review:** The review went well, congratulations to the team.
+* **WP7 Workshop:** Minutes and tasks are on the WP7 wiki.  Please let me know if you have concerns, but don't edit the wiki directly.
+
+# Sprint 20 (17-Jun-2013 - 28-Jun-2013)
+
+## Weekly Activities (27-Jun-2013)
+
+* **Review of O7.1.3_O7.1.7:** This crucial output has been produced, Review will continue only  until the 30th of June. Please make sure to provide feedback via gitHub tracker - obviously it is less than optimal to have such a short review period.
+* **Paris Meetings next week:** There are a number of meetings taking place next week with respect to itea review, PCA, SSRS and WP7.  Please make sure that you are aware of what is taking place when.  If you have questions, please contact the project office.
+* **WP7 Workshop on Thursday:** Please note the updated agenda.  Also, please make sure that your RSVP (Doodle) is up to date, so that we can get a room of proper size (so far, we have 16 RSVPs).
+* **Next week's telco is canceled due to the Paris meeting.**
+
+## Weekly Activities (20-Jun-2013)
+
+*    **WP2 deliverables accepted by WP7:** At last week's telco we decided to not initiate a separate sign-off for the latest WP2 deliverables.
+*    **Wp4 documents:** These documents are open for comments
+ *       V&V Plan
+ *       Preliminary Safety Evaluation Criteria
+*    **FPP and PCA:** These are close to finalization.
+*    **Dissemination:** A dissemination project has been proposed.
+*    **WP7 Workshop:** The Workshop Agenda has been updated to reflect the needs of WP4.
+*    **Assessments:**  Assessments that are not delivered today (Friday) will not be considered for the benchmark evaluation
+
 # Sprint 19 (3-Jun-2013 - 14-Jun-2013)
+
+## Weekly Activities (13-Jun-2013)
+
+*    **DoW and FPP:** In preparation of the itea review, we noticed some discrepancies between the WP7 DoW and the revised FPP.  We updated both, but would really appreciate if you could also have a look.
+*    **itea Review:** Please make sure that you provide all necessary information to the project office.  In particular, please verify the status of WP7 deliverables.
+*    **Tool Platform Evaluation:** The document for the evaluation of tool platform is now ready for review - please provide plenty of comments and feedback.  This effort is lead by Cecile.
+*   **Secondary Tools:**
+ *       Proposals are being accepted on the wiki page.
+ *       We try to coordinate with WP4 to provide a list of criteria for VnV tools and Safety tools, we have planned to have a preliminary version for the end of June.
+ *       An issue was raised during the VnV telco yesterday: Do we need technical presentations of the candidates for VnV and maybe secondary tools? See agenda below.
+*    **WP2 Deliverables:** WP2 officially delivered all its deliverables in their final version, except D2.4 (which is due in September).  A copy of these deliverables (for reference) was stored in the WP7 repository.  Please note that D2.2 is labeled inside as "intermediate", even though it is the final version.  A status summary has been created on the WP7 project page.
+*    **Model Evaluation:**
+ *       Lots of assessments are still missing: Deadline is 15th of June to have a final version of the document ready for the meeting of July!
+ *       Looks like Why3 evaluation will be dropped in favor of GNATprove.
+ *       Description on Core is still missing
+*    **SafeCap Presentation:** On Tuesday (June 18th) at 10:30, there will be a GotoMeeting-Presentation on SafeCap.  SafeCap is a project that may be of interest to the openETCS community. "The overall aim of the SafeCap project is to develop modelling techniques and tools for improving railway capacity while ensuring that safety standards are maintained."
 
 ## Status of WP2 deliverables
 
