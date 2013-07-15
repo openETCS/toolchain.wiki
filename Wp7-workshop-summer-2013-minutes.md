@@ -49,4 +49,4 @@ T9 | Volunteers wanted for SSRS tools and SSRS support.  Please respond asap. | 
 I | Stan disagrees with the "First proposal" picture that outlines a SysML - SCADE toolchain.
 I | We have to find out at what point ("going down") SysML has to stop.  Stan states that for im SysML is not usable below "System analysis" stage.
 T10 | We are open to proposals for alternative tool chains (compared to SysML/SCADE) from system analysis to code generation.
-I | We'd like to state explicitly that the tools outside Papyrus and Scade are still considered for WP7, including ERTMS Formal Specs, B/Event-B, etc.
+I | We'd like to state explicitly that the tools outside Papyrus and Scade are still considered for WP7, including ERTMS Formal Specs, B/Event-B, System C.
