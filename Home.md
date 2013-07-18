@@ -3,8 +3,9 @@ This page is the entry point for all toolchain related information.
 This represents openETCS **toochain work package** (WP7)
 
 # Work Package Summary
-* **[Evaluation Timetable](https://github.com/openETCS/model-evaluation/wiki/Benchmark--to-evaluate-model-and-tools):** Maintained by Marielle
-* **Next Event:** [WP7 Workshop Summer 2013](wiki/WP7-Workshop-Summer-2013)
+* **Current Activities**
+ * [D7.1 Primary Toolchain Decision](https://github.com/openETCS/toolchain/blob/master/T7.1/D7.1/D7.1.pdf?raw=true) being produced right now - please contribute!
+ * [Secondary Toolchain Activities](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-) are happening right now - please contribute!
 * **Goal:** Language Definition and Tool Chain Development
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
  * Task Leader 1: Marielle Petit-Doche (Primary Tool Chain Analyses and Recommendations)
