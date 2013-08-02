@@ -3,8 +3,8 @@ This page is the entry point for all toolchain related information.
 This represents openETCS **toochain work package** (WP7)
 
 # Work Package Summary
-* **Current Activities**
- * [D7.1 Primary Toolchain Decision](https://github.com/openETCS/toolchain/blob/master/T7.1/D7.1/D7.1.pdf?raw=true) being produced right now - please contribute!
+* **Activities**
+ * Review of [D7.1 Primary Toolchain Decision](https://github.com/openETCS/toolchain/blob/master/T7.1/D7.1) ongoing - please participate.
  * [Secondary Toolchain Activities](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) are happening right now - please contribute!
 * **Goal:** Language Definition and Tool Chain Development
 * **WP Leader:** [Formal Mind](http://formalmind.com) ([Michael Jastram](mailto:michael.jastram@formalmind.com))
