@@ -20,6 +20,7 @@ This page provides an overview of the project status of the openETCS toolchain w
  *       Data, function and requirement management
  *       Safety activities supports page
 * **Case Study for data, function and requirement management:** It was suggested by Marc Behrens to use a case study based on §6 - this has been documented on the wiki.  We need a volunteer to sketch this out.
+
 # Sprint 22 (15-Jul-2013 - 26-Jul-2013)
 
 ## Weekly Activities (25-Jul-2013)
