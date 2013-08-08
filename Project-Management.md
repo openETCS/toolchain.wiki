@@ -1,5 +1,46 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 23 (29-Jul-2013 - 9-Aug-2013)
+
+## Weekly Activities (8-Aug-2013)
+
+*    **D7.1 review ongoing:** The first draft of D7.1 is complete, and currently under review.  Details are documented in the review plan.
+*    **Secondary Toolchain:** The plan and timeline have been documented here.  There are four subpages for the following four categories.  All of these need to be checked, and completed:
+ *       Verification and validation
+ *       Model transformation and code generation
+ *       Data, function and requirement management
+ *       Safety activities supports page
+
+## Weekly Activities (1-Aug-2013)
+
+*    **D7.1 first draft ready:** The first draft of D7.1 is complete, and currently under review.  Details are documented in the review plan.
+*    **Secondary Toolchain:** The plan and timeline have been documented here.  There are four subpages for the following four categories.  All of these need to be checked, and completed:
+ *       Verification and validation
+ *       Model transformation and code generation
+ *       Data, function and requirement management
+ *       Safety activities supports page
+* **Case Study for data, function and requirement management:** It was suggested by Marc Behrens to use a case study based on §6 - this has been documented on the wiki.  We need a volunteer to sketch this out.
+# Sprint 22 (15-Jul-2013 - 26-Jul-2013)
+
+## Weekly Activities (25-Jul-2013)
+
+* **Deliverable D7.1:** For the next few weeks, the deliverable D7.1 will be our main focus.  Everybody is invited to contribute.  You can provide feedback and content via email, gitHub issues, gist or, as a committer, by editing the Latex.
+* **Scope of D7.1:** In particular, please check out pages 1-5, which define the scope of D7.1.  If you disagree with anything written there, please speak up asap.
+* **D7.1 Timeline:** Originally, Appendix-Owners were supposed to have completed their chapters by the 24th, which did not happen.  Therefore, we will give them more time, aiming to complete the document by the end of the month (31-Jul-2013).  We will then have a review until 20-Aug-2013.
+* **Secondary Toolchain:** We are starting the evaluation of secondary tools.  Please find all relevant information in the model-evaluation wiki.  Don't be shy and get involved.
+
+## Weekly Activities (18-Jul-2013)
+
+* **Deliverable D7.1:** For the next few weeks, the deliverable D7.1 will be our main focus.  We now have a total of 3 alternative tool chain proposals (Appendix A - C), all of them assuming Papyrus/SysML as the starting point.
+* **D7.1 Timeline:** We readjusted the timeline to accommodate the author's needs and the fact that Marielle will be on vacation.  While Marielle is gone, I'll assume ownership of D7.1:
+
+ *   24-Jul-2013: Appendix-Owners have completed their Appendices
+ *   31-Jul-2013: First draft of D7.1 complete, start of review phase
+ *   20-Aug-2013: Conclusion of review
+
+* **Secondary Toolchain:** We are starting the evaluation of secondary tools.  Please find all relevant information in the model-evaluation wiki.
+* **Topcased/Polarsys:** There were a few discussions regarding Topcased (tool) and Polarsys (Eclipse Working Group).  Specifically, two elements that are also part of Topcased have been selected for openETCS (Eclipse and Papyrus), and Polarsys and openETCS have similar goals.  There already is some content on this in D7.1.
+
 # Sprint 21 (1-Jul-2013 - 12-Jul-2013)
 
 ## Weekly Activities (11-Jul-2013)
