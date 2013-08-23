@@ -1,5 +1,22 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+
+# Sprint 24 (12-Aug-2013 - 23-Aug-2013)
+
+## Weekly Activities (23-Aug-2013)
+
+*    **D7.1 review ongoing:** The first draft of D7.1 is complete, and currently under review.  Details are documented in the review plan. Review will end Monday 26th evening
+     Issues have been assigned and can be  taken into account.
+*    **T7.2 Secondary Toolchain:** The plan and timeline have been documented here.  There are four subpages for the following four categories.  All of these need to be checked, and completed:
+ *       Verification and validation
+ *       Model transformation and code generation
+ *       Data, function and requirement management
+ *       Safety activities supports page
+ *       A data model will be proposed on github today to benchmark of SSRS supporting tools
+
+*    **T7.3 Toolchain Development:** 
+
+
 # Sprint 23 (29-Jul-2013 - 9-Aug-2013)
 
 ## Weekly Activities (8-Aug-2013)
