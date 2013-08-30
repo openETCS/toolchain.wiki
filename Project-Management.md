@@ -15,7 +15,7 @@ This page provides an overview of the project status of the openETCS toolchain w
  *       Safety activities supports page
  *       A data model will be proposed on github today to benchmark of SSRS supporting tools
 *  some draft version of template of criteria are on github
-*    **T7.3 Toolchain Development:** 
+*    **T7.3 Toolchain Development:**  Beginning of Tool chain architecture plan 
 
 # Sprint 24 (12-Aug-2013 - 23-Aug-2013)
 
