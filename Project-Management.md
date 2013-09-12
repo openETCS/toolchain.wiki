@@ -1,5 +1,20 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 26 (9-Sep-2013 - 20-Sept-2013)
+
+## Weekly Activities (12-Sep-2013)
+
+* **Review of D7.1:** As of this writing, only [4 (primarily technical) issues](https://github.com/openETCS/toolchain/issues?direction=desc&labels=D7.1+Review+%28Round+2%29&sort=created&state=open) remained on D7.1.  It was decided to resolve these bilaterally, without another review meeting.  Once the reviewers approve D7.1., there will be a short period for vetoes, after which D7.1 will be considered delivered.
+* **D7.1 Decisions:** The decisions in D7.1 will not be official, until they have been voted for during the PCA meeting in October.  If anybody plans on voting against, please conteact Michael or the project office, to find a solution.
+*    **WP-Workshops in Braunschweig:** While the [agenda is still being worked on, the date for the Braunschweig workshops (including WP7)](https://github.com/openETCS/validation/wiki/Workshop-on-%22Results-on-VnV-and-Secondary-Toolchain%E2%80%9D) now stands.  Please check out the agenda to decide what you would like to attend, and save the date.
+* **Secondary Tools Criteria:** Marielle published a [draft version of criteria template for secondary tools](https://github.com/openETCS/toolchain/blob/master/T7.2/O7.2.1/O7-2-1.pdf), but raised a number of questions, which we will briefly discuss at tomorrow's telco.
+* **Vacation deputy T7.3:** Cecille will be on vacation until the fall workshop, please contact Jan Peleska with urgent T7.3-related issues.  Have a nice vacation, Cecille.
+
+## Weekly Activities (5-Sep-2013)
+
+*    **Review of D7.1:** A lot of progress has been made on the deliverable D7.1, but a lot of open issues remain.  Please, all help to resolve them.  It's not clear what the conclusion and recommendation will be that all agree on, but the core ideas have been recorded in this wiki page.
+*    **More Review Meetings:** Hopefully, we will conclude the D7.1 review next week.  In tomorrow's telco we will find timeslots, please fill out the Doodle.
+*    **WP-Workshops in Braunschweig:** While the agenda is still being worked on, the date for the Braunschweig workshops (including WP7) now stands.  Please check out the agenda to decide what you would like to attend, and save the date.
 
 # Sprint 25 (26-Aug-2013 - 6-Sept-2013)
 
