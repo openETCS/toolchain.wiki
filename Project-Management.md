@@ -1,6 +1,19 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 27 (23-Sep-2013 - 04-Oct-2013)
+
+## Weekly Activities (26-Sep-2013)
+
+*    **D7.1 Review:** One issue is left open, which will hopefully be resolved at the telco.
+*    **Secondary Toolchain:** Contributors are invited to present their tools, sessions have been set up by Marielle for this purpose.  Also, volunteers are wanted for assessments, please contact Marielle.
+*    **Workshop in Braunschweig:**  The agenda is pretty much complete.
+
 # Sprint 26 (9-Sep-2013 - 20-Sept-2013)
+
+## Weekly Activities (19-Sep-2013)
+
+*    **D7.1 Review:** We are really, really close, only a few issues remain open.
+*    **Secondary Toolchain:* Feedback is coming in on the evaluation criteria.
 
 ## Weekly Activities (12-Sep-2013)
 
