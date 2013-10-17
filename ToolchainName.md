@@ -10,9 +10,9 @@ Thanks for participating!
 
 Please edit below, to add your suggestion of a name for the openETCS toolchain.
 
-Toolchain Name | Author Name
--------------- | -----------
+Toolchain Name | Author Name | Comments
+-------------- | ----------- | ---------
 RailModeller   | Michael Jastram
-OpenRailModeller | Cecile Braunstein (CB)
+OpenRailModeller | Cecile Braunstein (CB) | (mj) +1 - Short ORaMod - oramod.org and .com still available.
 OME: Open Modeller for ETCS | CB
 EOT: ETCS Open Tools | CB
