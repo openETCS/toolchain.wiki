@@ -16,3 +16,5 @@ RailModeller   | Michael Jastram
 OpenRailModeller | Cecile Braunstein (CB) | (mj) +1 - Short ORaMod - oramod.org and .com still available.
 OME: Open Modeller for ETCS | CB
 EOT: ETCS Open Tools | CB
+openRailMod | Matthias GÜDEMAN
+
