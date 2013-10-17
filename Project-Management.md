@@ -2,6 +2,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 28 (07-Oct-2013 - 18-Oct-2013)
 
+## Weekly Activities (17-Oct-2013)
+
+* **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) and engage in the activities.  The timeline has been updated. Tomorrow is the "End of contributions and review on criteria for management tools"
+* **SysML/Papyus Training:** Matthieu is organizing Training sessions.  Please record your [interest and availability](http://doodle.com/3u77bekxwpwwf5ze).
+* **D7.4 Tool chain first release:** We will produce this, according to plan, by the end of October. This will be just a short document, describing where to download which version of Papyrus, how to configure it with ProR, and how to connect it to gitHub. Cecile will drive these activities.
+* **Naming the Toolchain:**  With the release of the tool chain imminent, it would be nice to have a catchy name for it.  Please [make suggestions for a good name](https://github.com/openETCS/toolchain/wiki/ToolchainName).  It may seem silly, but a good name can help to increase awareness, allow us to identify with the tool, make it easier to be found on Google, etc.  Thanks for your contributions!
+
 ## Weekly Activities (10-Oct-2013)
 
 * **Braunschweig Workshop:** This week was dominated by the [workshop](https://github.com/openETCS/validation/wiki/Workshop-on-%22Results-on-VnV-and-Secondary-Toolchain%E2%80%9D), which was covering WP3, WP4, WP5 and WP7 activities.
