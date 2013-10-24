@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 29 (21-Oct-2013 - 01-Nov-2013)
+
+## Weekly Activities (24-Oct-2013)
+
+* **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) and engage in the activities.
+* **Criteria for Management Tools:** The criteria have been completed and are available in  [O7.2.1](https://github.com/openETCS/toolchain/blob/master/T7.2/O7.2.1_Management/O7-2-1_Management.pdf?raw=true)
+* **SysML/Papyus Training:** Matthieu is organizing Training sessions.  Please record your [interest and availability](http://doodle.com/3u77bekxwpwwf5ze).
+* **D7.4 Tool chain first release:**  Please check out and comment the [D7.4 draft](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf).  We will make a preliminary version of this document available by the end of the month and engage in a proper review phase.  It would be great to have a solid document before starting the review, so please comment via the issue tracker.  Cecile is driving these activities.
+* **Naming the Toolchain:**  We have a number of [naming suggestions for the toolchain](https://github.com/openETCS/toolchain/wiki/ToolchainName).  We will try to make a decision tomorrow.  If we don't reach agreement quickly, we will launch a doodle.
+
 # Sprint 28 (07-Oct-2013 - 18-Oct-2013)
 
 ## Weekly Activities (17-Oct-2013)
