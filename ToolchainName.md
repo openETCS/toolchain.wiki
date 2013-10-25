@@ -1,3 +1,11 @@
+# openETCS: openETCS Extended Tool Construction Set
+
+Thanks to David for this suggestion.
+
+Rationale: The name was chosen for two reasons: First, there is no looming problem with respect to trademark issues, as the openETCS trademark is secured; second, Jonas pointed out that there is an unspoken convention for open source projects, to use the same name for project and tool.
+
+# Histoery
+
 With the decision on the primary tooling, we will soon start developing the tool platform.  It's a good idea to give it a name, so that we all know what we are talking about.
 
 So far, we only know that the tool will be based on Eclipse and Papyurus.  Scade is kind of part of it, but as it is not Eclipse-based, it will always stay a separate tool (operating on the same artefacts as out tool, and maybe launched from it).
