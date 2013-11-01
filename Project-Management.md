@@ -2,6 +2,14 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 29 (21-Oct-2013 - 01-Nov-2013)
 
+## Weekly Activities (01-Nov-2013)
+
+* **Naming the Toolchain:**  The toolchain name is openETCS Extended Tool Construction Set, conveniently abbreviated as openETCS.  Thanks to David for the suggestion.
+* **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  The focus is now on V&V tools.
+* **Toolchain Development activities:** We started to sketch out various ideas regarding the development process, using the [Data Dictionary](https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Design-Specification) as the concrete example to play around with.
+* **Backlog Process:** Jonas made a [proposal for a light-weight process](https://github.com/openETCS/ecosystem/wiki/Filling-the-backlog), how the backlog for WP7 will be filled.  Please provide feedback!
+* **Toolchain first release (D7.4):** We will shortly enter the official review phase of D7.4.  Please provide feedback to Cecile.
+
 ## Weekly Activities (24-Oct-2013)
 
 * **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) and engage in the activities.
