@@ -8,7 +8,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  The focus is now on V&V tools.
 * **Toolchain Development activities:** We started to sketch out various ideas regarding the development process, using the [Data Dictionary](https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Design-Specification) as the concrete example to play around with.
 * **Backlog Process:** Jonas made a [proposal for a light-weight process](https://github.com/openETCS/ecosystem/wiki/Filling-the-backlog), how the backlog for WP7 will be filled.  Please provide feedback!
-* **Toolchain first release (D7.4):** We will shortly enter the official review phase of D7.4.  Please provide feedback to Cecile.
+* **Toolchain first release (D7.4):** We will shortly enter the official review phase of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf).  Please provide feedback to Cecile.
 
 ## Weekly Activities (24-Oct-2013)
 
