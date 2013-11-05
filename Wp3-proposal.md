@@ -1,2 +1,0 @@
-* WP3a (WP7) proposal: https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDescriptionOfWork.pdf?raw=true
-* WP3b (WP3) proposal: https://github.com/jastram/wp3/wiki/WP3-Proposal
