@@ -6,4 +6,7 @@
 |[Evaluation of the tool platform against WP2 requirements](../blob/RC_Evaluation_Platform_against_WP2_1/T7.1/O7.1.9/Evaluation_Platform_against_WP2.pdf)| **Final** |
 |[WP7 bibliography bib file] (../blob/master/ToolBox/wp7_bibliography.bib) | In construction |
 |[WP7 glossary](../blob/master/ToolBox/wp7_glossary.tex)  |  In construction |
-|[D7.1] (../blob/master/T7.1/D7.1/D7.1.pdf) | _In construction_
+|[D7.1] (../blob/master/T7.1/D7.1/D7.1.pdf) | _In construction_ |
+| [Software development plan](https://github.com/openETCS/toolchain/blob/master/T7.3/DevelopmentPlan/WP7-ToolChainDevelpmentPlan.pdf) | _In construction_ |
+| [Tool Chain Design Specification](https://github.com/openETCS/toolchain/blob/master/T7.3/ToolChainArchitecture/WP7-Toolchain_architecture.pdf) | _In construction_ |
+| [D7.4](../blob/T7.3/release_1): OpenETCS 1st release| _Review_
