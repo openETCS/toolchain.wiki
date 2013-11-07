@@ -4,10 +4,10 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (7-Nov-2013)
 
-# Sprint 29 (21-Oct-2013 - 01-Nov-2013)
-
 * **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  
 * **Toolchain first release (D7.4):** The official review phase of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf) has started.  Please provide feedback to Cecile.
+
+# Sprint 29 (21-Oct-2013 - 01-Nov-2013)
 
 ## Weekly Activities (01-Nov-2013)
 
