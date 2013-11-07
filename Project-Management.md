@@ -6,6 +6,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  
 * **Toolchain first release (D7.4):** The official review phase of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf) has started.  Please provide feedback to Cecile.
+* **Data Dictionary:** The data dictionary will be used as the first component for WP7 development.
+* **Tool Webpage:** We created a new menu item "tool" on http://openetcs.org and created a corresponding landing page, please check it out.
 
 # Sprint 29 (21-Oct-2013 - 01-Nov-2013)
 
