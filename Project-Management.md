@@ -2,6 +2,17 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 30 (4-Nov-2013 - 15-Nov-2013)
 
+## Weekly Activities (14-Nov-2013)
+
+* **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  
+* **Toolchain first release (D7.4):** The official review phase of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf) will end tomorrow.  Please provide feedback to Cecile, if you have not done so already.
+* **Tool Development activities:** Cecile worked a lot behind the scenes to get things ready for tool development (T7.3).  Here are the details:
+  * **Tool Development Weekly Telcos**  Starting next week, we will have weekly telcos.  We propose Thursdays, 10:00.  We'll discuss tomorrow whether we'll stick with this time slot.  Down the road, we may change to even shorter meetings, multiple times a week (following WP4's example)
+  * **Development Process:** Cecile is working on a lightweight development process, which will be published tomorrow.
+  * **Status Page:** We have a [Status Page](https://github.com/openETCS/toolchain/wiki/7.3-:-Define-and-Develop-the-Tool-chain), which lists the ongoing T7.3 activities.  This will be based on the [Backlog Process](https://github.com/openETCS/ecosystem/wiki/Filling-the-backlog) that Jonas provided.
+  * **Using the Data Dictionary:** We will use the development of the Data Dictionary to test the process.  This resulted in a [Design Specification](https://github.com/openETCS/dataDictionary/wiki/Data-Dictionary-Design-Specification).  Sorry if you can't access it right now, as the Data Dictionary repository is still private.
+* **January Workshop:** If you have not done so already, please mark your calendar for the next face-to-face openETCS event January 15 - 17 in Munich.  This will be a joint workshop for all WPs.
+
 ## Weekly Activities (7-Nov-2013)
 
 * **Secondary Toolchain activities:** Please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  
