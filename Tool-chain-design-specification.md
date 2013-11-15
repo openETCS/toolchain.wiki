@@ -8,7 +8,7 @@ There will be one top-level Eclipse project that defines the openETCS tool, usin
 Components will follow the following convention:
 * The component name as a unique identifier (e.g. DataDictionary, without a space and uppercase)
 * The package name below open.openetcs (same as above, but all lowercase)
-* The Namespace URI in the Ecore model (e.g. http://openetcs.org/schema/<package name>
+* The Namespace URI in the Ecore model (e.g. http://openetcs.org/schema/<package name>)
 
 The other projects are organized and named like typical Eclipse/EMF projects. For instance, for the DataDictionary Component, there would be the following projects:
 
