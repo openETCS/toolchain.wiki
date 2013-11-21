@@ -1,6 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 31 (18-Nov-2013 - 29-Nov-2013)
+
+## Weekly Activities (21-Nov-2013)
+
 # Sprint 30 (4-Nov-2013 - 15-Nov-2013)
+
+* **Toolchain first release complete (D7.4):** The official review of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf) has been completed, the document is now considered delivered.
+* **Secondary Toolchain activities:** Tool presentations continue, please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).  As discussed last week, we made some changes to the process to accelerate the activities and adjusted the timeline.
+* **Toolchain Dataflow:** Cecile created a model [depiciting the dataflow within the toolchain](https://github.com/openETCS/toolchain/tree/master/T7.3/ToolChainArchitecture/OpenETCSOverview).  You need to install Papyrus to view this.  In the near future, you'll be able to use openETCS to view this.
+* **Tool Development Weekly Telcos**  We started with weekly T7.3 telcos Thursdays at 9:30.  If you can participate in these activities, please join us.
+* **Toolchain Ambassador:** We need to make sure that we are aware of outside activities, and that related projects outside openETCS are aware of our work.  I am [looking for a volunteer to take on this role](https://github.com/openETCS/toolchain/issues/203).
+* **January Workshop:** If you have not done so already, please mark your calendar for the next face-to-face openETCS event January 15 - 17 in Munich.  This will be a joint workshop for all WPs.  We started to work on the WP7 agenda, please let us know if you think something important is missing.
 
 ## Weekly Activities (14-Nov-2013)
 
