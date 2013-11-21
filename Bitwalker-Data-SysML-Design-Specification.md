@@ -19,7 +19,6 @@ TODO: The Bitwalker data will be mapped to SysML elements.  This mapping has to 
 
 Actor | Description
 ----- | -----------
-Modeler | Person doing SysML modeling
 Administrator | Person with knowledge of the tool platform
 System | The tool platform (when acting on its own)
 
