@@ -9,9 +9,9 @@ Modeling      | Uwe Steinke
 
 ## Data Model
 
-Data [Bitwalker artefacts](https://github.com/openETCS/dataDictionary/tree/master/Artifacts) are available in C, ScadeStruct and XML.  It does not matter which one we use, we should use the one that is the easiest to parse (probably XML).
+[Bitwalker artefacts](https://github.com/openETCS/dataDictionary/tree/master/Artifacts) are available in C, ScadeStruct and XML.  It does not matter which one we use, we should use the one that is the easiest to parse (probably XML).
 
-TODO: The Bitwalker data will be mapped to SysML elements.  This mapping has to be defined by the domain experts.
+**TODO:** The Bitwalker data will be mapped to SysML elements.  This mapping has to be defined by the domain experts.
 
 **Incremental Approach:**  The domain experts will provide us quickly with only one mapping (e.g. variables to blocks).  This allows us to get started with the implementation of the component's skeleton.  Once this is complete, the SRS team can explore the mapping and decide whether the component works correctly, in principle.  Then the complete mapping can subsequently be implemented.
 
