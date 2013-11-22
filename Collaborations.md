@@ -13,6 +13,8 @@ Responsible (Ambassador): TBD
 
 ## Polarsys
 
+Contact: Jonas Helming volunteered to act as the delegate to Polarsys
+
 ## shift2rail
 
 ## Crystal
