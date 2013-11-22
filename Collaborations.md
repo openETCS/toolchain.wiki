@@ -27,3 +27,6 @@ Contact: Christian El Salloum (AVL List GesmbH)
 
 Contact: Alexander Romanovsky, University of Newcastle
 
+## VeTeSS
+
+Contact: Stefan Rieger volunteered to act as the delegate.
