@@ -8,7 +8,7 @@ EclipseSource | Jonas Helming | Active
 CEA | Christophe Gaston | **No Response** | Left voice mail
 FhG | Alexander Stante | Active | Supporting role in [#204](https://github.com/openETCS/toolchain/issues/204#issuecomment-28982276) for now.
 Systerel | Marielle Petit-Doche | Active | Due to T7.2 activities, no capacity for toolchain development for now.
-Mitsubishi Electric | David Mentre | **No response** | Left Message
+Mitsubishi Electric | David Mentré | Pending | Will join 11/28 Telco
 SQS | Izaskun de la Torre | **No response** | Left Message.  Suggest to take on [#198](https://github.com/openETCS/toolchain/issues/198)
 Uni Bremen  | Cécile Braunstein | Active | Little capacity due to T7.3 leadership
 Formal Mind | Michael Jastram | Active | No capacity due to WP7 leadership
