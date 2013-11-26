@@ -18,6 +18,6 @@ https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDes
 * **[List of Documents](https://github.com/openETCS/toolchain/wiki/List-of-documents)**
 * **Ongoing Activities**
  * [Secondary Toolchain Activities](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) are happening right now - please contribute!
- * [Toolchain first Release](https://github.com/openETCS/toolchain/tree/master/T7.3/release_1)
+ * [Toolchain Development](https://github.com/openETCS/toolchain/wiki/Toolchain-Development)
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
 
