@@ -10,3 +10,5 @@ FhG | Alexander Stante | Active | Supporting role in [#204](https://github.com/o
 Systerel | Marielle Petit-Doche | Active | Due to T7.2 activities, no capacity for toolchain development for now.
 Mitsubishi Electric | David Mentre | **No response** | Left Message
 SQS | Izaskun de la Torre | **No response** | Left Message.  Suggest to take on [#198](https://github.com/openETCS/toolchain/issues/198)
+Uni Bremen  | Cécile Braunstein | Active | Little capacity due to T7.3 leadership
+Formal Mind | Michael Jastram | Active | No capacity due to WP7 leadership
