@@ -1,11 +1,12 @@
 Major contributors to the Toolchain Development recorded their availability in the [Doodle](http://doodle.com/rwskpfb8ta7weqe9).  These are:
 
 Organization | Contact | Status | Notes
-LAAS | Silvano Dal Zilio | No response |
+------------ | ------- | ------ | -----
+LAAS | Silvano Dal Zilio | **No response** | Left voice mail
 TWT  | Stefan Rieger | Pending | Will join 11/28 Telco to announce level of engagement; Responsibility may be transferred to Roberto; capacity is roughly 0.5 PM/month
 EclipseSource | Jonas Helming | Active
-CEA | Christophe Gaston | No Response
-FhG | Alexander Stante | Active | Supporting role for now.
+CEA | Christophe Gaston | **No Response** | Left voice mail
+FhG | Alexander Stante | Active | Supporting role in [#204](https://github.com/openETCS/toolchain/issues/204#issuecomment-28982276) for now.
 Systerel | Marielle Petit-Doche | Active | Due to T7.2 activities, no capacity for toolchain development for now.
-Mitsubishi Electric (David Mentre)
-SQS (Izaskun de la Torre)
+Mitsubishi Electric | David Mentre | **No response** | Left Message
+SQS | Izaskun de la Torre | **No response** | Left Message.  Suggest to take on [#198](https://github.com/openETCS/toolchain/issues/198)
