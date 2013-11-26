@@ -26,13 +26,13 @@ ID | UC-Bitwalker-Data-Initial-Papyrus-Import
 --- | ---------------
 Description | Configure the importing of Bitwalker Data into a Papyrus Project.  This includes the initial import, as well as subsequent automated updates.
 Actor | Administrator
-Success Scenario | 1. The Administrator creates a configuration that connects the Bitwalker Data and the target Papyrus Project
+Steps | 1. The Administrator creates a configuration that connects the Bitwalker Data and the target Papyrus Project
  | 2. The Administrator tests the configuration, until it properly imports/updates the data in Papyrus.
 
 ID | UC-Bitwalker-Data-Update-Papyrus
 --- | ---------------
 Description | Upon regenerating Bitwalker Data, the SysML Model must be updated.
 Actor | System, triggered by changes in the Bitwalker data (?)
-Success Scenario | 1. The System detects a change in the Bitwalker Data.
+State | 1. The System detects a change in the Bitwalker Data.
  | 2. The System invokes an update to the SysML Model, using the configuration created in UC-Bitwalker-Data-Initial-Papyrus-Import.
 
