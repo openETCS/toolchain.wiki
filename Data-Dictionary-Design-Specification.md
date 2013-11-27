@@ -1,1 +1,1 @@
-Migrated to: https://github.com/openETCS/dataDictionary/wiki/Data-Dictionary-Design-Specification
+Migrated to: https://github.com/openETCS/dataDictionary-Tool-Development/wiki
