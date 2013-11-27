@@ -2,12 +2,12 @@ This page provide an overview of all features of the openETCS toolchain. Feature
 
 ## Top-Level Feature
 ## Data Dictionary Management 
-Documentation: https://github.com/openETCS/dataDictionary-Tool-Development/wiki
-Issue Tracker: https://github.com/openETCS/dataDictionary-Tool-Development/issues
+* Documentation: https://github.com/openETCS/dataDictionary-Tool-Development/wiki
+* Issue Tracker: https://github.com/openETCS/dataDictionary-Tool-Development/issues
 
 ## [Papyrus](http://www.eclipse.org/papyrus/)
-Documentation: http://www.eclipse.org/papyrus/usersCorner/usersCornerIndex.php 
-issue Tracker: http://www.eclipse.org/papyrus/support/index.php
+* Documentation: http://www.eclipse.org/papyrus/usersCorner/usersCornerIndex.php 
+* issue Tracker: http://www.eclipse.org/papyrus/support/index.php
 
 
 ### Sub-Feature
