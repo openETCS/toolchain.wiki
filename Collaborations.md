@@ -9,7 +9,7 @@ On this page, collaborations with other projects will be documented.  Each other
 
 ## Polarsys
 
-Delegate: Jonas Helming volunteered to act as the delegate to Polarsys
+Delegate: Jonas Helming
 
 ## shift2rail
 
@@ -31,4 +31,10 @@ Delegate: TBD
 
 ## VeTeSS
 
-Delegate: Stefan Rieger volunteered to act as the delegate.
+Delegate: Stefan Rieger
+
+## EATS FP7 project
+
+Site: http://eats-eu.org/
+
+Delegate: Stan Pinte
