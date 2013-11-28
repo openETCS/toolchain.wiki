@@ -2,6 +2,17 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 31 (18-Nov-2013 - 29-Nov-2013)
 
+## Weekly Activities (28-Nov-2013)
+
+* **Week-long SRS-Meeting in Berlin:** Due to the WP3 meeting in Berlin, some WP7 activities were slowed down this week, as many people are active in both WPs.
+* **Secondary Toolchain activities:** Tool presentations continue, please check out the [Secondary Tools Analyses Wiki page](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses).
+* **Toolchain Dataflow:** Cecile created a model [depicting the dataflow within the toolchain](https://github.com/openETCS/toolchain/tree/master/T7.3/ToolChainArchitecture/OpenETCSOverview).  You need to install Papyrus to view this.
+* **Toolchain Development Scrums:** We know have two "Scrums" for the toolchain development, Tuesdays and Thursdays, at 9:30.  Please join us, if you have resources to participate in the toolchain development.
+* **Toolchain Backlog:** For now, we use the [Toolchain issue tracer](https://github.com/openETCS/toolchain/issues?labels=Toolchain+Development&state=open) as the backlog.  Once activities increase, we will follow [Jonas' Process](https://github.com/openETCS/ecosystem/wiki/Filling-the-backlog), which will track activities in project-specific issue trackers.
+* **Next openETCS Release:** The first Sprint will complete on December 6.  We plan on having a continuous build system set up by then, and a public download site for openETCS.
+* **Delegates for external Projects:** We need to make sure that we are aware of outside activities, and that related projects outside openETCS are aware of our work.  We created a list of [all interesting projects](https://github.com/openETCS/toolchain/wiki/Collaborations).  We still need delegates for shift2rail, Crystal, SafeCap and SAFE.  Any volunteers?
+* **January Workshop:** If you have not done so already, please mark your calendar for the next face-to-face openETCS event January 15 - 17 in Munich.  This will be a joint workshop for all WPs.  We started to work on the WP7 agenda, please let us know if you think something important is missing.  Also, be prepared for more activities to be tugged before or after the event.
+
 ## Weekly Activities (21-Nov-2013)
 
 * **Toolchain first release complete (D7.4):** The official review of [D7.4](https://github.com/openETCS/toolchain/blob/master/T7.3/release_1/WP7-Toolchain_release1.pdf) has been completed, the document is now considered delivered.
