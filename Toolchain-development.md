@@ -13,3 +13,4 @@ SQS | Izaskun de la Torre | Active | Will work on [#198](https://github.com/open
 Uni Bremen  | Cécile Braunstein | Active | Little capacity due to T7.3 leadership
 Formal Mind | Michael Jastram | Active | No capacity due to WP7 leadership
 Institute Telecom  | TODO
+ERTMS Solutions | Laurent Ferier | Active | https://github.com/openETCS/ERTMSFormalSpecs/issues?milestone=2&state=open
