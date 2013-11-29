@@ -38,3 +38,9 @@ Delegate: Stefan Rieger
 Site: http://eats-eu.org/
 
 Delegate: Stan Pinte
+
+## OpenRBC
+
+Site: http://www.openrbc.org/
+
+Delegate: Stan Pinte
