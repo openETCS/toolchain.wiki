@@ -10,7 +10,7 @@ This approach is already used in Eclipse to make primitive types of Java, Ecore,
 
 ### Pros
 + Use of standard UML mechanisms makes it easier to use the artifacts with other tools e.g. other UML Modeler
-+ Checks can be easily written to to ensure for example that only data types from the Data Dictionary are used
++ Checks can be easily written to ensure for example that only data types from the Data Dictionary are used
 + Editor for the Data Dictionary already exists (Papyrus) and new entries can easily be added (Project members have already experience with Papyrus modelling)
 
 ### Cons
