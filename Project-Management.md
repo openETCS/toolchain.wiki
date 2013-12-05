@@ -8,8 +8,9 @@ This page provides an overview of the project status of the openETCS toolchain w
     1. Escalate this issue to the project office, and delay the deadlines further to allow people to catch up.
     2. Acknowledge the problem and, in the spirit of a meritocracy, stop the process.  Instead, we'll simply use tools where there are volunteers, rather than using tools that were identified through a thorough evaluation process.  We would capture the results to date and this decision in D7.2.
   * I feel that option b is the more realistic one.
-* **Toolchain development:** Jonas and his team worked hard to set up a build server for the openETCS tool.  Tomorrow, we should have access to a download that can quickly be installed and is preconfigured with ProR and Papyrus.
+* **Toolchain Development:** Development activities are accelerating, Cecile is active in mobilizing partners.  We now have two "Scrums" for the toolchain development, Tuesdays and Thursdays, at 9:30.  Please join us, if you have resources to participate in the toolchain development.
 * **Toolchain [Feature Overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview):** Cecile created a bitmap of the dataflow, which is shown on the Feature Overview page and allows you to quickly get an overview, without having to install Papyrus.
+* **Toolchain release:** Jonas and his team worked hard to set up a build server for the openETCS tool.  Tomorrow, we should have access to a download that can quickly be installed and is preconfigured with ProR and Papyrus.
 * **Delegates for external Projects:** We still need delegates, see [Collaborations](https://github.com/openETCS/toolchain/wiki/Collaborations).  Any volunteers?
 
 
