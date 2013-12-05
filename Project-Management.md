@@ -1,5 +1,18 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 32 (2-Dec-2013 - 13-Dec-2013)
+
+## Weekly Activities (5-Dec-2013)
+* **Secondary Toolchain: Escalation:**  We have a problem with respect to T7.2.  Quote from Marielle: "Despite different calls, we are lacking (...) assessments and assessors. (...) Indeed, I am now totally  demotivated to spend hours in unused documents."
+ * This opinion was seconded by Jonas, and I agree that we have a problem here that needs to be escalated.  We won't find a solution tomorrow, but we will raise awareness at the weekly meeting and decide on the next steps.  I see roughly two possible courses of action:
+    1. Escalate this issue to the project office, and delay the deadlines further to allow people to catch up.
+    2. Acknowledge the problem and, in the spirit of a meritocracy, stop the process.  Instead, we'll simply use tools where there are volunteers, rather than using tools that were identified through a thorough evaluation process.  We would capture the results to date and this decision in D7.2.
+  * I feel that option b is the more realistic one.
+* **Toolchain development:** Jonas and his team worked hard to set up a build server for the openETCS tool.  Tomorrow, we should have access to a download that can quickly be installed and is preconfigured with ProR and Papyrus.
+* **Toolchain [Feature Overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview):** Cecile created a bitmap of the dataflow, which is shown on the Feature Overview page and allows you to quickly get an overview, without having to install Papyrus.
+* **Delegates for external Projects:** We still need delegates, see [Collaborations](https://github.com/openETCS/toolchain/wiki/Collaborations).  Any volunteers?
+
+
 # Sprint 31 (18-Nov-2013 - 29-Nov-2013)
 
 ## Weekly Activities (28-Nov-2013)
