@@ -3,6 +3,11 @@ This page provide an overview of all features of the openETCS toolchain. Feature
 ## Top-Level Feature
 ![Tool chain Overview](https://raw.github.com/openETCS/toolchain/master/T7.3/ToolChainArchitecture/OpenETCSOverview/ToolChainmodel.png)
 
+
+## Import requirement 2 papyrus
+* Documentation and installation: https://github.com/openETCS/toolchain/wiki/Integration-of-Data-Dictionary-into-Papyrus
+* Issue Tracker: https://github.com/openETCS/toolchain/issues/204
+
 ## Data Dictionary Management 
 * Documentation: https://github.com/openETCS/dataDictionary-Tool-Development/wiki
 * Issue Tracker: https://github.com/openETCS/dataDictionary-Tool-Development/issues
