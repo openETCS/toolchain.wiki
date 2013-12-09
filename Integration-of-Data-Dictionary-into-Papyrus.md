@@ -3,6 +3,7 @@
 # News
 ----------
 A a prototype of the data dictionary online at: https://github.com/astante/openetcs-updatesite
+The source code may be found here : https://github.com/astante/openetcs-datadictionary
 
 To install it, just add https://raw.github.com/astante/openetcs-updatesite/master as an update site and install “Common openETCS Plugins”. After restarting Eclipse, just right click on the UML/SysML model in the Model Explorer and select  Import -> Import Registered Package  and select Subset-026-7. After that you can use the datatypes from the data dictionary. This is the same approach as described here: https://github.com/astante/openetcs-sysml-to-b in the UML Library section.
 
