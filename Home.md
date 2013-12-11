@@ -4,6 +4,8 @@ This represents openETCS **toochain work package** (WP7)
 
 [Feature Overview](wiki/Feature Overview)
 
+[Documentation](wiki/Documentation)
+
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
 * **DoW:** Toolchain [Description of Work](
