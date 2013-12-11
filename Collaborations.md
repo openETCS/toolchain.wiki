@@ -44,3 +44,7 @@ Delegate: Stan Pinte
 Site: http://www.openrbc.org/
 
 Delegate: Stan Pinte
+
+## Amalthea
+
+Delegate: Frank Golatowski
