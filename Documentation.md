@@ -5,7 +5,7 @@ This page introduces the various tools, processes and documentation elements use
 # THE documentation
 
 The main body of the documentation is currently made of:
-* The [openETCS Welcome screen]()
+* The [openETCS Welcome screen](openETCS Welcome Screen)
 
 # Documentation process and tools
 
