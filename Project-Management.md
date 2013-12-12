@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 32 (2-Dec-2013 - 13-Dec-2013)
 
+## Weekly Activities (12-Dec-2013)
+
+* **Toolchain Development:** We completed the first toolchain Sprint, which resulted in [5 resolved issues](https://github.com/openETCS/toolchain/issues?milestone=4&state=closed) and a [downloadable tool](http://openetcs.org/tool/).  Thanks to the team to make this happen.
+* **2nd Toolchain Sprint:** The second sprint is underway.  Please contribute, if you can.  What's already clear is that we do not have enough people with Eclipse development expertise.
+* **High-level Overview:**  Cecile created and maintains the [Toolchain Feature Overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview) that shows what we have and what we are working on.
+
 ## Weekly Activities (5-Dec-2013)
 * **Secondary Toolchain: Escalation:**  We have a problem with respect to T7.2.  Quote from Marielle: "Despite different calls, we are lacking (...) assessments and assessors. (...) Indeed, I am now totally  demotivated to spend hours in unused documents."
  * This opinion was seconded by Jonas, and I agree that we have a problem here that needs to be escalated.  We won't find a solution tomorrow, but we will raise awareness at the weekly meeting and decide on the next steps.  I see roughly two possible courses of action:
