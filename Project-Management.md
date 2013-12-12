@@ -3,7 +3,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 # Sprint 32 (2-Dec-2013 - 13-Dec-2013)
 
 ## Weekly Activities (12-Dec-2013)
-
+**Secondary Toolchain:** Marielle started the work on D7.2, as we decided cut the evaluation process short.
 * **Toolchain Development:** We completed the first toolchain Sprint, which resulted in [5 resolved issues](https://github.com/openETCS/toolchain/issues?milestone=4&state=closed) and a [downloadable tool](http://openetcs.org/tool/).  Thanks to the team to make this happen.
 * **2nd Toolchain Sprint:** The second sprint is underway.  Please contribute, if you can.  What's already clear is that we do not have enough people with Eclipse development expertise.
 * **High-level Overview:**  Cecile created and maintains the [Toolchain Feature Overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview) that shows what we have and what we are working on.
