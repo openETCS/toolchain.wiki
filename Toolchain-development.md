@@ -1,7 +1,7 @@
 Major contributors to the Toolchain Development recorded their availability in the [Doodle](http://doodle.com/rwskpfb8ta7weqe9).  These are:
 
 Organization | Contact | Status | Eclipse Skills | Notes
------------- | ------- | ------ | -----
+------------ | ------- | ------ | ----- | ------
 LAAS | Silvano Dal Zilio | **No response** | ? | Left voice mail
 TWT  | Stefan Rieger | Pending | Yes (Roberto) | Will join 11/28 Telco to announce level of engagement; Responsibility may be transferred to Roberto; capacity is roughly 0.5 PM/month
 EclipseSource | Jonas Helming | Active | Yes
