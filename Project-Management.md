@@ -1,5 +1,13 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 33 (16-Dec-2013 - 20-Dec-2013)
+
+## Weekly Activities (19-Dec-2013)
+
+* **Toolchain Development:** We are about to complete the second toolchain Sprint, as of this writing, [6 issues were resolved](https://github.com/openETCS/toolchain/issues?milestone=6&state=closed).  A new built will be triggered shortly.
+* **No auto-update available yet:** The built-in mechanism for updating has not yet been implemented.  Therefore, you will have to download and install the new version for now.  Your existing data will NOT be deleted - no worries!  Just point your new install to your old workspace. (Pro-Tip: You can also have multiple workspaces).
+* **Christmas Break:** Due to the holidays, there will be no official activities from 20-Dec-2013 - 06-Jan-2014.  This means no WP7 telco this Friday, the next telco will be the WP7 Sprint telco on 07-Jan-2013.  Sprint 3 will start officially on 06-Jan-2013, but I won't stop you from starting earlier.
+
 # Sprint 32 (2-Dec-2013 - 13-Dec-2013)
 
 ## Weekly Activities (12-Dec-2013)
