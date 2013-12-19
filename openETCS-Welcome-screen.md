@@ -1,4 +1,4 @@
-** Note:** you can reopen this page any time via Help | Welcome.
+**Note:** you can reopen this page any time via Help | Welcome.
 
 ### Open Extended Tool Construction Set (openETCS)
 
