@@ -6,6 +6,7 @@ LAAS | Silvano Dal Zilio | **No response** | ? | Left voice mail
 TWT  | Stefan Rieger | Pending | Yes (Roberto) | Will join 11/28 Telco to announce level of engagement; Responsibility may be transferred to Roberto; capacity is roughly 0.5 PM/month
 EclipseSource | Jonas Helming | Active | Yes
 CEA | Mathieu Perrin | Active | Yes | Helps Alexander with Transformation [#204](https://github.com/openETCS/toolchain/issues/204)
+CEA | Mathilde Arnaud |  Active | No | Systems Analysis, Requirements, etc.
 FhG | Alexander Stante | Active | Yes | Supporting role in [#204](https://github.com/openETCS/toolchain/issues/204#issuecomment-28982276) for now.
 Systerel | Marielle Petit-Doche | Active | Yes | Due to T7.2 activities, no capacity for toolchain development for now.
 Mitsubishi Electric | David Mentré | Active | No | Helping Izaskun.  Will act as Stakeholder (Modeling), Tester and Tech Writer
