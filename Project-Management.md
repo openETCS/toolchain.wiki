@@ -1,5 +1,16 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 34 (06-Jan-2014 - 17-Jan-2014)
+
+* **Toolchain Development:** We started the third toolchain Sprint, please check [the issue tracker for activities](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=7&sort=created&state=open).
+* **T7.1:** In preparation of next week Tuesday meeting, please to let Marielle know if some activities and progress have been done for T7.1 since our Braunschweig decision meeting.
+You can have a look on the [deliverable D7.1](https://github.com/openETCS/toolchain/blob/master/T7.1/D7.1/D7.1.pdf) and [the minutes of the meeting](https://github.com/openETCS/governance/blob/master/PCC-Meetings/Minute%2020131008%20PCC.md).  Please provide feedback ideally today, tomorrow the latest.
+* **D7.2:** The report on the [secondary toolchain D7.2](https://github.com/openETCS/toolchain/tree/master/T7.2/D7.2)  is currently in the works.  Please support Marielle with the finalization activities.
+* **D7.3:** The deliverable on toolchain qualification is in the works and due by the end of January.  Cecile will distribute information regarding D7.3 shortly.
+* **Munich Workshop:** I look forward to seeing all of you at next week's workshop.
+
+## Weekly Activities (09-Jan-2014)
+
 # Sprint 33 (16-Dec-2013 - 20-Dec-2013)
 
 ## Weekly Activities (19-Dec-2013)
