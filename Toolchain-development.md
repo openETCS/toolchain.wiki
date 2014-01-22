@@ -7,7 +7,7 @@ Formal Mind | 1.0PY | Michael Jastram | 100% Active | Yes | No capacity due to W
 ERTMS Solutions | 1.0PY | Laurent Ferier | Active | No | https://github.com/openETCS/ERTMSFormalSpecs/issues?milestone=2&state=open
 LAAS | 0.8PY | Silvano Dal Zilio | **No response** | ? | Several attempts of contact failed, escalated to project office.
 SQS | 0.7PY | Izaskun de la Torre | Active | No | Stopped working on #198.  Someone new will join soon.
-University of Rostock | 0.7PY |
+University of Rostock | 0.7PY | Alexander Nitsch | Active | No | Generating SystemC-Code from SysML in close cooperation with TWT. 
 Uni Bremen | 0.6PY | Cécile Braunstein | Active | No | Little capacity due to T7.3 leadership
 Mitsubishi Electric | 0.5PY | David Mentré | Active | No | Will act as Stakeholder (Modeling), Tester and Tech Writer
 Systerel | 0.5PY | Marielle Petit-Doche | Active | Yes | Due to T7.2 activities, no capacity for toolchain development for now.
