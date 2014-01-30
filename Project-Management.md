@@ -2,6 +2,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 35 (20-Jan-2014 - 31-Jan-2014)
 
+## Weekly Activities (30-Jan-2014)
+
+* **Pace of development:** This is still a problem. In particular, so far only one issue has been resolved in this sprint (I expect a second tomorrow). There is still a mismatch between pledged resources (according to itea) and actual engagement of partners.  See the [List of Partners](https://github.com/openETCS/toolchain/wiki/Toolchain-development).
+* **Qualification Process Document:** [This is now on gitHub](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3).  Please send your suggestions to Cecile before the official review launch on Friday 7th February.
+* **Traceability Workshop in Paris:** The Paris SysML training has been shortened slightly, to make room for a Traceability Workshop on Thursday, February 6th, in the afternoon (start time TBD).  Please indicate your participation [in this doodle](http://doodle.com/cxp7vqnkg5f3vvy9).
+* **D7.2 help wanted:**  D7.2 is open to contribution from volunteers. They can contact Marielle in any case of trouble.
+
 ## Weekly Activities (24-Jan-2014)
 
 * **Tool Development Sprint 3 complete:** The third tool sprint has been completed, [11 issues have been resolved](https://github.com/openETCS/toolchain/issues?milestone=7&state=closed).
