@@ -36,6 +36,32 @@ Is this a duplicate to "robustness"
 * We need baselining
 
 ## Use Cases
+* Coverage of Requirements by Model / Test Cases
+* Based on text-strings
+
+* Subset --> Refined Requirement + Decision
+ * Derive (N:M) [Source,Target] N <= M
+ * Refine(1:1) [Source,Target]
+ * Gathering(N:M) [Source,Target] N > M
+ * New Requirements(N:M) [Source,Target]
+
+* Req -> SysML
+ * Requirement Model -> Design Model <- Test Model
+ Internal and External References
+  use satisfy link in model ( source, target, status?)
+  also has to consider traces inside model
+
+
+### Tools
+
+### Artifacts
+
+* Requirements
+* Refined Requirements
+* Specifications
+* Implementation
+* Tests
+* Test Cases / Test Sequences
 
 ## Some Data Models
 
