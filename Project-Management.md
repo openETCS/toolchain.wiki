@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 36 (03-Feb-2014 - 14-Feb-2014)
+
+* **Activities in Paris:** Many WP7 participants attended the SysML and Traceability workshops in Paris.  Therefore, there were few activities.
+* **Tool Development Sprint 4 complete:** The forth tool sprint has been completed.  Unfortunately, only [2 issues have been resolved](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=8&page=1&sort=created&state=closed).  We still have a major problem engaging all partners who have WP7 resources.
+* **Qualification Process Document:** [This is now on gitHub](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3).  Like with the other activities, engagement is at an all-time low.  **If you have WP7 resources, please read the document and provide feedback**.
+* **D7.2:**  D7.2 is open to contribution from volunteers. Likewise: **If you have WP7 resources, please read the document and provide feedback at the least.**  Even better we still active need contributions.  Please engage.
+* **Engage:** If you would like to contribute but don't know how, please [Check out the open issues](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=&page=1&sort=created&state=open), participate in the telcos on Tuesdays and Thursdays (9:30) as well as Friday (11:00), or contact Cecile or me directly.
+
+## Weekly Activities (06-Jan-2014)
+
 # Sprint 35 (20-Jan-2014 - 31-Jan-2014)
 
 ## Weekly Activities (30-Jan-2014)
