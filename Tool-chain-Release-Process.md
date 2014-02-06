@@ -1,4 +1,3 @@
-## Tool chain Releases Process
 The basic release process of the OpenETCS tool chain proceeds as follow:
 * 1. Create a milestone after every Sprint (every two weeks) : Every sprint terminates with a _Milestone releases_
 * 2. Select a date for the next _Release_
