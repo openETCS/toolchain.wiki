@@ -8,10 +8,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
   -  End of Sprint 5
 
 ### Proposed topics for next session
-* **18.02.14 **
+* **18.02.14**
   - Traceability 
 
-* **20.02.14 **  
+* **20.02.14**  
   - Next release
   - Release process
   - Roadmap and tool chain overview
