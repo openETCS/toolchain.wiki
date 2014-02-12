@@ -14,3 +14,7 @@ The main body of the documentation is currently made of:
 The process to produce final documentation from documentation elements is not created yet.
 
 See the list of all issues related to documentation for details: https://github.com/openETCS/toolchain/issues?labels=Documentation&page=1&state=open
+
+## Release process
+The release process is defined [here](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process) but not complete yet.
+
