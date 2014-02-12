@@ -2,8 +2,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **13.02.14** 
-__End of Sprint 5__
+* **13.02.14** _End of Sprint 5_
   - Documentation Management
   - Papyrus Specific issues 
   
@@ -20,8 +19,7 @@ __End of Sprint 5__
 * **25.02.14**
   - Tool chain Test plan 
 
-* **27.02.14**  
-__End of Sprint 6__
+* **27.02.14**  _End of Sprint 6_
  
 
 ### Passed event
