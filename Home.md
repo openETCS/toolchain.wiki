@@ -6,7 +6,7 @@ This represents openETCS **toochain work package** (WP7)
 
 [Documentation](wiki/Documentation)
 
-[Scrum Weekly telco]
+[Scrum Weekly telco](wiki/Scrum-Weekly-Telco)
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
