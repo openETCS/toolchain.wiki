@@ -4,6 +4,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (13-Feb-2014)
 
+* **Tool Development Sprint 5 about to complete:** The fifth tool sprint will complete this week, so far, [5 issues have been resolved](https://github.com/openETCS/toolchain/issues?direction=desc&milestone=9&page=1&sort=created&state=closed).
+* **Update on Architecture:** Stefan and Cecile have revised the [Feature Overview](https://github.com/openETCS/toolchain/wiki/Feature%20Overview) and are working on the architecture.
 * **Requirement-SysML-Traceability:** A solution for traceability [#274](https://github.com/openETCS/toolchain/issues/274) will be implemented - please provide feedback by 17-Feb-2014.  If no major objections arise, this will be implemented as part of the next tool sprint.
 * **Toolchain Development Sprint:** The time for the toolchain sprints (9:30) was select to avoid conflict with WP4 telcos, but those don't exist any more.  We may change the times of those telcos.
 * **WP7 Wiki entry page:**  This is a reminder that the WP7 front page is actively maintained to make it easy to find relevant information.
