@@ -2,7 +2,14 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 36 (03-Feb-2014 - 14-Feb-2014)
 
-## Weekly Activities (06-Jan-2014)
+## Weekly Activities (13-Feb-2014)
+
+* **Requirement-SysML-Traceability:** A solution for traceability [#274](https://github.com/openETCS/toolchain/issues/274) will be implemented - please provide feedback by 17-Feb-2014.  If no major objections arise, this will be implemented as part of the next tool sprint.
+* **Toolchain Development Sprint:** The time for the toolchain sprints (9:30) was select to avoid conflict with WP4 telcos, but those don't exist any more.  We may change the times of those telcos.
+* **WP7 Wiki entry page:**  This is a reminder that the WP7 front page is actively maintained to make it easy to find relevant information.
+
+
+## Weekly Activities (06-Feb-2014)
 
 * **Activities in Paris:** Many WP7 participants attended the SysML and Traceability workshops in Paris.  Therefore, there were few activities.
 * **Tool Development Sprint 4 complete:** The forth tool sprint has been completed.  Unfortunately, only [2 issues have been resolved](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=8&page=1&sort=created&state=closed).  We still have a major problem engaging all partners who have WP7 resources.
