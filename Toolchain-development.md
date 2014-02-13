@@ -17,3 +17,4 @@ EclipseSource | 0.1PY | Jonas Helming | Active | Yes
 Institute Telecom | 0.1PY
 Alstom | 0.1PY |
 Alstom Transport | 0.1PY
+enseeiht | | Marc Pantel | Active | Yes | Being discussed right now.
