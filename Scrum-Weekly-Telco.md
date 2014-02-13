@@ -1,4 +1,13 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
+
+### Upcoming session
+_______
+* **18.02.14 9:30**
+  - Papyrus issue
+  - Model versionning
+
+_______________________
+
 ### How to participate
 **Tuesday** | **Thursday**
 ------------|--------------
@@ -10,11 +19,6 @@ France: +33 (0) 182 880 455      | France: +33 (0) 182 880 459
 Italy: +39 0 699 36 98 80        | Italy: +39 0 553 98 95 67
 Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
-
-### Upcoming session
-* **18.02.14 9:30**
-  - Papyrus issue
-  - Model versionning
 
 ### Proposed topics for next session
 
