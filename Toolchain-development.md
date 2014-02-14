@@ -6,7 +6,6 @@ CEA | 1.0PY | Mathieu Perrin, Mathilde Arnaud | Active | Yes | Mathieu: Helps Al
 Formal Mind | 1.0PY | Michael Jastram | 100% Active | Yes | No capacity due to WP7 leadership
 ERTMS Solutions | 1.0PY | Laurent Ferier | Active | No | https://github.com/openETCS/ERTMSFormalSpecs/issues?milestone=2&state=open
 LAAS | 0.8PY | Silvano Dal Zilio | Reengaging | ? | 
-
 SQS | 0.7PY | Izaskun de la Torre | Active | Yes | A group of 3 people will collaborate in the WP7 activities and the expected contribution is 8 hours/week each one. They have knowledge in java, eclipse IDE, Jenkins and in technical writing. 
 University of Rostock | 0.7PY | Alexander Nitsch | Active | No | Generating SystemC-Code from SysML in close cooperation with TWT. 
 Uni Bremen | 0.6PY | Cécile Braunstein | Active | No | Little capacity due to T7.3 leadership
