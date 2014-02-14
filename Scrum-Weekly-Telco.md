@@ -3,8 +3,14 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **18.02.14 9:30**
-  - Papyrus issue
+  - Papyrus specific issues
   - Model versionning
+  - Documentation
+
+* **20.02.14**  
+  - Data dictionary 
+  
+
 
 _______________________
 
@@ -22,15 +28,13 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **20.02.14**  
-  - Next release
-  - Release process
-  - Roadmap and tool chain overview
-
 * **25.02.14**
   - Tool chain Test plan 
 
 * **27.02.14**  _End of Sprint 6_
+  - Next release
+  - Release process
+  - Roadmap 
  
 
 ### Passed event
