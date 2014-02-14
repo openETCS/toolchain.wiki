@@ -6,7 +6,7 @@ h2.    Installation
 
 h2.    Tutorial
 
-h2.	Basic Tasks
+h2. Basic Tasks
 
 
 * Versioning (git)
