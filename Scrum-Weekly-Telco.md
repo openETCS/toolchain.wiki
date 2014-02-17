@@ -3,11 +3,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **18.02.14 9:30**
-  - Papyrus specific issues
   - Model versionning
   - Documentation
 
 * **20.02.14 09:30**  
+  - Papyrus specific issues
   - Data dictionary 
   - Traceability
   
