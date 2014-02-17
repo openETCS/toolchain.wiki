@@ -3,6 +3,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **18.02.14 9:30**
+  - ProR traceability [#274](https://github.com/openETCS/toolchain/issue/274)
   - Model versionning
   - Documentation
 
