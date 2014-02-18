@@ -2,16 +2,14 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
-* **18.02.14 9:30**
-  - ProR traceability [#274](https://github.com/openETCS/toolchain/issue/274)
-  - Model versionning
-  - Documentation
-
 * **20.02.14 09:30**  
   - Papyrus specific issues
   - Data dictionary 
   - Traceability
   
+* **25.02.14**
+  - Documentation
+  - Tool chain Test plan 
 
 
 _______________________
@@ -30,9 +28,6 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **25.02.14**
-  - Tool chain Test plan 
-
 * **27.02.14**  _End of Sprint 6_
   - Next release
   - Release process
@@ -40,6 +35,10 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
  
 
 ### Passed event
+* **18.02.14 9:30**
+  - ProR traceability [#274](https://github.com/openETCS/toolchain/issue/274)
+  - Model versionning
+  - Documentation
 * **13.02.14** _End of Sprint 5_
   - Tracebility
   - Bitwlker data dictionnary point 
