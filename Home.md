@@ -6,6 +6,8 @@ This represents openETCS **toochain work package** (WP7)
 
 [Documentation](wiki/Documentation)
 
+[Release notes](https://github.com/openETCS/toolchain/blob/master/tool/releasenote/releasenotes.org)
+
 [Scrum Weekly telco](wiki/Scrum-Weekly-Telco)
 
 # Work Package Summary
