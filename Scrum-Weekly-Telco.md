@@ -3,12 +3,12 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **20.02.14 09:30**  
-  - Papyrus specific issues
-  - Data dictionary 
+  - Papyrus specific issues [#263](https://github.com/openETCS/toolchain/issues/263)
+  - Data dictionary [#282](https://github.com/openETCS/toolchain/issues/282) [#288](https://github.com/openETCS/toolchain/issues/288)
   - Traceability
   
 * **25.02.14**
-  - Documentation
+  - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240)
   - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
   - Tool chain Test plan 
 
