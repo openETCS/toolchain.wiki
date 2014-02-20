@@ -2,11 +2,6 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
-* **20.02.14 09:30**  
-  - Collaborative work with modeling
-  - Papyrus specific issues [#263](https://github.com/openETCS/toolchain/issues/263)
-  - Data dictionary [#282](https://github.com/openETCS/toolchain/issues/282) [#288](https://github.com/openETCS/toolchain/issues/288)
-  - Traceability
   
 * **25.02.14**
   - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
@@ -34,8 +29,19 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
   - Release process
   - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
  
+* **04.03.14**
+  - Data dictionnary status
+  - Collaborative work with modeling [#294](https://github.com/openETCS/toolchain/issues/294)
 
+* **06.03.14**
+  - Documentation status [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
 ### Passed event
+* **20.02.14 09:30**  
+  - Collaborative work with modeling
+  - Papyrus specific issues [#263](https://github.com/openETCS/toolchain/issues/263)
+  - Data dictionary [#282](https://github.com/openETCS/toolchain/issues/282) [#288](https://github.com/openETCS/toolchain/issues/288)
+  - Traceability
+
 * **18.02.14 9:30**
   - ProR traceability [#274](https://github.com/openETCS/toolchain/issue/274)
   - Model versionning
