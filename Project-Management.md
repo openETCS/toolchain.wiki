@@ -10,6 +10,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **WP7 development telcos:** We changed the structure of the development telcos, by giving each telco a focus.  This allows partners to only attend those telcos that affect their activities.  Cecile set up and maintains a [Development wiki page](https://github.com/openETCS/toolchain/wiki/Scrum-Weekly-Telco) for this purpose.  The page also shows the dial-in information for your convenience.
 * **D2.4 approved:** The review of [D2.4, OpenETCS methods](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf?raw=true) has been concluded.  As the toolchain is supposed to support the process described in D2.4, all WP7 partners should make themselves familiar with it.
 * **D7.2 now official:** There have been no further contribution to D7.2 since our review in January.  Therefore, the deliverable will now be uploaded to itea.  Note that, due to the nature of the secondary toolchain, we will still allow subsequent contributions to this deliverable.  Thanks to Marielle for driving this deliverable!
+* **D7.3 review ongoing:**  Please [provide your feedback regarding the ongoing D7.3 review](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3).
 
 # Sprint 36 (03-Feb-2014 - 14-Feb-2014)
 
