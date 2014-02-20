@@ -8,7 +8,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **JRE Problems resolved:**  It looks like the JRE Problems have been resolved.  Due to some changes, we strongly encourage everyone to download a new version of the toolchain, rather than to use the update mechanism.  This will not affect the workspace, so this should not at all affect your workspace (unless you place it in your installation directory, which is the default, I believe.  So be careful!)
 * **WP7 parcicipation:** We now have all partners engaged that have significant WP7 resources.  They will help with Documentation (SQS), Traceability (University Toulouse) and Data Dictionary (LAAS)
 * **WP7 development telcos:** We changed the structure of the development telcos, by giving each telco a focus.  This allows partners to only attend those telcos that affect their activities.  Cecile set up and maintains a [Development wiki page](https://github.com/openETCS/toolchain/wiki/Scrum-Weekly-Telco) for this purpose.  The page also shows the dial-in information for your convenience.
-
+* **D2.4 approved:** The review of [D2.4, OpenETCS methods](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf?raw=true) has been concluded.  As the toolchain is supposed to support the process described in D2.4, all WP7 partners should make themselves familiar with it.
 
 # Sprint 36 (03-Feb-2014 - 14-Feb-2014)
 
