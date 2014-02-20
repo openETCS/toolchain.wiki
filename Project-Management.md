@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 37 (17-Feb-2014 - 28-Feb-2014)
+
+## Weekly Activities (20-Feb-2014)
+
+* **Tool Development Sprint 5 complete:** The fifth tool is now complete, [8 issues have been resolved](https://github.com/openETCS/toolchain/issues?milestone=9&state=closed).
+* **JRE Problems resolved:**  It looks like the JRE Problems have been resolved.  Due to some changes, we strongly encourage everyone to download a new version of the toolchain, rather than to use the update mechanism.  This will not affect the workspace, so this should not at all affect your workspace (unless you place it in your installation directory, which is the default, I believe.  So be careful!)
+* **WP7 parcicipation:** We now have all partners engaged that have significant WP7 resources.  They will help with Documentation (SQS), Traceability (University Toulouse) and Data Dictionary (LAAS)
+* **WP7 development telcos:** We changed the structure of the development telcos, by giving each telco a focus.  This allows partners to only attend those telcos that affect their activities.  Cecile set up and maintains a [Development wiki page](https://github.com/openETCS/toolchain/wiki/Scrum-Weekly-Telco) for this purpose.  The page also shows the dial-in information for your convenience.
+
+
 # Sprint 36 (03-Feb-2014 - 14-Feb-2014)
 
 ## Weekly Activities (13-Feb-2014)
