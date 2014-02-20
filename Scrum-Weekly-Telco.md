@@ -3,6 +3,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **20.02.14 09:30**  
+  - Collaborative work with modeling
   - Papyrus specific issues [#263](https://github.com/openETCS/toolchain/issues/263)
   - Data dictionary [#282](https://github.com/openETCS/toolchain/issues/282) [#288](https://github.com/openETCS/toolchain/issues/288)
   - Traceability
