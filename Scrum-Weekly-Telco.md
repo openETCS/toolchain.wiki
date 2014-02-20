@@ -9,7 +9,6 @@ _______
   
 * **25.02.14**
   - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
-  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
   - Tool chain Test plan 
 
 
@@ -32,7 +31,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 * **27.02.14**  _End of Sprint 6_
   - Next release
   - Release process
-  - Roadmap 
+  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
  
 
 ### Passed event
