@@ -2,6 +2,7 @@
 
 * Provide Customers (WP3 and WP4) with what they need
 * Use our (WP7) resources as effectively as possible
+* Fulfill our obligations according to Project Proposal
 
 # Obligations from DoW
 
