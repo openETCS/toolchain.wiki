@@ -1,12 +1,12 @@
-h2.    Overview
+==Overview==
 
-h2.    Installation
+==Installation==
 
 * System Requirements
 
-h2.    Tutorial
+==Tutorial==
 
-h2. Basic Tasks
+==Basic Tasks==
 
 
 * Versioning (git)
@@ -17,12 +17,12 @@ h2. Basic Tasks
 
 * Tracing (ReqCycle)
 
-h2. FAQ
+==FAQ==
 
 * Troubleshooting
-        
+
 * ETCS  
-  
+
 * openETCS
-  
-h2. Further Reading
+
+==Further Reading==
