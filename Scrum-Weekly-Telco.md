@@ -3,9 +3,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
   
-* **25.02.14**
-  - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
-  - Tool chain Test plan 
+* **27.02.14**  _End of Sprint 6_
+  - Next release
+  - Release process
+  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
+
 
 
 _______________________
@@ -24,19 +26,21 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **27.02.14**  _End of Sprint 6_
-  - Next release
-  - Release process
-  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
  
 * **04.03.14**
-  - Data dictionnary status
-  - Collaborative work with modeling [#294](https://github.com/openETCS/toolchain/issues/294)
-
-* **06.03.14**
   - Documentation status [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
+ 
+* **06.03.14**
+ - Data dictionary status
+ - Collaborative work with modeling [#294](https://github.com/openETCS/toolchain/issues/294) [#290](https://github.com/openETCS/toolchain/issues/290)
+
+* **11.03.14**
+* **13.03.14** _End of Sprint 7_
 
 ### Passed event
+* **11.03.14**
+  - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
+
 * **20.02.14 09:30**  
   - Collaborative work with modeling
   - Papyrus specific issues [#263](https://github.com/openETCS/toolchain/issues/263)
