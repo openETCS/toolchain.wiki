@@ -4,6 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 _______
   
 * **27.02.14**  _End of Sprint 6_
+  - Tracebility with PRO-R and Papyrus
   - Next release
   - Release process
   - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
