@@ -2,6 +2,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 37 (17-Feb-2014 - 28-Feb-2014)
 
+## Weekly Activities (27-Feb-2014)
+
+* **Tool Development Sprint 6 about to complete:** The sixth tool sprint will complete this week, so far, [4 issues have been resolved](https://github.com/openETCS/toolchain/issues?milestone=10&page=1&state=closed).
+* **D7.2 about to complete:** The issues regarding D7.2 that surfaced last week have been addressed.  Unless there are objections at the Friday Telco, it will be uploaded to itea.  Thanks to Marielle for driving this deliverable, and to everybody who contributed!
+* **D7.3 review ongoing:**  Please [provide your feedback regarding the ongoing D7.3 review](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3).
+* **Documentation Infrastructure:** SQS (lead by Izaskun) has problems resolving [#241](https://github.com/openETCS/toolchain/issues/241).
+
 ## Weekly Activities (20-Feb-2014)
 
 * **Tool Development Sprint 5 complete:** The fifth tool is now complete, [8 issues have been resolved](https://github.com/openETCS/toolchain/issues?milestone=9&state=closed).
