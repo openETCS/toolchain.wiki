@@ -1,0 +1,39 @@
+A workshop for training WP7 partners who want to contribute to openETCS with software development.
+
+### Objective
+
+The goal of this workshop is to get Partners to a point where they can contribute to the openETCS code base.
+
+### Format
+
+The training will take place as a three-day workshop, reflecting our experience with the SysML training, that this is the maximum possible, with respect to travel and endurance of participants.
+
+This knowledge cannot be transferred in three days, no way.  Therefore, participants are required to prepare accordingly.
+
+### Prerequisites for participants
+
+To make the workshop effective, I envision the following prerequisites for participants:
+
+* Basic understanding of Eclipse RCP programming is required.  Participants should have read "Eclipse 4 RCP" (Lars Vogel and Mike Milinkovich), or a similar book (Jonas, can you make a recommendation?)
+* Basic understanding of the Eclipse Modeling Framework.  Participants should have read the EMF Book by Ed Merks et.al.  At a minimum, they should read the first chapter, which is available for free as a PDF.
+* Participants should set up an Eclipse Development Environment for openETCS on their laptops that they will bring for the training.
+* Participants should be able to: (1) Start openETCS from their IDE; (2) Build the openETCS product on their computer using Maven.
+
+### Structure of the training
+
+We will look for a few small programming tasks, that we are going to use as a case study.  Examples are, from very easy to increasingly difficult:
+
+* Update the documentation of the various plug-ins and features (description, license information, etc.).
+* Make a customization to the user interface (e.g. create a new Perspective for openETCS, hook an Action with a link to the openETCS website into the GUI, etc.)
+* Make a small modification to an EMF model, and regenerate the code (e.g. improve the label of an element of the DataDicitionary model).
+
+### Trainers
+
+We must identify one or more trainers.  Candidates are:
+
+* Matthieu Perin (not yet asked)
+* Jonas Helming (not yet asked)
+
+* Michael Jastram (funding missing)
+
+, and a location for the training.
