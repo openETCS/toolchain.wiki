@@ -4,6 +4,14 @@ A workshop for training WP7 partners who want to contribute to openETCS with sof
 
 The goal of this workshop is to get Partners to a point where they can contribute to the openETCS code base.
 
+### Are you interested in participating?
+
+If so, please enter your name here:
+
+* Person 1
+* Person 2
+* ...
+
 ### Format
 
 The training will take place as a three-day workshop, reflecting our experience with the SysML training, that this is the maximum possible, with respect to travel and endurance of participants.
