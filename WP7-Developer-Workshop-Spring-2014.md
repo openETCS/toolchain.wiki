@@ -36,7 +36,7 @@ We must identify one or more trainers.  Candidates are:
 * Alexander Stante (not yet asked)
 * Michael Jastram (need funding)
 
-# Locations
+### Locations
 
 We need a location that offers enough space for the participants (I doubt that it will be more than 5) and an infrastructure to support it.  So far we have offers from:
 
