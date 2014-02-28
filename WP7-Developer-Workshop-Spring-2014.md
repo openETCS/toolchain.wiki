@@ -8,7 +8,7 @@ The goal of this workshop is to get Partners to a point where they can contribut
 
 If so, please enter your name here:
 
-* Person 1
+* Cécile Braunstein
 * Person 2
 * ...
 
