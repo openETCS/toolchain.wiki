@@ -33,7 +33,12 @@ We must identify one or more trainers.  Candidates are:
 
 * Matthieu Perin (not yet asked)
 * Jonas Helming (not yet asked)
+* Alexander Stante (not yet asked)
+* Michael Jastram (need funding)
 
-* Michael Jastram (funding missing)
+# Locations
 
-, and a location for the training.
+We need a location that offers enough space for the participants (I doubt that it will be more than 5) and an infrastructure to support it.  So far we have offers from:
+
+* Deutsche Bahn (Munich)
+* LAAS (Toulouse)
