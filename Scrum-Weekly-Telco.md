@@ -2,14 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
-  
-* **27.02.14**  _End of Sprint 6_
-  - Tracebility with PRO-R and Papyrus
-  - Next release
-  - Release process
-  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
-
-
+ 
+* **04.03.14**
+  - Documentation status [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285) 
 
 _______________________
 
@@ -27,10 +22,6 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
- 
-* **04.03.14**
-  - Documentation status [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
- 
 * **06.03.14**
  - Data dictionary status
  - Collaborative work with modeling [#294](https://github.com/openETCS/toolchain/issues/294) [#290](https://github.com/openETCS/toolchain/issues/290)
@@ -40,6 +31,13 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 * **13.03.14** _End of Sprint 7_
 
 ### Passed event
+
+* **27.02.14**  _End of Sprint 6_
+  - Tracebility with PRO-R and Papyrus
+  - Next release
+  - Release process
+  - [Roadmap](https://github.com/openETCS/toolchain/blob/master/T7.3/Roadmap/oetcs_roadmap.pdf) [#248](https://github.com/openETCS/toolchain/issues/248)
+
 * **11.03.14**
   - Documentation [#241](https://github.com/openETCS/toolchain/issues/241) [#240](https://github.com/openETCS/toolchain/issues/240) [#285](https://github.com/openETCS/toolchain/issues/285)
 
