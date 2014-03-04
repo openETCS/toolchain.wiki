@@ -28,7 +28,7 @@ TODO migrate system requirements from issue tracker here.
 
 = Getting Started =
 
-== TODO Toolchain basis ==
+== TODO Toolchain basics ==
 
 == TODO Eclipse Basics ==
 
@@ -37,6 +37,8 @@ TODO migrate system requirements from issue tracker here.
 -> TODO Address #12 from modeling repository here
 
 === Workspaces in Eclipse ===
+
+== Tutorial ==
 
 = User Documentation =
 
