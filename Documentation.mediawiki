@@ -14,6 +14,10 @@ As of this writing (4-Mar-2014), the documentation is stored in a single Wiki pa
 ** When you're done, remove your name.  However, if the content is not complete, put the word TODO back into the section name.
 ** If you get a conflict upon safe, hopefully the conflict is in a different section.  In that case, copy your contribution (which is hopefully limited to one section), reload the page, and insert your content.
 
+=== Artwork ===
+
+Please make sure that artwork is correspondingly licensed.  Here is a CC-licensed icon set that is used for tips, hints, warnings, etc.: http://omercetin.deviantart.com/art/PixeloPhilia-32PX-Icon-Set-157612627
+
 == TODO License ==
 
 = Installation =
