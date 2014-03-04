@@ -135,7 +135,7 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]]  The model explorer will be empty if the Papyrus editor is not visible.  Therefore, you must rearrange the editors so that both the ProR Requirements Editor and Papyurus Model Editor are visible at the same time.  Here is an example on how this can look like:
 
-[[https://github.com/openETCS/toolchain/blob/master/tool/documentation-artwork/plugin-pror-tracing/window.png?raw=true]]
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-pror-tracing/window.png]]
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] A bug requires the following sequence when linking:
 
