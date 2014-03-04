@@ -59,6 +59,7 @@ Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please che
 
 === Michael: Tracing ProR <-> SysML ===
 
+[[File:hint.png]] Switch to the Papyrus Perspective (<tt>Window | Show View | Other...</tt>)
 
 
 = Developer Documentation =
