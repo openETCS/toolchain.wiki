@@ -85,9 +85,24 @@ We assume that you have openETCS installed, and open with a ProR requirements mo
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] I suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
 
+==== Creating the required data types ====
+
+A number of datatypes must be created that are being used in the tracing configuration.    Please create the following elements, or make sure that they exist.  The names are just recommendations that are used throughout this chapter:
+
+* You need the requirements model open and focused.
+* The datatype configuration dialog is opened via <tt>ProR | Datatype Configuration...</tt>.
+* Datatypes for the Proxy Element:
+** '''Proxy Type:''' This is a <tt>Spec Object Type</tt> for the proxy elements.
+** '''Description:''' This is an <tt>Attribute Definition String</tt> that is a child of '''Proxy Type:'''.  This is where the URL to the linked element is stored.
+** '''T_Proxy:''' This is the <tt>Datatype Definition String</tt> that is associated with '''Proxy Attribute:'''.
+* Datatypes for the Link Element:
+** '''Link Type:''' This is a <tt>Spec Relation Type</tt> that connects the '''Proxy Type:''' with the requirement.
+
+You are free to add additional attributes to '''Proxy Type:''' and '''Link Type:''', which will simply be ignored by the Plugin.
+
 ==== Configuring Tracing Plug-In ====
 
-* You need the requirements model open and focussed.
+* You need the requirements model open and focused.
 * Select <tt>ProR | Presentation Configuration</tt>
 * From the dropdown <tt>Select Action...</tt> pick <tt>Tracing</tt>
 
@@ -95,13 +110,13 @@ We assume that you have openETCS installed, and open with a ProR requirements mo
 
 Upon selecting the newly created configuration element, the property view shows 7 entries:
 
-* **Attribute Names:**  foo bar
-* **Datatype:**  foo bar
-* **Link From Target:**  Whether the source of the link is the SysML Proxy, and the target the requirement, or the other way around.
-* **Link Type:**
-* **Package Prefix:** (Advanced users) This is the package namespace of the Java object that is being dragged on the requirement.  If the namespace fits the beginning of the dragged object, then the drop operation is enabled.  The default (org.eclipse.uml) fits all Papyrus model elements.  Changing this allows to configure multiple tracing integrations without interfering with each other.
-* **Proxy Attribute:**
-* **Proxy Type:**
+* '''Attribute Names:''' Enter the attribute name you picked earlier ('''Description''').  Note: That you need to type the name exactly as you created it earlier.
+*  '''Datatype:'''  The datatype you created earlier ('''T_Proxy''').
+*  '''Link From Target: '''  Whether the source of the link is the SysML Proxy, and the target the requirement, or the other way around.
+*  '''Link Type: ''' The SpecRelationType you created earlier ('''Link Type''').
+*  '''Package Prefix: ''' (Advanced users) This is the package namespace of the Java object that is being dragged on the requirement.  If the namespace fits the beginning of the dragged object, then the drop operation is enabled.  The default (org.eclipse.uml) fits all Papyrus model elements.  Changing this allows to configure multiple tracing integrations without interfering with each other.
+*  '''Proxy Attribute:''' The attribute from the Proxy attribute, from the drop down ('''Description (String) Proxy Type''')
+*  '''Proxy Type: ''' The SpecObjectType you created earlier ('''Proxy Type:''')
 
 
 ==== Using the Tracing Plug-In ====
