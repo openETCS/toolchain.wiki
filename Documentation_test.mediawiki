@@ -1,0 +1,16 @@
+{{Documentation}}
+{{Documentation|Anex1}}
+
+= Overview =
+
+== How to Contribute ==
+
+Writing documentation is everybody's task.  Don't ask for permission to contribute, just do it.
+
+
+== TODO License ==
+[[Documentation/Anex1]]
+
+= Installation =
+
+== TODO System Requirements ==
