@@ -50,9 +50,16 @@ TODO migrate system requirements from issue tracker here.
 
 === TODO Modeling Blocks (SysML) ===
 
-=== TODO Authoring Requirements (ProR) ===
+=== Authoring Requirements (ProR) ===
 
-=== TODO Tracing (ProR <-> SysML ===
+Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please check out the RMF documentation for now:
+
+* [https://wiki.eclipse.org/RMF/User_Guide/Tutorial#Create_the_Model Tutorial]
+* Note that the RMF documentation is included in the built-in Help of openETCS.
+
+=== Tracing ProR <-> SysML ===
+
+
 
 = Developer Documentation =
 
