@@ -56,6 +56,10 @@ TODO migrate system requirements from issue tracker here.
 
 === TODO Modeling Blocks (SysML) ===
 
+=== TODO Data Dictionary ===
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Code available at https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary
+
 === Authoring Requirements (ProR) ===
 
 Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please check out the RMF documentation for now:
@@ -65,7 +69,11 @@ Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please che
 
 === Michael: Tracing ProR <-> SysML ===
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] Switch to the Papyrus Perspective (<tt>Window | Show View | Other...</tt>)
+This section describes how the tracing feature is configured and used.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Code available at https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.pror.tracing
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] I suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
 
 = Developer Documentation =
 
