@@ -20,6 +20,19 @@ As of this writing (4-Mar-2014), the documentation is stored in a single Wiki pa
 * You need to upload artwork via git to /tool/documentation-artwork.  Please use smart folders.
 * To use an image, find the raw URL and put it in double square brackets.
 
+You can use the following icons:
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]]  Pointing out potential problems, please use sparingly.
+
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]  Tips and Tricks
+
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Further resources, especially for developers (link to code, link to specs, etc.
+
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]]  Things that are flagged for later, e.g. marking things that will be implemented shortly
+
 == TODO License ==
 
 = Installation =
