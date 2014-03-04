@@ -1,4 +1,4 @@
-La ecuación es: {{{1}}}
+This is a page for testing tasks
 
 ==test==
 
