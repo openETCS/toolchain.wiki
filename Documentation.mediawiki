@@ -16,9 +16,9 @@ As of this writing (4-Mar-2014), the documentation is stored in a single Wiki pa
 
 === Artwork ===
 
- * Please make sure that artwork is correspondingly licensed.  Here is a CC-licensed icon set that is used for tips, hints, warnings, etc.: http://omercetin.deviantart.com/art/PixeloPhilia-32PX-Icon-Set-157612627
- * You need to upload artwork via git to /tool/documentation-artwork.  Please use smart folders.
- * To use an image, find the raw URL and put it in double square brackets.
+* Please make sure that artwork is correspondingly licensed.  Here is a CC-licensed icon set that is used for tips, hints, warnings, etc.: http://omercetin.deviantart.com/art/PixeloPhilia-32PX-Icon-Set-157612627
+* You need to upload artwork via git to /tool/documentation-artwork.  Please use smart folders.
+* To use an image, find the raw URL and put it in double square brackets.
 
 == TODO License ==
 
