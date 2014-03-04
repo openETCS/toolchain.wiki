@@ -1,2 +1,2 @@
 {{Documentation/Anex2}}
-grfb
+ This is a page for testing tasks
