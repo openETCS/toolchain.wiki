@@ -83,7 +83,9 @@ This section describes how the tracing feature is configured and used.
 
 We assume that you have openETCS installed, and open with a ProR requirements model and a SysML model.
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] I suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] We suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] Ignore Error message [https://github.com/openETCS/toolchain/issues/305 #305]
 
 ==== Creating the required data types ====
 
@@ -105,26 +107,39 @@ You are free to add additional attributes to '''Proxy Type:''' and '''Link Type:
 * You need the requirements model open and focused.
 * Select <tt>ProR | Presentation Configuration</tt>
 * From the dropdown <tt>Select Action...</tt> pick <tt>Tracing</tt>
-
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] Ignore Error message [https://github.com/openETCS/toolchain/issues/305 #305]
-
-Upon selecting the newly created configuration element, the property view shows 7 entries:
-
-* '''Attribute Names:''' Enter the attribute name you picked earlier ('''Description''').  Note: That you need to type the name exactly as you created it earlier.
-*  '''Datatype:'''  The datatype you created earlier ('''T_Proxy''').
-*  '''Link From Target: '''  Whether the source of the link is the SysML Proxy, and the target the requirement, or the other way around.
-*  '''Link Type: ''' The SpecRelationType you created earlier ('''Link Type''').
-*  '''Package Prefix: ''' (Advanced users) This is the package namespace of the Java object that is being dragged on the requirement.  If the namespace fits the beginning of the dragged object, then the drop operation is enabled.  The default (org.eclipse.uml) fits all Papyrus model elements.  Changing this allows to configure multiple tracing integrations without interfering with each other.
-*  '''Proxy Attribute:''' The attribute from the Proxy attribute, from the drop down ('''Description (String) Proxy Type''')
-*  '''Proxy Type: ''' The SpecObjectType you created earlier ('''Proxy Type:''')
-
+* Upon selecting the newly created configuration element, the property view shows 7 entries:
+** '''Attribute Names:''' Enter the attribute name you picked earlier ('''Description''').  Note: That you need to type the name exactly as you created it earlier.
+**  '''Datatype:'''  The datatype you created earlier ('''T_Proxy''').
+**  '''Link From Target: '''  Whether the source of the link is the SysML Proxy, and the target the requirement, or the other way around.
+**  '''Link Type: ''' The SpecRelationType you created earlier ('''Link Type''').
+**  '''Package Prefix: ''' (Advanced users) This is the package namespace of the Java object that is being dragged on the requirement.  If the namespace fits the beginning of the dragged object, then the drop operation is enabled.  The default (org.eclipse.uml) fits all Papyrus model elements.  Changing this allows to configure multiple tracing integrations without interfering with each other.
+**  '''Proxy Attribute:''' The attribute from the Proxy attribute, from the drop down ('''Description (String) Proxy Type''')
+**  '''Proxy Type: ''' The SpecObjectType you created earlier ('''Proxy Type:''')
 
 ==== Using the Tracing Plug-In ====
 
+Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to the ProR '''Specification Editor'''.  Thus, both must be visible.
 
-==== Conf
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]]  The model explorer will be empty if the Papyrus editor is not visible.  Therefore, you must rearrange the editors so that both the ProR Requirements Editor and Papyurus Model Editor are visible at the same time.  Here is an example on how this can look like:
 
-=== TODO: Change Managaement of ProR Requirements ===
+[[https://github.com/openETCS/toolchain/blob/master/tool/documentation-artwork/plugin-pror-tracing/window.png?raw=true]]
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] A bug requires the following sequence when linking:
+
+* Start dragging from the Model Explorer to the desired requirement in the Specification Editor.
+* When at the destination, **don't let go of the mouse button**.  Instead, hit any drag-modifier on your keyboard (e.g.  <tt>Ctrl</tt>).
+* Let go of the modifier key. Now you can let go of the mouse button.  The link should have been created.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] This has already been fixed in the code and should be available after toolsprint 7.
+
+==== Tipps, Tricks, Notes, etc. ====
+
+* Model Changes from the Papyrus Model will propagate upon saving.
+* The current implementation is not very efficient.  Should you encounter performance problems, things can be improved.  Note, however, that many performance issues are caused by Papyrus (e.g. opening a model can take several seconds).  This has nothing to do with this plugin.
+* The original spec was asking for a change tracking mechanism.  This, too, will be available as part of Toolsprint 7.  In fact, this will be realized with the existing [http://formalmind.com/en/blog/integrating-requirements-and-models suspect link plugin].  Due to a pending ProR release, this is not available yet.
+* Help improving the documentation by adding more information here.
+
+=== TODO: Change Management of ProR Requirements ===
 
 = Developer Documentation =
 
