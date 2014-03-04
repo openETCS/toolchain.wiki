@@ -1,41 +1,51 @@
-== Overview ==
+= Overview =
 
-=== Eclipse Basics ===
+TODO
 
-==== Projects in Eclipse ====
+= Installation =
+
+== TODO System Requirements ==
+
+TODO migrate system requirements from issue tracker here.
+
+== TODO Installation procedure ==
+
+== TODO Upgrade procedure ==
+
+= Getting Started =
+
+== TODO Toolchain basis ==
+
+== TODO Eclipse Basics ==
+
+=== TODO Projects in Eclipse ===
 
 -> TODO Address #12 from modeling repository here
 
-== Installation ==
+=== Workspaces in Eclipse ===
 
+= User Documentation =
 
-* System Requirements
-
-
-== Tutorial ==
-
-
+== TODO Overview ==
 
 == Basic Tasks ==
 
+=== TODO Versioning (git) ===
 
+=== TODO Modeling Blocks (SysML) ===
 
-* Versioning (git)
+=== TODO Authoring Requirements (ProR) ===
 
-* Modeling Blocks (SysML)
+=== TODO Tracing (ProR <-> SysML ===
 
-* Authoring Requirements (ProR)
+= Developer Documentation =
 
-* Tracing (ReqCycle)
+= FAQ =
 
+== Troubleshooting ==
 
-== FAQ ==
+== ETCS ==
 
+== openETCS ==
 
-* Troubleshooting
-
-* ETCS  
-
-* openETCS
-
-== Further Reading ==
+= Further Reading =
