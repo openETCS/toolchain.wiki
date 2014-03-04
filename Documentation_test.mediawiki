@@ -1,5 +1,5 @@
 {{Documentation}}
-{{Documentation|Anex1}}
+{{Documentation|Anex1|Anex2}}
 
 = Overview =
 
@@ -12,5 +12,6 @@ Writing documentation is everybody's task.  Don't ask for permission to contribu
 [[Documentation/Anex1]]
 
 = Installation =
+{{:Documentation/Anex2}}
 
 == TODO System Requirements ==
