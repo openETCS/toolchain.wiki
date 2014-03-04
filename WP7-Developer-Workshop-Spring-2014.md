@@ -34,6 +34,7 @@ We will look for a few small programming tasks, that we are going to use as a ca
 * Update the documentation of the various plug-ins and features (description, license information, etc.).
 * Make a customization to the user interface (e.g. create a new Perspective for openETCS, hook an Action with a link to the openETCS website into the GUI, etc.)
 * Make a small modification to an EMF model, and regenerate the code (e.g. improve the label of an element of the DataDicitionary model).
+* Usage of the Eclipse Validation Framework. Test a UML/SysML for certain properties and show marker if some constraints are violated.
 
 ### Trainers
 
@@ -41,7 +42,7 @@ We must identify one or more trainers.  Candidates are:
 
 * Matthieu Perin (not yet asked)
 * Jonas Helming (not yet asked)
-* Alexander Stante (not yet asked)
+* Alexander Stante (I could help as an co-trainer, maybe in a specific part)
 * Michael Jastram (need funding)
 
 ### Locations
