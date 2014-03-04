@@ -69,11 +69,47 @@ Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please che
 
 === Michael: Tracing ProR <-> SysML ===
 
+The Tracing Features allow the linking of *ProR Requirements* and *SysML Model Elements*.  This is realized within the requirements model by using the internal links (SpecRelations) and requirements that act as proxies to the SysML Model element.  Note that both, links and proxies, can be extended with additional attributes.
+
+Change Tracking is done by using the Change Management Plug-in described below.
+
 This section describes how the tracing feature is configured and used.
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Code available at https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.pror.tracing
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Resources:
+* Code available at https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.pror.tracing
+* Specification available at https://github.com/openETCS/toolchain/tree/master/PositionPapers/FormalMind
+
+==== Before Getting Started ====
+
+We assume that you have openETCS installed, and open with a ProR requirements model and a SysML model.
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] I suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
+
+==== Configuring Tracing Plug-In ====
+
+* You need the requirements model open and focussed.
+* Select <tt>ProR | Presentation Configuration</tt>
+* From the dropdown <tt>Select Action...</tt> pick <tt>Tracing</tt>
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] Ignore Error message [https://github.com/openETCS/toolchain/issues/305 #305]
+
+Upon selecting the newly created configuration element, the property view shows 7 entries:
+
+* **Attribute Names:**  foo bar
+* **Datatype:**  foo bar
+* **Link From Target:**  Whether the source of the link is the SysML Proxy, and the target the requirement, or the other way around.
+* **Link Type:**
+* **Package Prefix:** (Advanced users) This is the package namespace of the Java object that is being dragged on the requirement.  If the namespace fits the beginning of the dragged object, then the drop operation is enabled.  The default (org.eclipse.uml) fits all Papyrus model elements.  Changing this allows to configure multiple tracing integrations without interfering with each other.
+* **Proxy Attribute:**
+* **Proxy Type:**
+
+
+==== Using the Tracing Plug-In ====
+
+
+==== Conf
+
+=== TODO: Change Managaement of ProR Requirements ===
 
 = Developer Documentation =
 
