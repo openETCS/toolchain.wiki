@@ -1,0 +1,26 @@
+{{otros usos}}
+Un '''ejemplo''' (del latín ''exemplum'', 'lo que se saca') es un hecho, texto o cláusula que se cita para comprobar, 
+ilustrar o autorizar un aserto, doctrina u opinión.<ref>{{cita diccionario |título=ejemplo |diccionario=Real Academia 
+Española |edición=22ª}}</ref>
+
+== Primera sección ==
+Contenido de la primera sección.
+
+=== Primera subsección ===
+Contenido de la primera subsección.
+
+== Segunda sección ==
+{{AP|Segunda sección}}
+Contenido de la segunda sección.
+
+== Véase también ==
+* [[Muestra (comercio)]]
+* [[Problema de la inducción]]
+
+== Notas y referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+* [http://www.example.com example.com] - Sitio web reservado para ser utilizada como ejemplo
+
+[[Categoría:Ejemplos]]
