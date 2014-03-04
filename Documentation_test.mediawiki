@@ -14,5 +14,4 @@ Writing documentation is everybody's task.  Don't ask for permission to contribu
 = Installation =
 [[Documentation/Anex2]]
 
-
 == TODO System Requirements ==
