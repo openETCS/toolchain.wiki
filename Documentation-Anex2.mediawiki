@@ -1,2 +1,2 @@
 {{Documentation/Anex2}}
-La ecuación es: {{{1}}}
+grfb
