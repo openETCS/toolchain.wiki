@@ -40,7 +40,7 @@ We will look for a few small programming tasks, that we are going to use as a ca
 
 We must identify one or more trainers.  Candidates are:
 
-* Matthieu Perin (not yet asked)
+* Matthieu Perin (Help as a co-trainer, for Commands, Request and Transaction for example !)
 * Jonas Helming (not yet asked)
 * Alexander Stante (I could help as an co-trainer, maybe in a specific part)
 * Michael Jastram (need funding)
