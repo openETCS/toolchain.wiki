@@ -51,3 +51,4 @@ We need a location that offers enough space for the participants (I doubt that i
 
 * Deutsche Bahn (Munich)
 * LAAS (Toulouse)
+* CEA (Saclay, Near Paris)
