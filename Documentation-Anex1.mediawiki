@@ -5,4 +5,6 @@ This is a page for testing tasks
 
 <img src="https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png"/>
 
+<span class="plainlinks">[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork /icons/alert.png]</span>
+
 gdhd
