@@ -3,6 +3,6 @@ This is a page for testing tasks
 ==test==
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
 
-<img src="https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png"/> 
+<nowiki><img src="https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png"/></nowiki> 
 
 gdhd
