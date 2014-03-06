@@ -6,5 +6,5 @@ This is a page for testing tasks
 <img src="https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png"/>
 
 [[Image:https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
-
+[[https://github.com/openETCS/toolchain/blob/master/tool/documentation-artwork/icons/lamp.png?raw=true]]
 gdhd
