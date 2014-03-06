@@ -4,8 +4,6 @@ This is a page for testing tasks
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
 
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png [[Image:https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
-
 [[File:https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
 
 [[Image:https://github.com/openETCS/toolchain/blob/master/tool/documentation-artwork/icons/lamp.png?raw=true]]
