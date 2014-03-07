@@ -7,19 +7,19 @@ On this page, collaborations with other projects will be documented.  Each other
 
 # Projects to engage with:
 
-## Polarsys
+## Polarsys (aka OPEES, aka Topcased)
 
 Delegate: Jonas Helming
 
 ## shift2rail
 
-Delegate: TBD
+Delegate: Baseliyos Jacob
 
 ## Crystal
 
 Contact: Christian El Salloum (AVL List GesmbH)
 
-Delegate: TBD
+Delegate: Baseliyos Jacob
 
 ## SAFE
 
@@ -27,7 +27,7 @@ Delegate: TBD
 
 Contact: Alexander Romanovsky, University of Newcastle
 
-Delegate: TBD
+Delegate: Michael Jastram
 
 ## VeTeSS
 
@@ -48,3 +48,7 @@ Delegate: Stan Pinte
 ## Amalthea
 
 Delegate: Frank Golatowski
+
+## OpenCOSS
+
+Delegate Jan Welte, Klaus-Rüdiger Hase
