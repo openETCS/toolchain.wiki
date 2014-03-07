@@ -1,5 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 38 (03-Mar-2014 - 14-Mar-2014)
+
+## Weekly Activities (7-Mar-2014)
+
+* **Tool Development Sprint 7 postponed by two weeks:** We have now completed six sprints, and take a break for two reasons: First, we're not yet living the process as we would like to; second, we're low on resources this week (Cecile on vacation) and even lower next week (Cecile still on vacation, Michael traveling).  We will pick up with Sprint 7 on March 17.
+
+* **Software Developers desperately wanted:** We have a full backlog, but not enough resources to do the work. Specifically, we are low on implementors.  If you have WP7 resources ([list of partners](https://github.com/openETCS/toolchain/wiki/Toolchain-development)), please identify suitable developers in your organization to [participate in the training we plan to offer](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Workshop-Spring-2014).  So far, we have only one candidate.
+
+* **D7.2 complete:** As we got no further feedback regarding [D7.2](https://github.com/openETCS/toolchain/blob/master/T7.2/D7.2/D7_2.pdf?raw=true), it will be submitted to itea.
+
+* **Documentation location:** We now have a place to put [toolchain documentation](https://github.com/openETCS/toolchain/wiki/Documentation).  The currently monolithic structure will be broken down into subpages.  The scripts for generating Eclipse Help and PDF are not complete yet.
+
+* **Traceability Plug-in available:** The ProR-SysML-Traceability plug-in is complete and included in the latest build.
+
+* **WP7 Hot Topics:** Please check out the [open issues](https://github.com/openETCS/toolchain/issues?milestone=&page=1&state=open) to see what's going on.  The currently active topics include: Documentation; Traceability; Data Dictionary; Development Process; Architecture.
+
 # Sprint 37 (17-Feb-2014 - 28-Feb-2014)
 
 ## Weekly Activities (27-Feb-2014)
