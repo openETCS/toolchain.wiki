@@ -7,3 +7,7 @@ The SysML model must hold certain rules to be able to be correctly transformed t
 * All names are valid Classical B identifier
 * All SysML Block names are unique within the model
 * No NamedElement uses a reserved Classical B keyword
+
+Links
+-----
+Plugin: https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints
