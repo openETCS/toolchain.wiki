@@ -13,3 +13,8 @@ The current implementation of the Data Dictionary consists of Primitive Data Typ
 ### SysML value types
 
 Value types allow to capture additional information like dimension and unit.
+
+![][sysml-value-types]
+
+
+[sysml-value-types]: https://raw.github.com/wiki/openetcs/toolchain/images/sysml-value-types.png "SysML value types"
