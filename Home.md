@@ -28,6 +28,6 @@ https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDes
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
 
 ## Subprojects
-[Data Dictionary Plugin](wiki/Data-Dictionary-Plugin)
-[SysML Constraint Checker Plugin](wiki/SysML-Constraint-Checker-Plugin)
-[SysML to Classical B Transformation](wiki/SysML-to-Classical-B)
+* [Data Dictionary Plugin](wiki/Data-Dictionary-Plugin)
+* [SysML Constraint Checker Plugin](wiki/SysML-Constraint-Checker-Plugin)
+* [SysML to Classical B Transformation](wiki/SysML-to-Classical-B)
