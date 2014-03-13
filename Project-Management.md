@@ -2,6 +2,17 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 38 (03-Mar-2014 - 14-Mar-2014)
 
+## Weekly Activities (13-Mar-2014)
+
+* **Next Tool Development Sprint 7 will start next week:** Due to low resources, and to catch up with our processes, we took a break from the development sprints.  We'll start with Sprint 7 next week.
+
+* **Software Developers desperately wanted:** We made up an attempt to organize a training for partners who would like to contribute coding.  We got one interested person (Cecile), but also got some feedback, why so few partners signed up.  Basically, the requirements for participating in the training were too steep.  See [training description](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Workshop-Spring-2014).  So far, we have only one candidate.
+
+* **Documentation location:** We now have a place to put [toolchain documentation](https://github.com/openETCS/toolchain/wiki/Documentation).  There is plenty to be done here.  If you have WP7 resources, please have a look at the page and feel free to contribute content wherever you find a TODO.
+
+
+* **WP7 Hot Topics:** Please check out the [open issues](https://github.com/openETCS/toolchain/issues?milestone=&page=1&state=open) to see what's going on.  The currently active topics include: Documentation; Traceability; Data Dictionary; Development Process; Architecture.
+
 ## Weekly Activities (7-Mar-2014)
 
 * **Tool Development Sprint 7 postponed by two weeks:** We have now completed six sprints, and take a break for two reasons: First, we're not yet living the process as we would like to; second, we're low on resources this week (Cecile on vacation) and even lower next week (Cecile still on vacation, Michael traveling).  We will pick up with Sprint 7 on March 17.
