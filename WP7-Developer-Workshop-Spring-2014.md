@@ -8,8 +8,8 @@ The goal of this workshop is to get Partners to a point where they can contribut
 
 If so, please enter your name here:
 
-* Cécile Braunstein
-* LAAS, 1 or 2 people
+* Cécile Braunstein (Uni Bremen)
+* Lukasz Fronc (LAAS), maybe a second participant.
 * ...
 
 ### Format
