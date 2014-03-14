@@ -11,6 +11,7 @@ Ideas
 -----
 * Use value ranges of the data dictionary and formulate constraints based on them for Classical B.
 * Formulate constraints at SysML level that will be translated to Classical B. One idea could be to formulate the constaints with OCL (Alexander). Another option would be to use a C like syntax (ALF, Java or C) (David).
+_Comment (Marielle): If we add a new language or means in the toolchain, this means more effort to learn a  another language, more transformation steps, more verification steps, justification to provide (for SIL4 developements),... Thus pros and cons have to be analysed: What the added value of the new language, why the other language (ie. SysML and B)  are not sufficient, how to define the transformation step, what shall be verified during the tranaformation,..._
 
 General Issues
 --------------
