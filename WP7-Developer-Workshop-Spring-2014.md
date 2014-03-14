@@ -9,7 +9,7 @@ The goal of this workshop is to get Partners to a point where they can contribut
 If so, please enter your name here:
 
 * Cécile Braunstein
-* Person 2
+* LAAS, 1 or 2 people
 * ...
 
 ### Format
