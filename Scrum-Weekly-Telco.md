@@ -2,9 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
+* **18.03.14** _Beginning of Sprint 7_ 
+ - Sprint 7 organization and grooming session
 
-* **11.03.14** Canceled
-* **13.03.14** Canceled
 
 _______________________
 
@@ -22,17 +22,15 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **18.03.14**
- - Test Plan
- - Architecture
- - Development Plan
-
 * **20.03.14**
  - Data Dictionary
  - Traceability
 
 
 ### Passed event
+
+* **11.03.14** Canceled
+* **13.03.14** Canceled
 
  * **06.03.14**
  - Data dictionary status
