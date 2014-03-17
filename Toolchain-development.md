@@ -38,7 +38,7 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S7 Effort |
-S7 Issues | 
-S6 Effort | ??h              | ??h |                               | ??h           | ??h     | ??h | ??h
+S7 Effort |     |      |     |         | 5h  |     |          |
+S7 Issues |     |      |     |         |Example for tool qualification according to Cecile's document|     |          |
+S6 Effort | ??h              | ??h |                               | ??h           | ??h     | 0h | ??h
 S6 Issues | Papyrus Problems | Data Dictionary getting up to speed | Documentation | SystemC | SystemC, Architecture | Data Dictionary | Traceability  getting up to speed 
