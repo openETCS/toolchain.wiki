@@ -3,7 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **18.03.14** _Beginning of Sprint 7_ 
- - Sprint 7 organization and grooming session
+ - Sprint 7 organization 
+ - Tasks grooming 
 
 
 _______________________
