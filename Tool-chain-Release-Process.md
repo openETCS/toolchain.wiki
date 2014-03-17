@@ -17,6 +17,7 @@ A milestone release is realized within a _Sprint_ as follows
  * At the beginning of each sprint participants will set their engagement for the sprint [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log)
  * The tasks assigned to the milestone will be retrieved from the Backlog and from  the previous sprint according to the participants and the effort they can invest in the current sprint.
  * The last scrum session of the sprint will report the unfinished tasks to the backlog
+
 ## Release 
 A set of test for each feature (plug-ins and tools) should be provided.
 
