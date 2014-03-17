@@ -8,5 +8,6 @@
 |[WP7 glossary](../blob/master/ToolBox/wp7_glossary.tex)  |  In construction |
 |[D7.1] (../blob/master/T7.1/D7.1/D7.1.pdf) | _In construction_ |
 | [Software development plan](https://github.com/openETCS/toolchain/blob/master/T7.3/DevelopmentPlan/WP7-ToolChainDevelpmentPlan.pdf) | _In construction_ |
-| [Tool Chain Design Specification](https://github.com/openETCS/toolchain/blob/master/T7.3/ToolChainArchitecture/WP7-Toolchain_architecture.pdf) | _In construction_ |
-| [D7.4](../blob/master/T7.3/D7.4): OpenETCS 1st release| Active
+| [Tool Chain Design Specification](https://github.com/openETCS/toolchain/blob/master/T7.3/ToolChainArchitecture/WP7-Toolchain_architecture.pdf) | _Abandoned_ for wiki|
+| [D7.3](https://github.com/openETCS/toolchain/blob/master/T7.3/D7.3/oetcs_qualification_process.pdf) | _In Construction_|
+| [D7.4](../blob/master/T7.3/D7.4): OpenETCS 1st release| **Final**
