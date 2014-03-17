@@ -8,6 +8,7 @@ This page is the entry point for all toolchain related information.  This repres
   * [Scrum Weekly telco](wiki/Scrum-Weekly-Telco) - join these telcos to discuss technical details and to get issues assigned.
   * [Active Organizations](wiki/Toolchain-development) - list of organizations with WP7 resources, and contact information.
   * [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) - lists available resources for each sprint.
+  * [Release Process](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process) - Please follow it, Cecile is responsible.
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
