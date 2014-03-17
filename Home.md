@@ -1,14 +1,13 @@
-This page is the entry point for all toolchain related information.
+This page is the entry point for all toolchain related information.  This represents openETCS **toochain work package** (WP7)
 
-This represents openETCS **toochain work package** (WP7)
-
-[Feature Overview](wiki/Feature Overview)
-
-[Documentation](wiki/Documentation)
-
-[Release notes](https://github.com/openETCS/toolchain/blob/master/tool/releasenote/releasenotes.org)
-
-[Scrum Weekly telco](wiki/Scrum-Weekly-Telco)
+* Information for interested parties:
+  * [Feature Overview](wiki/Feature Overview) - helps you to understand the overall toolchain architecture.
+  * [Documentation](wiki/Documentation) - Handbook for users of the tool chain.
+  * [Release notes](https://github.com/openETCS/toolchain/blob/master/tool/releasenote/releasenotes.org) - allows you to track improvements.
+* Information for active WP7 partners:
+  * [Scrum Weekly telco](wiki/Scrum-Weekly-Telco) - join these telcos to discuss technical details and to get issues assigned.
+  * [Active Organizations](wiki/Toolchain-development) - list of organizations with WP7 resources, and contact information.
+  * [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) - lists available resources for each sprint.
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
