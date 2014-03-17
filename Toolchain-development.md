@@ -18,3 +18,27 @@ EclipseSource | 0.1PY | Jonas Helming | Active | Yes
 Institute Telecom | 0.1PY
 Alstom | 0.1PY |
 Alstom Transport | 0.1PY
+
+# Sprint Activity Log
+
+Every partner in the table must:
+
+* At the beginning of the sprint: indicate their availability in hours (even if they are not active).  **This must be done by the end of the first day of the sprint** (typically Monday).
+* Broadly describe what they are working on (if useful, provide link to issue)
+* At the end of the sprint: Update the table.  **This must be done by the end of the last day of the sprint** (typically Friday).
+
+## Special Partners, not listed in the table (except "other", if they are active):
+* **Formal Mind:** WP leadership (no technical resources)
+* **Uni Bremen:** Some technical resources, mostly T7.3
+* **ERTMS Solutions:** Exclusively working on ERTMS Formal Specs
+* **Systerel:** Use up most resources for T7.1 and T7.2.
+* **Eclipse Source:** Active with T7.4
+* **Institute Telecom:** Rarely active due to low overall resources
+* **Alstom:** Rarely active due to low overall resources
+
+Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
+--------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
+S7 Effort |
+S7 Issues | 
+S6 Effort | ??h              | ??h |                               | ??h           | ??h     | ??h | ??h
+S6 Issues | Papyrus Problems | Data Dictionary getting up to speed | Documentation | SystemC | SystemC, Architecture | Data Dictionary | Traceability  getting up to speed 
