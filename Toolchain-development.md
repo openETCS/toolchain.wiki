@@ -40,5 +40,5 @@ Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
 S7 Effort |     |  30h    |     |         | 5h  |     |          |
 S7 Issues |     |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |     |         |Example for tool qualification according to Cecile's document|     |          |
-S6 Effort | 24h              | 30h |                               | 5h           | ??h     | 0h | ??h
+S6 Effort | 24h              | 30h |                               |            | 5h     | 0h | ??h
 S6 Issues | Papyrus Problems | Data Dictionary getting up to speed | Documentation | SystemC | SystemC, Architecture | Data Dictionary | Traceability  getting up to speed 
