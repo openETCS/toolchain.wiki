@@ -46,6 +46,7 @@ TODO migrate system requirements from issue tracker here.
 *	Unzip main folder to extract the content in the desired location.
 *	Launch openETCS executable file to run Eclipse.
 *	Select your workspace.
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/installation/workspace.png]]
 
 == TODO Upgrade procedure ==
 
