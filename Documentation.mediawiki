@@ -41,7 +41,7 @@ You can use the following icons:
 
 TODO migrate system requirements from issue tracker here.
 
-== TODO Installation procedure ==
+== Izaskun Installation procedure ==
 
 == TODO Upgrade procedure ==
 
