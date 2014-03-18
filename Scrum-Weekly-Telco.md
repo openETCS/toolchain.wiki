@@ -10,7 +10,7 @@ _______
 _______________________
 
 ### How to participate
-**Tuesday** | **Thursday**
+**Tuesday 9:30-10:00** | **Thursday 9:30-10:30**
 ------------|--------------
 Meeting ID: 393-207-557 | Meeting ID: 298-471-213
 https://global.gotomeeting.com/join/393207557 | https://global.gotomeeting.com/join/298471213
