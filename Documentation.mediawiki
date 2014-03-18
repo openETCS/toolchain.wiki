@@ -45,6 +45,7 @@ TODO migrate system requirements from issue tracker here.
 *	The openETCS Toolchain is available in the following URL for downloading: https://openetcs.ci.cloudbees.com/job/openETCS-tycho/28/artifact/tool/bundles/org.openetcs.releng.products/target/
 *	Unzip main folder to extract the content in the desired location.
 *	Launch openETCS executable file to run Eclipse.
+*	Select your workspace.
 
 == TODO Upgrade procedure ==
 
