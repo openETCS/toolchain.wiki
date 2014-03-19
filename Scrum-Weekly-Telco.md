@@ -3,7 +3,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 _______
 * **20.03.14**
- - Data Dictionary
+ - Data Dictionary [#310](https://github.com/openETCS/toolchain/issues/310)
  - Traceability
 
 _______________________
