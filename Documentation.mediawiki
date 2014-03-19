@@ -160,7 +160,7 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 === TODO: Change Management of ProR Requirements ===
 
 = Developer Documentation =
-
+== Cecile : Guidelines for licence and credit information==
 = FAQ =
 
 == Troubleshooting ==
