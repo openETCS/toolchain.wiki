@@ -93,3 +93,111 @@ Value types allow to capture additional information like dimension and unit. The
 
 
 [sysml-value-types]: https://raw.github.com/wiki/openetcs/toolchain/images/sysml-value-types.png "SysML value types"
+
+
+## SCADE encoding
+
+The file subste-026-7.scade in the model shows a representative example of representation of a packet : `National_Values` (packet n°3, subset 026-7, sec 7.4.2).
+
+```
+type
+National_Values = { 
+	NID_PACKET : int 	 /* Packet =   3 */ ,
+	Q_DIR : int ,
+	L_PACKET : int ,
+	Q_SCALE : int ,
+	D_VALIDNV : int ,
+	NID_C : int ,
+	Struct0 : SVar30,
+	V_NVSHUNT : int ,
+	V_NVSTFF : int ,
+	V_NVONSIGHT : int ,
+	V_NVLIMSUPERV : int ,
+	V_NVUNFIT : int ,
+	V_NVREL : int ,
+	D_NVROLL : int ,
+	Q_NVSBTSMPERM : int ,
+	Q_NVEMRRLS : int ,
+	Q_NVGUIPERM : int ,
+	Q_NVSBFBPERM : int ,
+	Q_NVINHSMICPERM : int ,
+	V_NVALLOWOVTRP : int ,
+	V_NVSUPOVTRP : int ,
+	D_NVOVTRP : int ,
+	T_NVOVTRP : int ,
+	D_NVPOTRP : int ,
+	M_NVCONTACT : int ,
+	T_NVCONTACT : int ,
+	M_NVDERUN : int ,
+	D_NVSTFF : int ,
+	Q_NVDRIVER_ADHES : int ,
+	A_NVMAXREDADH1 : real ,
+	A_NVMAXREDADH2 : real ,
+	A_NVMAXREDADH3 : real ,
+	Q_NVLOCACC : int ,
+	M_NVAVADH : real ,
+	M_NVEBCL : int ,
+	Q_NVKINT : int ,
+	Q_NVKVINTSET : int ,
+	A_NVP12 : real ,
+	A_NVP23 : real ,
+	V_NVKVINT : int ,
+	M_NVKVINT : real ,
+	Struct1 : SVar31,
+	Struct2 : SVar32,
+	L_NVKRINT : int ,
+	M_NVKRINT : real ,
+	Struct4 : SVar34,
+	M_NVKTINT : real 
+};
+```
+
+With helper data types for repetition and conditional blocks:
+
+```
+type Var30 = { 
+	NID_RADIO : int
+};
+type AVar30 = Var30 ^33 ;
+type SVar30 = { 
+	 N_ITER : int,
+	 Array : AVar30
+};
+type Var32 = { 
+	Q_NVKVINTSET : int,
+	A_NVP12 : real,
+	A_NVP23 : real,
+	V_NVKVINT : int,
+	M_NVKVINT : real,
+	Struct51 : SVar33
+};
+type AVar32 = Var32 ^33 ;
+type SVar32 = { 
+	 N_ITER : int,
+	 Array : AVar32
+};
+
+type Var33 = { 
+	V_NVKVINT : int,
+	M_NVKVINT : real
+};
+type AVar33 = Var33 ^33 ;
+type SVar33 = { 
+	 N_ITER : int,
+	 Array : AVar33
+};
+
+type Var34 = { 
+	L_NVKRINT : int,
+	M_NVKRINT : real
+};
+type AVar34 = Var34 ^33 ;
+type SVar34 = { 
+	 N_ITER : int,
+	 Array : AVar34
+};
+```
+
+We can see that loops are implemented using arrays of 33 elements (`N_ITER` has length 5 bits). This is problematic because in practice we will not have a full array but an array of size `N_ITER`.
+
+We can easily provide a similar representation using SysML datatypes, but the split in different datatypes will produce a model that is hard to read and modify. A solution would be to provide a transformation from SysML to a textual format for reviews.  
