@@ -6,9 +6,84 @@ The current implementation of the Data Dictionary consists of Primitive Data Typ
 * Bit length
 * Unit
 
+## Bitwalker XML source
+### Variables
+The variables are defined in the XML by an element `Variable` containing the following elements:
+* `DetailedName` which contains its name within a string body _(required)_
+* `Description` which contains its description within a string body _(optional)_
+* `Specs` which gives information about the variable _(required)_
+    - Specs attributes:
+      - `Length` variable length, units vary _(required)_
+      - `MinVal` minimal value _(optional)_
+      - `MaxVal` maximal value _(optional)_
+      - `Formula` formula associated with variable _(optional)_
+    - Specs body: optional list of `Special` elements with attributes:
+      - `Value` _(required)_
+      - `Description` _(optional)_
+
+Each special element is used as an enumeration literal and its value.
+
+### Packets
+Each packet is a dynamic data structure and is defined in the XML by an element `Packet` which contains:
+- required attributes:
+  - `Number` : packet number _(required)_
+  - `Name` : packet name _(required)_
+  - `TransmissionMedia` : packet transmission media _(required)_
+- a body formed of
+  - `Description` describing the packet _(optional)_
+  - `Content` containing packet data _(required)_
+
+Packet data is a sequence of elements:
+  - `TlgVar` which is a field with attributes
+    - `Name` _(required)_
+    - `Length` _(required)_
+    - `Comment` additional information about the variable or field _(optional)_
+  - `LoopDoWhile` : its body is a sequence of `TlgVar`,
+       `Conditional`, or `LoopWhile`. Each LoopDoWhile element
+       contains a TglVar element with name ITER which denotes the
+       number of iterations in the loop.     
+  - `Conditional` is a condition on some variables, its body is:
+       - `Condition` which is a string
+       - `Variables` which is a sequence of `TlgVar`, `Conditional`, `LoopWhile` or `Conditional`.
+  - `LoopWhile` : its body is a sequence of `TlgVar`, `Conditional`. Each `LoopWhile` element contains a `TglVar` element with name `ITER` which denotes the number of iterations in the loop. The difference between `LoopDoWhile` and `LoopWhile` is that `LoopWhile` cannot contain nested loops.
+
 ## Approaches
 
 ### UML Profile 
+
+The goal of the mapping is to be easily readable with minimal number of UML elements used.
+
+Each variable should be transformed into an UML classifier, allowing to add attributes as properties and specs as a nested classifier. 
+
+Enumerations should not be used because we lose information about special values. Indeed, a value cannot be directly linked with an enumeration literal (except with comments).
+
+Packets should be handed in the same way using nested classifiers for contents, conditional parts and loops.
+
+To achieve this the usage of a new profile with new stereotypes is proposed:
+- Stereotype \<\<variable\>\> extending metaclass Class to denote variable specifications.
+- Stereotype \<\<packet\>\> extending metaclass Class to denote packet specifications.
+- Stereotype \<\<Conditional\>\> extending metaclass Property to denote conditional sections in packets. This stereotype contains one property: the condition.
+- Stereotype \<\<Loop\>\> extending metaclass Property for conditional loop sections in packets. This stereotype contains one property: the iteration variable.
+        
+Each sequence of elements that are in a conditional, or a loop, should be encapsulated inside of a new classifier, and the property of type of this block should appear in the packet with \<\<conditional\>\> or \<\<loop\>\> stereotype. For loops the iteration variable should appear preceding this block and should be referenced by a property of the stereotype for consistency.
+
+#### Simple hand made example : `Gradient Profile`, `NID_PACKET`, `Q_GDIR` (in Papyrus)
+
+![gradientprofile](https://f.cloud.github.com/assets/6639933/2437641/245648fc-ade9-11e3-8a77-c052fdc3fd69.png)
+![nid_packet](https://f.cloud.github.com/assets/6639933/2437646/2a543aac-ade9-11e3-82e5-42efd2dd8bba.png)
+![q_gdir](https://f.cloud.github.com/assets/6639933/2437647/2a675812-ade9-11e3-81c9-e19c69bd5440.png)
+
+The corresponding model is easily readable and manually modifiable.
+
+![model](https://f.cloud.github.com/assets/6639933/2437655/413a5ecc-ade9-11e3-8e73-c3276428bd19.png)
+ 
+#### Comments on this approach
+
+This proposal remains close to the XML representation, not sure that it is the best approach. Mainly because:
+* xml is just a temporary straight forward ad-hoc approach
+* the loop/conditional structures are uncommon to describes data types. Perhaps this should be translated differently.
+* may be difficult to integrate into SCADE System. 
+
 
 ### SysML value types
 
