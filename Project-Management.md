@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 39 (17-Mar-2014 - 28-Mar-2014)
+
+## Weekly Activities (20-Mar-2014)
+
+* **Tool Development Sprint 7 has started:** We updated our process by now requesting [partner availability from each partner](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) for each sprint iteration.  Information for Sprint 7 is still missing from CEA, FhG and enseeiht.  Also, please complete your effort for Sprint 6 (still missing are Rostock and enseeiht).
+
+* **Change in Training:**  After receiving few sign-ups and some constructive feedback, we decided not to offer a 3-day training, as originally planned.  Instead, we will perform regular online-trainings.  Cecille will distribute information regarding these trainings soon.
+
+* **Documentation location:** We now have a place to put [toolchain documentation](https://github.com/openETCS/toolchain/wiki/Documentation).  There is plenty to be done here.  If you have WP7 resources, please have a look at the page and feel free to contribute content wherever you find a TODO.
+
 # Sprint 38 (03-Mar-2014 - 14-Mar-2014)
 
 ## Weekly Activities (13-Mar-2014)
