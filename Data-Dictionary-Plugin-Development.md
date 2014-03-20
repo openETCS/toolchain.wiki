@@ -12,7 +12,7 @@ The current implementation of the Data Dictionary consists of Primitive Data Typ
 
 ### SysML value types
 
-Value types allow to capture additional information like dimension and unit.
+Value types allow to capture additional information like dimension and unit. The dimensions in the example below are originated from the variable name encoding description in D2.4. 
 
 ![][sysml-value-types]
 
