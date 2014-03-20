@@ -152,17 +152,28 @@ National_Values = {
 };
 ```
 
-With helper data types for repetition and conditional blocks:
+With helper data types for loop and conditional blocks:
 
 ```
 type Var30 = { 
-	NID_RADIO : int
+	NID_C : int
 };
 type AVar30 = Var30 ^33 ;
 type SVar30 = { 
 	 N_ITER : int,
 	 Array : AVar30
 };
+
+type Var31 = { 
+	V_NVKVINT : int,
+	M_NVKVINT : real
+};
+type AVar31 = Var31 ^33 ;
+type SVar31 = { 
+	 N_ITER : int,
+	 Array : AVar31
+};
+
 type Var32 = { 
 	Q_NVKVINTSET : int,
 	A_NVP12 : real,
