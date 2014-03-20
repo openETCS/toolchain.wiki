@@ -2,9 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
-* **20.03.14**
- - Data Dictionary [#310](https://github.com/openETCS/toolchain/issues/310)
- - Traceability
+
+* **25.03.14**
+ - Documentation
 
 _______________________
 
@@ -22,15 +22,17 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **25.03.14**
- - Documentation
-
 * **27.03.14** _End of Sprint 7_
  - Close the sprint
  - Decide on priority for next sprint
+ - Data dictionary
 
 
 ### Passed event
+* **20.03.14**
+ - Data Dictionary [#310](https://github.com/openETCS/toolchain/issues/310)
+ - Traceability
+
 * **18.03.14** _Beginning of Sprint 7_ 
  - Sprint 7 organization 
  - Tasks grooming 
