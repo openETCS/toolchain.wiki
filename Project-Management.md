@@ -10,6 +10,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **Documentation location:** We now have a place to put [toolchain documentation](https://github.com/openETCS/toolchain/wiki/Documentation).  There is plenty to be done here.  If you have WP7 resources, please have a look at the page and feel free to contribute content wherever you find a TODO.
 
+* **WP7 Hot Topics:** Please check out the [open issues](https://github.com/openETCS/toolchain/issues?milestone=&page=1&state=open) to see what's going on.  The currently active topics include: Documentation; Traceability; Data Dictionary; Development Process;  Papyrus data integrity issues.
+
 # Sprint 38 (03-Mar-2014 - 14-Mar-2014)
 
 ## Weekly Activities (13-Mar-2014)
