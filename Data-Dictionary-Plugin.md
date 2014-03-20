@@ -19,6 +19,7 @@ There is a standalone application that generates the `.uml` file from the Bitwal
 ## Links
 * [Development Page](Data-Dictionary-Plugin-Development)
 * [Data Dictionary Specification Page](Data-Dictionary-Design-Specification)
+* [Original Proposal](Integration-of-Data-Dictionary-into-Papyrus)
 * [D2.4 OpenETCS Methods: Definition of the methods used to perform the formal description](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf)
 * https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary
 * https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary.feature
