@@ -38,7 +38,7 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S7 Effort |     |  30h | 24 h  |   2h    | 5h  |     |          |
-S7 Issues |     |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |  [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages- |         [#285](https://github.com/openETCS/toolchain/issues/285)|Example for tool qualification according to Cecile's document|     |          |
-S6 Effort | 24h              | 30h | 24 h |            | 5h     | 0h | ??h
+S7 Effort |     |  30h | 24 h  |   2h    | 5h  | 30h  |          |
+S7 Issues |     |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |  [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages- |         [#285](https://github.com/openETCS/toolchain/issues/285)|Example for tool qualification according to Cecile's document| DataDictionary, SysML Constraints, Classical B    |          |
+S6 Effort | 24h              | 30h | 24 h |            | 5h     | 30h | ??h
 S6 Issues | Papyrus Problems | Data Dictionary getting up to speed | Documentation (Plugin optimization, [#315](https://github.com/openETCS/toolchain/issues/315) automate plugin on jenkins) | SystemC | SystemC, Architecture | Data Dictionary | Traceability  getting up to speed 
