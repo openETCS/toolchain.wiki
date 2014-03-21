@@ -211,4 +211,16 @@ type SVar34 = {
 
 We can see that loops are implemented using arrays of 33 elements (`N_ITER` has length 5 bits). This is problematic because in practice we will not have a full array but an array of size `N_ITER`.
 
-We can easily provide a similar representation using SysML datatypes, but the split in different datatypes will produce a model that is hard to read and modify. A solution would be to provide a transformation from SysML to a textual format for reviews.  
+We can easily provide a similar representation using SysML datatypes, but the split in different datatypes will produce a model that is hard to read and modify. A solution would be to provide a transformation from SysML to a textual format for reviews.
+
+For variables with special values (ie., enumeration literal values), we can see the following code in SCADE:
+```
+type Q_MARQSTREASON = enum { 
+	#pragma kcg enum_val 1 #end Q_MARQSTREASON_Start_selected_by_driver ,
+	#pragma kcg enum_val 2 #end Q_MARQSTREASON_Time_before_reaching_preindication_location_for_the_EOA_or_LOA_reached ,
+	#pragma kcg enum_val 4 #end Q_MARQSTREASON_Time_before_a_section_timer_or_LOA_speed_timer_expires_reached ,
+	#pragma kcg enum_val 8 #end Q_MARQSTREASON_Track_description_deleted ,
+	#pragma kcg enum_val 16 #end Q_MARQSTREASON_TAF_up_to_level_2_or_3_transition_location 
+}; 
+```
+This concerns variable `Q_MARQSTREASON`, however enumeration literals cannot have values in UML and SysML. Thus we can expect that SCADE system SysML importer will not produce this kind of code. Here we need to ask a SCADE / SysML expert how this can be achieved.
