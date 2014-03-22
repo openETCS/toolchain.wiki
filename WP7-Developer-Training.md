@@ -45,6 +45,6 @@ http://www.framadate.org/ytu1itbxatc8xk6x
 We must identify one or more trainers.  Candidates are:
 
 * Matthieu Perin (Help as a co-trainer, for Commands, Request and Transaction for example !)
-* Jonas Helming (not yet asked)
+* Jonas Helming
 * Alexander Stante (I could help as an co-trainer, maybe in a specific part)
-* Michael Jastram (need funding)
+* Michael Jastram
