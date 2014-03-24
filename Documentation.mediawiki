@@ -48,6 +48,21 @@ TODO migrate system requirements from issue tracker here.
 *	Select your workspace.
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/installation/workspace.png]]
 
+=== Installing Tracing Change Management ===
+
+Support for rudimentary change management is available, but not yet in the open source.  Consequently, for now, this feature has to be installed manually.  Here are the steps:
+
+* Select <tt>Help | Install new Software...</tt>
+* You need to enter a new update site in the <tt>Works with</tt> box (if you entered it before, you can select it from the drop down): <tt>http://update.formalmind.com/essentials</tt>
+* From the Category <tt>ProR Essentials for Eclipse RMF</tt> select:
+** <tt>ProR Linkmanagement Presentation Feature</tt>
+** <tt>ProR Xhtml Rtf Presentation Feature</tt>
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]]  Make sure you select version 0.10 or better.  The update site structure will probably change in the future.
+
+* Follow the installation wizard.
+* The use of the feature is explained further down.
+
 == TODO Upgrade procedure ==
 
 = Getting Started =
