@@ -174,6 +174,8 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 
 === TODO: Change Management of ProR Requirements ===
 
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Documentation#Installing_Tracing_Change_Management|above]].
+
 = Developer Documentation =
 == Guidelines for licence and credit information==
 
