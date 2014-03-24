@@ -16,3 +16,4 @@ Writing documentation is everybody's task.  Don't ask for permission to contribu
 [[Documentation/Anex2]]
 
 == TODO System Requirements ==
+[[Documentation]]
