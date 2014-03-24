@@ -10,6 +10,7 @@ If so, please enter your name here:
 
 * Cécile Braunstein (Uni Bremen)
 * Lukasz Fronc (LAAS), maybe a second participant.
+* David Mentré (MERCE)
 * ...
 
 
