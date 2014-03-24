@@ -1,5 +1,3 @@
-{{Documentation}}
-{{Documentation|Anex1|Anex2}}
 
 = Overview =
 
@@ -10,7 +8,7 @@ Writing documentation is everybody's task.  Don't ask for permission to contribu
 
 == TODO License ==
 [[Documentation/Anex1]]
-{{Anex1|1=2x - y = 0}}
+
 
 = Installation =
 [[Documentation/Anex2]]
