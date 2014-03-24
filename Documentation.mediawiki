@@ -176,6 +176,70 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Documentation#Installing_Tracing_Change_Management|above]].
 
+=== TODO Generating Documentation ===
+
+==== Before Getting Started ====
+We assume that you have openETCS installed
+
+==== Batch file download ====
+In order to automate the documentation creation by Jenkins, it is necessary to download manually plugin_config.bat file from Github (URL). It should be placed outside openETCS Eclipse application directory to avoid overwrite problems due to openETCS Eclipse application updates. E.g. C:\
+
+This batch file is the responsible for cloning openETCS toolchain mediawiki documentation from Github and for ordering toolchain plug-in to generate the documentation. The plug-in will generate documentation in Eclipse Help and PDF from the cloned mediawiki files. 
+
+It can be executed manually or using Jenkins.
+
+==== Automatic batch file execution using Jenkins ====
+* Jenkins job creation
+
+The first step will be to create a new free-style Jenkins job named “toolchain_plugin_job”. This job will launch plugin_config.bat file daily.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/job_creation.png]]
+
+* Toolchain_plugin_job configuration
+In order to automate the file launching, introduce @daily in the Build Triggers section to specify that the job will be executed daily.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/job_schedule.png]]
+
+In the Build section, select “Execute Windows batch command” to allow Jenkins to locate plugin_config.bat batch file. The path to the file should be specified. E.g. C:\
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/file_path.png]]
+
+Finally, push “Save” button to saved the “toolchain_plugin_job” Jenkins job configuration
+
+==== Plugin_config batch file configuration ====
+This batch file clones the openETCS toolchain wiki content to the user’s local machine and it generates updated documentation in Eclipse Help running build.xml and master-toc.xml files using Ant. The following paths should be configured:
+
+* Directory where the content of the wiki will be cloned. 
+E.g. C:\OpenETCS_toolchain
+
+* Directory where the Git sh.exe file is located. 
+E.g. C:\Program Files\Git\bin
+
+* Directory where the toolchain plug-in will be located. 
+E.g. C:\openETCS-win32_32\plugins
+
+plugin_config.bat file code should look like this:
+<source>
+rmdir /s /q C:\OpenETCS_toolchain
+cd " C:\Program Files\Git\bin"
+sh.exe -login -i -c "git clone https://github.com/openETCS/toolchain.wiki 'C:\OpenETCS_toolchain'"
+rmdir /s /q C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain
+mkdir C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain
+rmdir /s /q C:\openETCS-win32_32\plugins\org.openetcs.toolchain\pdf
+mkdir C:\openETCS-win32_32\plugins\org.openetcs.toolchain\pdf
+type NUL >  C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain\mediawiki_files.txt
+xcopy /Y C:\OpenETCS_toolchain\*.mediawiki* C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain
+call " C:\openETCS-win32_32\plugins\org.apache.ant_1.8.4.v201303080030\bin\ant" -f " C:\openETCS-win32_32\plugins\org.openetcs.toolchain\build.xml"
+copy /Y nul C:\openETCS-win32_32\plugins\org.openetcs.toolchain\Plugin.xml
+copy /Y nul C:\openETCS-win32_32\plugins\org.openetcs.toolchain\toc.xml
+copy /Y nul C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain\mediawiki_files.txt
+for /R C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain %%F IN (*.mediawiki*) DO (
+echo %%~nF>> C:\openETCS-win32_32\plugins\org.openetcs.toolchain\OpenETCS_toolchain\mediawiki_files.txt
+)
+call " C:\openETCS-win32_32\plugins\org.apache.ant_1.8.4.v201303080030\bin\ant" -f " C:\openETCS-win32_32\plugins\org.openetcs.toolchain\master-toc.xml"
+</source>
+
+
 = Developer Documentation =
 == Guidelines for licence and credit information==
 
