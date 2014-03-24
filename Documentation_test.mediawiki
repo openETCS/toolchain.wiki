@@ -8,7 +8,7 @@ Writing documentation is everybody's task.  Don't ask for permission to contribu
 == TODO License ==
 [[Documentation Anex1]]
 [[Documentation/Anex2]]
-[[https://github.com/openETCS/toolchain/wiki/Documentation]]
+[https://github.com/openETCS/toolchain/wiki/Documentation]
 
 
 = Installation =
