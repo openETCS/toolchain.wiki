@@ -4,9 +4,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 _______
 
 * **27.03.14** _End of Sprint 7_
- - Close the sprint
  - Decide on priority for next sprint
  - Data dictionary
+ - Close the sprint
+
 
 _______________________
 
