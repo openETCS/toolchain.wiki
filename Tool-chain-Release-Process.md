@@ -4,6 +4,7 @@ The basic release process of the OpenETCS tool chain proceeds as follow:
 * 3. Decide on the next release contents with the users: The next milestone releases will be then _Release candidates_
 
 The releases can be found here : https://github.com/openETCS/toolchain/releases
+
 The intermediate build (that are not released) may be found here  https://openetcs.ci.cloudbees.com/job/openETCS-tycho/
 ## Milestone releases process
 A milestone will 
