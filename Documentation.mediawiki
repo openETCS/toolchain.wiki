@@ -202,9 +202,16 @@ The feature needs to be configured only once as follows:
 ** '''Target Status''' - the attribute of the flag that indicates that the target changed.
 * This completes the configuration.
 
-
 ==== Use ====
 
+The use is simple: 
+
+* If the source or the target of a link changed, the corresponding flag will be set, indicated by a yellow triangle with an exclamation mark.
+* The flag can also be set manually be double-clicking on the cell.
+* The flag can be reset by double-clicking as well (this should happen after verifying that the trace in its current form is still valid.
+* If you link to a an element that is not a requirement (e.g. a SysML model element), you need to save the model for the flag to be set.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]  Tip: Typically, you see the flag only in the properties view.  But of course you can add the corresponding flags ('''SourceChanged''' and '''TargetChanged''') to your Specification View as well, giving you a quick overview of changes, if you expand the links.
 
 === TODO Generating Documentation ===
 Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of HTML files) and PDF documentation from toolchain repository
