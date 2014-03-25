@@ -172,9 +172,25 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 * The original spec was asking for a change tracking mechanism.  This, too, will be available as part of Toolsprint 7.  In fact, this will be realized with the existing [http://formalmind.com/en/blog/integrating-requirements-and-models suspect link plugin].  Due to a pending ProR release, this is not available yet.
 * Help improving the documentation by adding more information here.
 
-=== TODO: Change Management of ProR Requirements ===
+=== Suspect Links ===
+
+This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[#tracing-requriements-and-sysml-models|tracing feature]].
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Documentation#Installing_Tracing_Change_Management|above]].
+
+==== Configuration ====
+
+The feature needs to be configured only once as follows:
+
+* You need a '''SpecRelationType''' for this feature.
+* The '''SpecRelationType''' must have two boolean attributes.  We recommend calling them '''SourceChanged''' and '''TargetChanged'''.
+* Don't forget to create a Boolean Datatype for the boolean flags (e.g. '''T_Changed'').
+* The '''SpecRelationType''' should now look like this (here it's called '''Proxy Link Type'''):
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/suspect-link-configuration.png]]
+
+==== Use ====
+
 
 === TODO Generating Documentation ===
 Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of HTML files) and PDF documentation from toolchain repository
