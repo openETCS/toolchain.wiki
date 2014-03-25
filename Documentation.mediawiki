@@ -174,7 +174,7 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 
 === Suspect Links ===
 
-This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[#tracing-requriements-and-sysml-models|tracing feature]].
+This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[Documentation#tracing-requriements-and-sysml-models|tracing feature]].
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Documentation#Installing_Tracing_Change_Management|above]].
 
@@ -187,7 +187,14 @@ The feature needs to be configured only once as follows:
 * Don't forget to create a Boolean Datatype for the boolean flags (e.g. '''T_Changed'').
 * The '''SpecRelationType''' should now look like this (here it's called '''Proxy Link Type'''):
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/suspect-link-configuration.png]]
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-pror-linkmanagement/suspect-link-configuration.png]]
+
+* You also need to configure the '''Link Management Pesentation'''.
+* Go to <tt>ProR | Presentation Configuration...</tt>
+* From the <tt>Select Action...</tt> drop-down, select <tt>Linkmanagement</tt>.  This should be configured as shown below:
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-pror-linkmanagement/suspect-presentation.png]]
+
 
 ==== Use ====
 
