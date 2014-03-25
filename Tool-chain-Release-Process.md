@@ -22,7 +22,7 @@ A milestone release is realized within a _Sprint_ as follows
  * The last scrum session of the sprint will report the unfinished tasks to the backlog
 
 ![sprint timeline description](https://github.com/openETCS/toolchain/blob/master/T7.3/images/sprint-timeline.jpg)
-
+![](https://github.com/openETCS/toolchain/blob/master/T7.3/images/sprint-timeline.jpg)
 ## Release 
 A set of test for each feature (plug-ins and tools) should be provided.
 
