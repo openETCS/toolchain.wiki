@@ -195,6 +195,13 @@ The feature needs to be configured only once as follows:
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-pror-linkmanagement/suspect-presentation.png]]
 
+* The fields have the following values:
+** '''Datatype''' - the datatype of the boolean flags (earlier called '''T_Changed''').
+** '''Link Relation Type''' - the type we created earlier.
+** '''Source Status''' - the attribute of the flag that indicates that the source changed.
+** '''Target Status''' - the attribute of the flag that indicates that the target changed.
+* This completes the configuration.
+
 
 ==== Use ====
 
