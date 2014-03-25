@@ -220,14 +220,14 @@ The use is simple:
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]  Tip: Typically, you see the flag only in the properties view.  But of course you can add the corresponding flags ('''SourceChanged''' and '''TargetChanged''') to your Specification View as well, giving you a quick overview of changes, if you expand the links.
 
-=== TODO Generating Documentation ===
+=== Generating Documentation ===
 Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of HTML files) and PDF documentation from toolchain repository
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/description.png]]
 
 It is necessary to download and execute plugin_config.bat batch file to generate documentation. Mainly, this file launches mediawiki file cloning process from Github repository to the user’s local machine (using Git) and it activates documentation generation. To do the activation, it runs build.xml file using Ant to generate Eclipse help and PDF documentation and it runs master-toc.xml file to generate the necessary table of contents dynamically. These xml files are located within the plug-in folder. There will be created one or more html files and a pdf file for each cloned mediawiki page/file.
 
-Eclipse help HTML files are generated in “org.openetcs.toolchain\OpenETCS_toolchain” folder. The PDF documentation is generated in “org.openetcs.toolchain\pdf” folder.
+Eclipse help HTML files are generated in "org.openetcs.toolchain\OpenETCS_toolchain" folder. The PDF documentation is generated in "org.openetcs.toolchain\pdf" folder.
 This batch file can be executed to update the documentation manually whenever the user wants or automatically using Jenkins. 
 
 The following image shows generated Toolchain Documentation openETCS Guide available selecting <tt>Help | Help Contents</tt>in the tool.
@@ -256,6 +256,7 @@ E.g. C:\Program Files\Git\bin
 E.g. C:\openETCS-win32_32\plugins
 
 plugin_config.bat file code should look like this:
+
 <source>
 rmdir /s /q C:\OpenETCS_toolchain
 cd " C:\Program Files\Git\bin"
@@ -279,7 +280,7 @@ call " C:\openETCS-win32_32\plugins\org.apache.ant_1.8.4.v201303080030\bin\ant" 
 ==== Automatic batch file execution using Jenkins ====
 * Jenkins job creation
 
-The first step will be to create a new free-style Jenkins job named “toolchain_plugin_job”. This job will launch plugin_config.bat file daily.
+The first step will be to create a new free-style Jenkins job named "toolchain_plugin_job". This job will launch plugin_config.bat file daily.
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/job_creation.png]]
 
@@ -288,11 +289,11 @@ In order to automate the file launching, introduce @daily in the Build Triggers 
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/job_schedule.png]]
 
-In the Build section, select “Execute Windows batch command” to allow Jenkins to locate plugin_config.bat batch file. The path to the file should be specified. E.g. C:\
+In the Build section, select "Execute Windows batch command" to allow Jenkins to locate plugin_config.bat batch file. The path to the file should be specified. E.g. C:\
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/file_path.png]]
 
-Finally, push “Save” button to saved the “toolchain_plugin_job” Jenkins job configuration
+Finally, push "Save" button to saved the "toolchain_plugin_job" Jenkins job configuration
 
 = Developer Documentation =
 == Guidelines for licence and credit information==
