@@ -1,15 +1,5 @@
-This is a page for testing tasks
+
 
 ==test==
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
 
-[http://travis-ci.org/haku/Lookfar [[Image:https://secure.travis-ci.org/haku/Lookfar.png]]]
-
-[[Media:https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]
-
-[[Image:https://github.com/openETCS/toolchain/blob/master/tool/documentation-artwork/icons/lamp.png?raw=true]]
-
-
-
-
-gdhd
+This is a page for testing tasks
