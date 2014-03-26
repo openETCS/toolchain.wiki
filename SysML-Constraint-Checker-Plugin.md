@@ -8,6 +8,17 @@ The SysML model must hold certain rules to be able to be correctly transformed t
 * All SysML Block names are unique within the model
 * No NamedElement uses a reserved Classical B keyword
 
+Usage
+-----
+![][interface]
+
+Results
+![][results]
+-------
+
 Links
 -----
 Plugin: https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints
+
+[interface]: https://raw.github.com/wiki/openetcs/toolchain/images/constraint-checker-interface.png "Constraint Checker interface"
+[results]: https://raw.github.com/wiki/openetcs/toolchain/images/constraint-checker-results.png "Constraint Checker results"
