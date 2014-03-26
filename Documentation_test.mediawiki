@@ -10,7 +10,7 @@ This is a page for testing tasks
 
 [[../Documentation]]
 
-[mw:Documentation]]
+[[mw:Documentation]]
 
 [[mediawikiwiki:Documentation]]
 
