@@ -2,6 +2,6 @@
 
 This is a page for testing tasks
 
-[[#Documentation]]
+[[Documentation]]
 
 =Documentation=
