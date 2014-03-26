@@ -1,3 +1,5 @@
+{{Documentation_test}}
+
 ==test==
 
 This is a page for testing tasks
