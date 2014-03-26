@@ -266,6 +266,10 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 Finally, push Save button to save the job and its settings.
 
 = Developer Documentation =
+== TODO Guidelines for plugin integration ==
+* Feature  and Use cases description
+* documentation
+* basic tests description
 == Guidelines for licence and credit information==
 
 === Licence Template  === 
