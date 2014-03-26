@@ -37,9 +37,11 @@ You can use the following icons:
 
 = Installation =
 
-== TODO System Requirements ==
+== System Requirements ==
 
-TODO migrate system requirements from issue tracker here.
+It is recommended to use Java 6 (aka Java 1.6) to execute openETCS tool chain.
+
+Some functionalities (e.g. ProR "Rich Text" extension) won't work with Java 6 and require Java 7. However, core tools of openETCS tool chain (e.g. Papyrus SysML editor) have not been qualified for Java 7.
 
 == Installation procedure ==
 *	The openETCS Toolchain is available in the following URL for downloading: https://openetcs.ci.cloudbees.com/job/openETCS-tycho/28/artifact/tool/bundles/org.openetcs.releng.products/target/
