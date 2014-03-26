@@ -22,7 +22,11 @@ After the validation is finished, markers are set in the Model Explorer to indic
 
 Links
 -----
-Plugin: https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints
+[Plugin](https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints)
+
+[Directory of Constraints](https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints/src/org/openetcs/sysml/constraints)
+
+[XML of Constraints](https://github.com/openETCS/toolchain/blob/master/tool/bundles/org.openetcs.sysml.constraints/plugin.xml)
 
 [interface]: https://raw.github.com/wiki/openetcs/toolchain/images/constraint-checker-interface.png "Constraint Checker interface"
 [results]: https://raw.github.com/wiki/openetcs/toolchain/images/constraint-checker-results.png "Constraint Checker results"
