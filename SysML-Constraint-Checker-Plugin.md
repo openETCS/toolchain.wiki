@@ -10,11 +10,15 @@ The SysML model must hold certain rules to be able to be correctly transformed t
 
 Usage
 -----
+Right click on the SysML model in the Model Explorer and select `Validation > Select constraints and Validate model`. The following pop-up appears where certain constraints can be selected to validated the model.
 ![][interface]
 
 Results
-![][results]
 -------
+After the validation is finished, markers are set in the Model Explorer to indicate errors, warnings or just info. Also a `Model Validation` tab appears which shows a list of all encountered errors.
+
+![][results]
+
 
 Links
 -----
