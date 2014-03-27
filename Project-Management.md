@@ -2,6 +2,15 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 39 (17-Mar-2014 - 28-Mar-2014)
 
+## Weekly Activities (27-Mar-2014)
+
+* **Tool Development Sprint 7 about to complete:** On Friday, we will conclude Sprint 7 (so far 12 out of 23 backlog items have been resolved).
+* **Improvements to Development Process:** Cecile updated the [Releaes process](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process), which includes the description of Milestone builds which we will perform at the end of every sprint cycle.  We will be more disciplined in following it.
+* **Training:** Cecile updated the information regarding the WP7 trainings.  Information can be found on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training) which will be updated regularly.  The first training will probably take place on Thursday, April 3, 10:30.  Stay tuned for updates.
+* **Availability of WP7 partners:** Partners with WP7 resources, please make sure that you update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) with your actual hours from Sprint 7 and with your expected hours for Sprint 8.  **We need this information by Sunday, March 30**.
+* **Owner wanted for Quality Lab:** Issue [#262](https://github.com/openETCS/toolchain/issues/262) currently does not have an owner.  Any volunteers?  This is fairly important.
+* **Papyrus issues:** We have a number of serious issues with respect to Papyrus.  Mathieu is working full-time on resolving them.
+
 ## Weekly Activities (20-Mar-2014)
 
 * **Tool Development Sprint 7 has started:** We updated our process by now requesting [partner availability from each partner](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) for each sprint iteration.  Information for Sprint 7 is still missing from CEA, FhG and enseeiht.  Also, please complete your effort for Sprint 6 (still missing are Rostock and enseeiht).
