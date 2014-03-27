@@ -28,12 +28,13 @@ To make these sessions as efficient as possible ,the session trainer should prov
 2. Eclipse RCP
 3. Update the documentation of the various plug-ins and features
 (description, license information, etc.).
-4. Make a customization to the user interface (e.g. create a new
+4. Add feature in the build
+5. Make a customization to the user interface (e.g. create a new
 Perspective for openETCS, hook an Action with a link to the openETCS
 website into the GUI, etc.)
-5. Make a small modification to an EMF model, and regenerate the code
+6. Make a small modification to an EMF model, and regenerate the code
 (e.g. improve the label of an element of the DataDicitionary model).
-6. Usage of the Eclipse Validation Framework. Test a UML/SysML for
+7. Usage of the Eclipse Validation Framework. Test a UML/SysML for
 certain properties and show marker if some constraints are violated.
 
 
