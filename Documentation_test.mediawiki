@@ -4,18 +4,52 @@
 
 This is a page for testing tasks
 
-[[Documentation]](Documentation)
 
-[[Documentation#Overview |miTexto]]
+[[Documentation]]
 
-[[Documentation_test]]
+[[Documentation |Documentation]]
 
-[[Documentation_test#Doc]]
+[[Documentation#Overview]]
 
-[[#Doc]]
+[[Documentation#Overview |Documentation overview]]
 
-==Doc==
+[[Documentation#Overview|Documentation overview]]
+
+[[Documentation_test |Documentation_test]]
+
+[[#Doc menu |Documentation Doc]]
+
+
+[[Documentation_test#Doc menu]]
+
+
 
 =doc2=
 
 =doc3=
+
+
+    Aquí se explica cómo editar paso a paso. Para una descripción más concisa y técnica, véase Ayuda:Referencia 
+
+rápida.
+
+Wikipedia es un wiki. Esto significa que cualquier persona puede editar fácilmente cualquier página (excepto las 
+
+protegidas), y sus cambios serán visibles inmediatamente. Aquí aprenderás cómo se edita una página. Las 
+
+indicaciones que se dan sirven para cualquier tipo de página, aunque principalmente se editan artículos.
+
+Se explican algunas cosas sobre la sintaxis: cómo crear enlaces, los principales formatos de texto, estructurar 
+
+el contenido en secciones, cómo insertar imágenes, hacer listas y tablas, agregar referencias, plantillas, 
+
+categorías e interwikis, y algunas cosas más avanzadas como las fórmulas o líneas de tiempo.
+
+Además se detallan algunas peculiaridades de edición para otros tipos de páginas distintas a los artículos. Por 
+
+último hay una serie de consejos y recomendaciones a seguir.
+
+Recuerda realizar las pruebas en la zona de pruebas. Después, puedes buscar una de las muchas tareas por hace
+
+==Doc menu==
+
