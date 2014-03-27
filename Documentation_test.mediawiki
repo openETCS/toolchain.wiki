@@ -19,9 +19,9 @@ This is a page for testing tasks
 
 ---------------------
 
-[[Documentation_test#doc-menu |Documentation Doc]]
+[[Documentation_test#doc_menu |Documentation Doc]]
 
-[[Documentation_test#doc-menu]]
+[[Documentation_test#doc_menu]]
 
 
 
