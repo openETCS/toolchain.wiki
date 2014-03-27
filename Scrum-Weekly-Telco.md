@@ -26,7 +26,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 * **03.04.14**
- - Constraint checker
+ - Constraints checker for SysML
  - WP4 needs
 
 ### Passed event
