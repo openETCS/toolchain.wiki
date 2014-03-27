@@ -6,6 +6,8 @@ The basic release process of the OpenETCS tool chain proceeds as follow:
 The releases can be found here : https://github.com/openETCS/toolchain/releases
 
 The intermediate build (that are not released) may be found here  https://openetcs.ci.cloudbees.com/job/openETCS-tycho/
+
+Each build will have a number depending on the date of the last build in the following form: yyyymmddhhmm
 ## Milestone releases process
 A milestone will 
 * Correct bug reported in the issue tracker (tag: "bug report")
