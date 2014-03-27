@@ -183,7 +183,7 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 
 === Suspect Links ===
 
-This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[Documentation#tracing-requriements-and-sysml-models|tracing feature]].
+This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[Documentation#tracing-requirements-and-sysml-models|tracing feature]].
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Documentation#Installing_Tracing_Change_Management|above]].
 
