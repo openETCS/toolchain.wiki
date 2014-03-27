@@ -6,19 +6,11 @@ This is a page for testing tasks
 
 [[Documentation]](Documentation)
 
-[[Documentation#Overview |different text]]
 
-[[/Documentation/]]
 
-[[../Documentation]]
+[Documentation#Overview]]
 
-[[mw:Documentation]]
-
-[[mediawikiwiki:Documentation]]
-
-#REDIRECT [[Documentation]]
-
-#REDIRECT [[Documentation_test#Doc]]
+[[Documentation_test#Doc]]
 
 ==Doc==
 
