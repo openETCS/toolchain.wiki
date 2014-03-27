@@ -18,4 +18,6 @@ This is a page for testing tasks
 
 #REDIRECT [[Documentation]]
 
+#REDIRECT [[Installation]]
+
 =Doc=
