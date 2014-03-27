@@ -17,7 +17,8 @@ This is a page for testing tasks
 
 [[Documentation_test |Documentation_test]]
 
----------------------
+----- Internal Links -----
+
 [[Documentation_test#doc-menu |Documentation Doc]]
 
 [[Documentation_test#Doc-menu |Documentation Doc]]
@@ -26,7 +27,15 @@ This is a page for testing tasks
 
 [[Documentation_test#Doc_menu |Documentation Doc]]
 
+----- External Links -----
 
+[[Documentation#tracing-requirements-and-sysml-models|tracing feature]]
+
+[[Documentation#Tracing-Requirements-and-SysML-Models|tracing feature]]
+
+[[Documentation#tracing_requirements_and_sysml_models|tracing feature]]
+
+[[Documentation#Tracing_Requirements_and_SysML_Models|tracing feature]]
 
 
 
