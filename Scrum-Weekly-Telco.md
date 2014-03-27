@@ -2,12 +2,12 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 _______
+* **01.04.14**  _Beginning of Sprint 7_ 
+ - Papyrus status
+ - Collaborative work 
+ - WP3 Needs
 
-* **27.03.14** _End of Sprint 7_
- - Data dictionary
- - Close the sprint
- - Decide on priority for next sprint
- 
+
 
 _______________________
 
@@ -24,15 +24,17 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **01.04.14**  _Beginning of Sprint 7_ 
- - Papyrus status
- - Collaborative work 
- - WP3 Needs
 
 * **03.04.14**
- - Data Dictionnary
+ - Constraint checker
+ - WP4 needs
 
 ### Passed event
+* **27.03.14** _End of Sprint 7_
+ - Data dictionary
+ - Close the sprint
+ - Decide on priority for next sprint
+ 
 * **25.03.14**
  - Documentation
 
