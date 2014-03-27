@@ -4,7 +4,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (27-Mar-2014)
 
-* **Tool Development Sprint 7 about to complete:** On Friday, we will conclude Sprint 7 (so far 12 out of 23 backlog items have been resolved).
+* **Tool Development Sprint 7 about to complete:** On Friday, we will conclude Sprint 7 (so far [12 out of 23 backlog items](https://github.com/openETCS/toolchain/issues?milestone=11&state=open) have been resolved).
 * **Improvements to Development Process:** Cecile updated the [Releaes process](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process), which includes the description of Milestone builds which we will perform at the end of every sprint cycle.  We will be more disciplined in following it.
 * **Training:** Cecile updated the information regarding the WP7 trainings.  Information can be found on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training) which will be updated regularly.  The first training will probably take place on Thursday, April 3, 10:30.  Stay tuned for updates.
 * **Availability of WP7 partners:** Partners with WP7 resources, please make sure that you update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) with your actual hours from Sprint 7 and with your expected hours for Sprint 8.  **We need this information by Sunday, March 30**.
