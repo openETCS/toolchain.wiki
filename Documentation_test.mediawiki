@@ -18,7 +18,7 @@ This is a page for testing tasks
 
 #REDIRECT [[Documentation]]
 
-#REDIRECT [[#doc3]]
+#REDIRECT [[#Doc]]
 
 =Doc=
 
