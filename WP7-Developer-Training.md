@@ -38,8 +38,10 @@ certain properties and show marker if some constraints are violated.
 
 
 ### Time slot
-Please answer the poll to find the perfect time slot :
-http://www.framadate.org/ytu1itbxatc8xk6x
+
+Thursdays 10:30-12:30
+
+
 
 ### Trainers
 
