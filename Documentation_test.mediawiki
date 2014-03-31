@@ -1,8 +1,5 @@
 {|border="1"
 ! Elemento
-|
-align="right"
-|
 |}
 
 ==test==
