@@ -1,12 +1,23 @@
 {|
+! Elemento
+! Cantidad
+! Precio
+|-
 |Naranja
-|Manzana
+|10
+|7,00
 |-
 |Pan
-|Pastel
+|4
+|3,00
 |-
 |Mantequilla
-|Helado 
+|1
+|5,00
+|-
+!Total
+|
+|15,00
 |}
 
 ==test==
