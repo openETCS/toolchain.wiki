@@ -1,12 +1,5 @@
 {|
 ! Elemento
-|-
-|Naranja
-|-
-|Pan
-|-
-|Mantequilla
-|-
 |}
 
 ==test==
