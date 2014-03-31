@@ -229,7 +229,7 @@ Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of H
 
 It is necessary to create a Jenkins job to generate automatically toolchain documentation. This job launches mediawiki file cloning process from Github repository to the user’s local machine. In this way, toolchain documentation is cloned. Also, Jenkins job activates documentation generation running build.xml file using Ant to generate Eclipse help, PDF documentation and a table of contents dynamically.
 
-Eclipse help HTML files are generated in "org.openetcs.toolchain\OpenETCS_toolchain" folder. The PDF documentation is generated in "org.openetcs.toolchain\pdf" folder.
+Eclipse help HTML files and PDF documentation are generated in "org.openetcs.toolchain\OpenETCS_toolchain" folder.
 
 The following image shows generated Toolchain Documentation openETCS Guide available selecting <tt>Help | Help Contents</tt>in the tool.
 
