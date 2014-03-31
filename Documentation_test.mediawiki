@@ -1,23 +1,12 @@
 {|
 ! Elemento
-! Cantidad
-! Precio
 |-
 |Naranja
-|10
-|7,00
 |-
 |Pan
-|4
-|3,00
 |-
 |Mantequilla
-|1
-|5,00
 |-
-!Total
-|
-|15,00
 |}
 
 ==test==
