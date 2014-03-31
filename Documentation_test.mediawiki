@@ -1,4 +1,4 @@
-{|border="3"
+{|align="right"
 ! Elemento
 |}
 
