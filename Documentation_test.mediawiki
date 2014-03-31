@@ -2,6 +2,11 @@
 ! Elemento
 |}
 
+{| border="1" 
+| style="background-image:url(head.jpg); width:300px;" | fooo...
+| style="width:100px;" align="right" | working style
+|}
+
 ==test==
 
 This is a page for testing tasks
