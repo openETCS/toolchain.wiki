@@ -3,8 +3,8 @@
 |}
 
 {| border="1" 
-| style="background-image:url(head.jpg); width:300px;" | fooo...
-| style="width:100px;" align="right" | working style
+| align="left" style="background-image:url(head.jpg); width:300px;" | fooo...
+| align="left" style="width:100px;" align="right" | working style
 |}
 
 {| border = "1" align="left" style="width:100%; background-color:#FFFFCC; color:black" | none !style="color: blue; font-style:italic"| Poort # |}
