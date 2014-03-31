@@ -235,7 +235,9 @@ The following image shows generated Toolchain Documentation openETCS Guide avail
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/eclipse_help.png]]
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] Bug: Neither in Eclipse Help nor PDF documentation work links related to mediawiki subpages that are in [ [subpage] ] format.
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] Trick: Subpage links should include real section name. Moreover, the spaces between words should be replaced with underscore. E.g. [[Documentation#Tracing_Requirements_and_SysML_Models|tracing feature]]
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] Trick: It should be included the header content of a page to access it. E.g. [[Documentation]] link works on Github but it does not in the documentation. It should be used [[Documentation#Overview |Documentation]] subpage link.
 
 ==== Before Getting Started ====
 We assume that you have openETCS Toolchain and Jenkins installed.
