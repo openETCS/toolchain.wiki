@@ -1,6 +1,5 @@
 {|border="1"
 | align="right" style="background-image:url(head.jpg); width:300px;"  | elemenyt
-| align="right" style="background-image:url(head.jpg); width:300px;"  | elemenyt
 |}
 
 {| border="1" 
