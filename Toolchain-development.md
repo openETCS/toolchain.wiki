@@ -38,7 +38,7 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S8 Effort |     |  30h |     |         | 5h | 30h  |          |
+S8 Effort |     |  30h |     |    8h   | 5h | 30h  |          |
 S8 Issues |     |  DataDictionary | | | Example Tool Qualification | Constraint Checker, can help out DataDictionary, SysML to B Transformation | 
 S7 Effort |     |  30h | 24 h  |   2h    | 2h  | 30h  |          |
 S7 Issues |     |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |  [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages- |         [#285](https://github.com/openETCS/toolchain/issues/285)|Participation in telcos only| DataDictionary, SysML Constraints, Classical B    |          |
