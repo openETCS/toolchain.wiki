@@ -7,8 +7,6 @@
 | align="left" style="width:100px;" | working style
 |}
 
-{| border = "1" align="left" style="width:100%; background-color:#FFFFCC; color:black" | none !style="color: blue; font-style:italic"| Poort # |}
-
 ==test==
 
 This is a page for testing tasks
