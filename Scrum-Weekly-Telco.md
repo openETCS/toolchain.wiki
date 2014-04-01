@@ -35,11 +35,12 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
  - Decide on priority for next sprint
 
 _______
+
+### Passed event
 * **01.04.14**  _Beginning of Sprint 7_ 
  - Documentation
  - WP3 Needs
 
-### Passed event
 * **27.03.14** _End of Sprint 7_
  - Data dictionary
  - Close the sprint
