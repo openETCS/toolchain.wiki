@@ -1,5 +1,16 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Sprint 40 (31-Mar-2014 - 11-Apr-2014)
+
+## Weekly Activities (03-Apr-2014)
+
+* **Training:** The first training will take place next week Thursday, with the topic [Setting up the openETCS product and how to build it](https://github.com/openETCS/toolchain/wiki/Setting-up-the-openETCS-product-and-how-to-build-it).  Please add your questions on that page.  You can find information about planned trainings on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
+* **Tool Development Sprint 7 has been completed:** Please follow our Milestone releases on the [release page](https://github.com/openETCS/toolchain/releases).
+* **Availability of WP7 partners:** Partners with WP7 resources, please make sure that you update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) on a regular basis.
+* **Cecile taking on Quality Lab:** Cecile took responsibility for issue [#262](https://github.com/openETCS/toolchain/issues/262) for now, which is very important.  Thanks!
+* **Papyrus issues:** We have a number of serious issues with respect to Papyrus.  Mathieu is working full-time on resolving them.  We have workarounds.
+* **Documentation:** We're making progress on the documentation, Jenkins build and infrastructure for breaking the documentation into pages is now available (but not yet active).
+
 # Sprint 39 (17-Mar-2014 - 28-Mar-2014)
 
 ## Weekly Activities (27-Mar-2014)
