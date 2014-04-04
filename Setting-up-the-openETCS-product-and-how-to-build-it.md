@@ -5,3 +5,9 @@ _Please add your questions here_
 * Where to change some tool chain parameter for example : Where to change the tool chain qualifier ?
 * What is needed to compile openETCS?
 
+### Participants
+* Cecile
+* David
+* Lukasz
+* Silvano
+
