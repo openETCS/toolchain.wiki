@@ -1,5 +1,5 @@
 Submission Proposal
-# openETCS: Rail Systems Engineering inspired by PolarSys
+# openETCS: Rail Systems Engineering Inspired by PolarSys
 
 ## Metadata
 
