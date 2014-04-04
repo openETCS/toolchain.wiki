@@ -34,8 +34,7 @@ Perspective for openETCS, hook an Action with a link to the openETCS
 website into the GUI, etc.)
 6. Make a small modification to an EMF model, and regenerate the code
 (e.g. improve the label of an element of the DataDicitionary model).
-7. Usage of the Eclipse Validation Framework. Test a UML/SysML for
-certain properties and show marker if some constraints are violated.
+7. [Writing Constraints for SysML Model Checks](Writing-Constraints-for-SysML-Model-Checks)
 
 
 ### Time slot
