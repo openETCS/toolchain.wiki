@@ -15,3 +15,4 @@ Using the Eclipse Validation Framework to write Constraints for SysML Checks. Th
 ### Participants
 - Cecile Braunstein
 - Stefan Rieger
+- Bernd Hekele
