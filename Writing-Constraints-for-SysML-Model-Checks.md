@@ -1,6 +1,7 @@
 Trainer: Alexander Stante
 
 Date: Thurday (tbd.)
+What about 24.04 ?
 
 ### Topic
 
@@ -12,3 +13,4 @@ Using the Eclipse Validation Framework to write Constraints for SysML Checks. Th
 * Experience with Eclipse as Java IDE
 
 ### Participants
+- Cecile Braunstein
