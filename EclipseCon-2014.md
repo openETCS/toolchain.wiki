@@ -1,6 +1,8 @@
 Submission Proposal
 # openETCS: Rail Systems Engineering Inspired by PolarSys
 
+Submitted here: https://www.eclipsecon.org/france2014/session/openetcs-rail-systems-engineering-inspired-polarsys
+
 ## Metadata
 
 * **Authors:** Michael Jastram, Klaus-Rüdiger Hase
