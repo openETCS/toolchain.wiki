@@ -2,12 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **03.04.14**
- - Papyrus Status
- - Constraints checker for SysML
- - WP4 needs
-
-
+* **08.04.2014**
+- Traceability status
+- Collaborative modeling in the tool chain
 
 _______________________
 
@@ -26,8 +23,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-* **08.04.2014**
-- Collaborative work in the tool chain
+
 
 * **10.04.2014** End of Sprint 8_
  - Papyrus status
@@ -37,6 +33,13 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
+
+* **03.04.14**
+ - Papyrus Status
+ - Constraints checker for SysML
+
+
+
 * **01.04.14**  _Beginning of Sprint 7_ 
  - Documentation
  - WP3 Needs
