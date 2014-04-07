@@ -2,9 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **08.04.2014**
-- Traceability status
-- Collaborative modeling in the tool chain
+* **08.04.2014** **CANCELED**
+ - Traceability status
+ - Collaborative modeling in the tool chain
 
 _______________________
 
