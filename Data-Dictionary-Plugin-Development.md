@@ -224,3 +224,21 @@ type Q_MARQSTREASON = enum {
 }; 
 ```
 This concerns variable `Q_MARQSTREASON`, however enumeration literals cannot have values in UML and SysML. Thus we can expect that SCADE system SysML importer will not produce this kind of code. Here we need to ask a SCADE / SysML expert how this can be achieved.
+
+
+## UML model respecting SCADE limitations (future SysML model)
+
+The actual implementation produces a model for subset 026-7. This section shows an excerpt from the model, as previously we focus on:
+- gradient profile packet: 
+
+![gradient profile packet](https://raw.github.com/wiki/openetcs/toolchain/images/umlscade-gradient-profile.png)
+- NID_PACKET variable : 
+
+![NID_PACKET](https://raw.github.com/wiki/openetcs/toolchain/images/umlscade-nid-packet.png)
+- Q_GDIR variable : 
+
+![Q_GDIR](https://raw.github.com/wiki/openetcs/toolchain/images/umlscade-q_gdir.png)
+
+We can see that many attributes are stored as comments, this is mainly due to SCADE importer limitations. Moreover this model is simple and has few structural constraints. Some of these comments can be transformed into static attributes but we have no knowledge how this will be handled by SCADE system, and because they are comments in the SCADE example we did the same.
+
+#### What is lacking: apply SysML profile on the model, use SysML stereotypes on some elements, maybe use \<\<Dimension\>\> and \<\<Unit\>\> to annotate minimal and maximal values (this implies that these values will be generated as static fields).
