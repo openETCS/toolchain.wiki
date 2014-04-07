@@ -1,4 +1,0 @@
-{{Documentation|Documentation_test|Documentation-Anex1}}
-==test==
-
-This is a page for testing tasks
