@@ -1,7 +1,6 @@
 Trainer: Alexander Stante
 
-Date: Thurday (tbd.)
-What about 24.04 ?
+Date: 24.04
 
 ### Topic
 
