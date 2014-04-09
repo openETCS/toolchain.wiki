@@ -77,7 +77,17 @@ Here are the steps:
 = Getting Started =
 
 == TODO Toolchain basics ==
+=== Bug report ===
+Bug should be reported at this address: https://github.com/openETCS/toolchain/issues.
+* Create a new issue: Just click on the new issue button
+[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/bug-report/new_issue.png]]
+* Select the Bug report label
+[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/bug-report/add_label.png]]
+* Fill the title with a precise naming
+* Fill the comment that describes more precisely your bug
 
+If the bug is related to a tool that is developed outside openETCS project, openETCS developer will forward the issue to the corresponding project and will put a link in the bug report issue.
+ 
 == TODO Eclipse Basics ==
 
 === TODO Projects in Eclipse ===
