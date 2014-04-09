@@ -86,7 +86,10 @@ Bug should be reported at this address: https://github.com/openETCS/toolchain/is
 * Fill the title with a precise naming
 * Fill the comment that describes more precisely your bug
 
-If the bug is related to a tool that is developed outside openETCS project, openETCS developer will forward the issue to the corresponding project and will put a link in the bug report issue.
+If the bug is related to a tool that is developed outside openETCS project:
+* A toolchain contributor/openETCs tool chain manager will assign this issue
+* The assignee should forward the issue to the corresponding project 
+* The assignee should put a link in the bug report issue.
  
 == TODO Eclipse Basics ==
 
