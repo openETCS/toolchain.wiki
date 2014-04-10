@@ -2,6 +2,14 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Sprint 40 (31-Mar-2014 - 11-Apr-2014)
 
+## Weekly Activities (10-Apr-2014)
+
+* **Training:** The first training tool place on setting up up the openETCS development environment.  We did record it and WP1 is looking into ways to make this and future recordings available, if there is interest. Trainings will take place every two weeks.  More information on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
+* **Tool Development Sprint 8 about to complete:** Please follow our Milestone releases on the [release page](https://github.com/openETCS/toolchain/releases).  So far, we closed 7 issues in this iteration.
+* **Availability of WP7 partners:** Partners with WP7 resources, please make sure that you update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) with your actual hours for Sprint 8 and your availability for Sprint 9.
+* **Project extension by 6 months got accepted:**  This has few implications for WP7, as this will simply result in roughly 12 more sprints.
+* * **Showstoppers in issue tracker:** We have a label [Showstoppers](https://github.com/openETCS/toolchain/issues?labels=Showstopper&page=1&state=open) to mark particularly critical issues.  We currently have two of them.
+
 ## Weekly Activities (03-Apr-2014)
 
 * **Training:** The first training will take place next week Thursday, with the topic [Setting up the openETCS product and how to build it](https://github.com/openETCS/toolchain/wiki/Setting-up-the-openETCS-product-and-how-to-build-it).  Please add your questions on that page.  You can find information about planned trainings on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
