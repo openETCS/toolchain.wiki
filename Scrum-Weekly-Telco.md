@@ -1,11 +1,9 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **10.04.2014** _End of Sprint 8_
- - Papyrus status
- - Close the sprint
- - Decide on priority for next sprint
-
+* **14.04.2014** _Beginning of Sprint 9_
+ - Documentation status
+ - Test lab point
 _______________________
 
 ### How to participate
@@ -24,16 +22,15 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
-* **14.04.2014** _Beginning of Sprint 9_
- - Documentation status
- - Test lab point
-
 * **15.04.2014** 
  - Data Dictionnary
 
 _______
 
 ### Passed event
+* **10.04.2014** _End of Sprint 8_
+ - Close the sprint
+ - Decide on priority for next sprint
 
 * **03.04.14**
  - Papyrus Status
