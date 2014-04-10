@@ -296,7 +296,7 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 Finally, push Save button to save the job and its settings.
 
 = Developer Documentation =
-== Cecile: Setting up the development environment ==
+== Setting up the development environment ==
 To set up a development environment for the openETCS tool, perform the following steps:
 # Download the Eclipse Modeling Tools (Kepler SR2)
 # Import the Eclipse projects from this git [https://github.com/openETCS/toolchain/tree/master/tool/bundles repository]. <br /> A tutorial on how to configure Egit may be found [http://eclipsesource.com/blogs/tutorials/egit-tutorial/ here].
