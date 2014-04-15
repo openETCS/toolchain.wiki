@@ -1,7 +1,7 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **14.04.2014** _Beginning of Sprint 9_
+* **15.04.2014** _Beginning of Sprint 9_
  - Documentation status
  - Test lab point
 _______________________
