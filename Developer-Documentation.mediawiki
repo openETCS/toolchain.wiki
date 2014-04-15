@@ -1,10 +1,10 @@
 = TODO Guidelines for plugin integration =
-* Feature  and Use cases description
+* Feature and Use cases description
 * documentation
 * basic tests description
-== Guidelines for licence and credit information==
+== Guidelines for licence and credit information ==
 
-== Licence Template  == 
+== Licence Template ==
 The licence should be stored as an html or a text file  in the root folder of each project, in a file named LICENSE.txt or .html.
 <source>
 /*
