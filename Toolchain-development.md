@@ -38,8 +38,8 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S9 Effort |     |   |   24 h  |       | 5h  | 20h  |          |
-S9 Issues |     |   |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348) |   | Continuing work on tool qualification example  | Constraint Checker, can help out DataDictionary, SysML to B Transformation    |       |  |   |          |
+S9 Effort |     | 16h  |   24 h  |       | 5h  | 20h  |          |
+S9 Issues |     | DataDictionary [#351](https://github.com/openETCS/toolchain/issues/351)  |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348) |   | Continuing work on tool qualification example  | Constraint Checker, can help out DataDictionary, SysML to B Transformation    |       |  |   |          |
 S8 Issues |  Papyurus   |  DataDictionary |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#335](https://github.com/openETCS/toolchain/issues/335), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)  | git Tutorial | Example Tool Qualification | Constraint Checker, can help out DataDictionary, SysML to B Transformation | 
 S7 Effort |  24h   |  30h | 24 h  |   2h    | 2h  | 30h  |          |
 S7 Issues |  Papyrus   |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |  [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages- |         [#285](https://github.com/openETCS/toolchain/issues/285)|Participation in telcos only| DataDictionary, SysML Constraints, Classical B    |          |
