@@ -35,8 +35,6 @@ We assume that you have openETCS installed, and open with a ProR requirements mo
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] We suggest switching to the Papyrus Perspective, to have all relevant Views on the screen. (<tt>Window | Show View | Other...</tt>)
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] Ignore Error message [https://github.com/openETCS/toolchain/issues/305 #305]
-
 === Creating the required data types ===
 
 A number of datatypes must be created that are being used in the tracing configuration.    Please create the following elements, or make sure that they exist.  The names are just recommendations that are used throughout this chapter:
@@ -73,14 +71,6 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]]  The model explorer will be empty if the Papyrus editor is not visible.  Therefore, you must rearrange the editors so that both the ProR Requirements Editor and Papyurus Model Editor are visible at the same time.  Here is an example on how this can look like:
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-pror-tracing/window.png]]
-
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] A bug requires the following sequence when linking:
-
-* Start dragging from the Model Explorer to the desired requirement in the Specification Editor.
-* When at the destination, **don't let go of the mouse button**.  Instead, hit any drag-modifier on your keyboard (e.g.  <tt>Ctrl</tt>).
-* Let go of the modifier key. Now you can let go of the mouse button.  The link should have been created.
-
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] This has already been fixed in the code and should be available after toolsprint 7.
 
 === Tipps, Tricks, Notes, etc. ===
 
