@@ -1,5 +1,22 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 9 (14-Apr-2014 - 25-Apr-2014)
+
+## Weekly Activities (17-Apr-2014)
+
+* **Budget:** Pledged Budget for Sprint 9: [73 hours = 9 person-days](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+* **Training:** The next trainging will take place next Thursday (24-Apr-2014), on how to create validators with the EMF Validation Framework.  More information on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training). Please enter your name so that we have an idea on participation, as well as questions you may have.
+* **Availability of WP7 partners:** Thank you all for updating the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+* **Project extension by 6 months got accepted:**  This has been discussed at the 17-Apr-2014 telco.  Most partners will need to reduce their weekly engagement to spread the budget.  There was a consensus to try to reduce hours towards the end of the project, as we need to be responsive to the needs of the other WPs right now.  While we do actual development now, hopefully towards the end, focus will shift to maintenance, which should be less labor intensive.
+***Showstoppers in issue tracker:** We have a label [Showstoppers](https://github.com/openETCS/toolchain/issues?labels=Showstopper&page=1&state=open) to mark particularly critical issues.  We currently have no showstoppers.
+* **Happy easter:**  We can already feel the impact of the easter holidays and expect correspondingly less progress in this sprint.  Happy egg hunting!
+
+# **Note:** Changed Sprint Numbering
+
+Earlier iterations use the sprint numbers we established when openETCS started.
+
+Later iterations use the sprint numbers from the Toolsprints.
+
 # Sprint 40 (31-Mar-2014 - 11-Apr-2014)
 
 ## Weekly Activities (10-Apr-2014)
