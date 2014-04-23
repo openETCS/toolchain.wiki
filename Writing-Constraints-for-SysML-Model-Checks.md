@@ -13,11 +13,10 @@ Using the Eclipse Validation Framework to write Constraints for SysML Checks. Th
 
 ### Preparations
 
-* Install Eclipse MDT Kepler SR1
-* Assure that Papyrus and SysML is working on your installation
-* Check out: https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml.constraints from git
-* Export the plugin into the `dropins` folder
-* Test if the existing plugin works
+* Install Eclipse Modeling Tools from http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr2
+* Install Papyrus within Eclipse (Help -> Install Modeling Components)
+* Clone the existing constrain checker plugin from https://github.com/openETCS/toolchain.git It is sufficient to only import org.openetcs.sysml.constraints
+* Clone demo model from: https://github.com/astante/openetcs-constraints-training.git 
 
 ### Participants
 - Cecile Braunstein
