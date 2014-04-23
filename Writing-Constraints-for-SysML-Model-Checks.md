@@ -24,3 +24,4 @@ Using the Eclipse Validation Framework to write Constraints for SysML Checks. Th
 - Bernd Hekele
 - David Mentré
 - Peyman Farhangi
+- Jan Welte
