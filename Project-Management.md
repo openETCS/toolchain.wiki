@@ -2,6 +2,15 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 9 (14-Apr-2014 - 25-Apr-2014)
 
+## Weekly Activities (25-Apr-2014)
+
+* **Tool Development Sprint 9 about to complete:** In this iteration, we only closed two issues, related to documentation.  No code has been modified, therefore, no new build will be released. Please follow our Milestone releases on the [release page](https://github.com/openETCS/toolchain/releases).
+* **Pace of Progress:** We are still progressing really slow in WP7.  While Easter is partly to blame in this sprint, the discrepancy between pledged resources (9 person-days in Toolsprint 9= vs. results (2 closed issues, one training) is worrying.
+* **Training:** This week's training by Alexander Stante on how to write Validators was well-received - thanks!   Please check for upcoming trainings on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
+* **Budget:** Please update your budget for Sprint 10 on the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+
+
+
 ## Weekly Activities (17-Apr-2014)
 
 * **Budget:** Pledged Budget for Sprint 9: [73 hours = 9 person-days](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log). Thank you all for updating the Sprint Activity Log.
