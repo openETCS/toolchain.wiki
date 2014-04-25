@@ -8,8 +8,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Pace of Progress:** We are still progressing really slow in WP7.  While Easter is partly to blame in this sprint, the discrepancy between pledged resources (9 person-days in Toolsprint 9= vs. results (2 closed issues, one training) is worrying.
 * **Training:** This week's training by Alexander Stante on how to write Validators was well-received - thanks!   Please check for upcoming trainings on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
 * **Budget:** Please update your budget for Sprint 10 on the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
-
-
+* **itea Review:** Please provide your effort in Year 2 of openETCS and a description of your achievements on the [WP7 itea Review page](https://github.com/openETCS/toolchain/wiki/2014-itea-Review).
 
 ## Weekly Activities (17-Apr-2014)
 
