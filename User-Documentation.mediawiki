@@ -6,9 +6,33 @@
 
 == TODO Modeling Blocks (SysML) ==
 
-== TODO Data Dictionary ==
+== Data Dictionary ==
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/text.png]] Code available at https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary
+This plugin contains the data dictionary plugin which contains data structures, variables, messages, etc. from the ETCS System Requirements Specification (SRS). The plugin registers a UML model, which contains the information from the SRS. After registration, the UML model is available as a UML library.
+
+=== Plugins ===
+The plugin consists of the following parts:
+<pre>
+org.openetcs.datadictionary
+org.openetcs.datadictionary.feature
+</pre>
+
+=== Usage ===
+To use the plugin, right click on the SysML model from the Papyrus model explorer and select <tt>Import | Import Registered Package</tt>. The select <tt>openETCSDataDictionary</tt>.
+
+[[https://raw.github.com/wiki/openetcs/toolchain/images/data-dictionary.png]]
+
+=== Transformation ===
+There is a standalone application that generates the <tt>.uml</tt> file from the Bitwalker XML files. The tool <tt>org.openetcs.datadictionary.transform</tt> can be found in the standalone folder of this repository. To generate the <tt>.uml</tt> file just execute it as a standalone Java application. The generated <tt>.uml</tt> file is saved into the <tt>/generated</tt> folder.
+
+=== Further Links ===
+* [[Data Dictionary Plugin Development]]
+* [[Data Dictionary Design Specification]]
+* [[Integration-of-Data-Dictionary-into-Papyrus]] (Original Proposal)
+* [https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf D2.4 OpenETCS Methods: Definition of the methods used to perform the formal description]
+* [https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary]
+* [https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary.feature]
+* [https://github.com/openETCS/toolchain/tree/master/tool/standalone/org.openetcs.datadictionary.transform]
 
 == Authoring Requirements (ProR) ==
 
