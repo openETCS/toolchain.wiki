@@ -1,7 +1,7 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **24.04.2014** _Beginning of Sprint 10_
+* **29.04.2014** _Beginning of Sprint 10_
  - Sprint organization
  - Traceability status
 
