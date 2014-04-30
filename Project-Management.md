@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 10 (28-Apr-2014 - 9-May-2014)
+
+## Weekly Activities (30-Apr-2014)
+
+* **Budget:** Please update your budget for Sprint 10 on the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log). **Most information is missing**, please provide it as soon as possible.
+* **Tool Development Sprint 9 completed:** As there was no change on the code base, no binary release has been made.
+* **Tool Development Sprint 10 started:** We have [8 issues](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=14&sort=created&state=open) in this sprint, it would be nice if we manage to close most of them.
+* **Training:** Cecile will distribute information on whether there will be another training next week Thursday.  Please check for upcoming trainings on the [training wiki page](https://github.com/openETCS/toolchain/wiki/WP7-Developer-Training).
+
+
 # Toolsprint 9 (14-Apr-2014 - 25-Apr-2014)
 
 ## Weekly Activities (25-Apr-2014)
