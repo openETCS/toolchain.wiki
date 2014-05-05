@@ -7,8 +7,8 @@ Formal Mind | 1.0PY | WP7 Leadership; Evaluation of primary and secondary toolch
 ERTMS Solutions | 1.0PY |
 LAAS | 0.8PY |
 SQS | 0.7PY |
-University of Rostock | 0.4PY |
-Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary toolchains; tool chain development documents (dev plan, roadmap, tolchain design spec, qualification plan)
+University of Rostock | 0.4PY | Evaluation of primary and secondary tools; toolchain integration of secondary tools; toolchain documentation
+Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary toolchains; tool chain development documents (dev plan, roadmap, toolchain design spec, qualification plan)
 Mitsubishi Electric | 0.5PY |
 Systerel | 0.5PY |
 TWT  | 0.25PY |
