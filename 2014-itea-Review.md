@@ -12,7 +12,7 @@ Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary 
 Mitsubishi Electric | 0.5PY |
 Systerel | 0.5PY |
 TWT  | 0.25PY |
-FhG | 0.3PY |
+FhG | 0.3PY | Development of a transformation from the Bitwalker xml to a UML model; Development of Eclipse plugin for providing the Data Dictionary; Development of a constraint checker for SysML model validation; Prototype of a SysML to Classical B transformation; Eclipse training for writing SysML constraints; Documentation for developed software artifacts; Evaluation of primary toolchain |
 enseeiht | |
 EclipseSource | 0.1PY |
 Institute Telecom | 0.1PY
