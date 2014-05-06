@@ -1,9 +1,10 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **29.04.2014** _Beginning of Sprint 10_
- - Sprint organization
- - Traceability status
+
+* **10.05.2014** _End of Sprint 10_
+ - Close the sprint
+ - Decide on priority for next sprint
 
 _______________________
 
@@ -24,6 +25,10 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
+* **29.04.2014** _Beginning of Sprint 10_
+ - Sprint organization
+ - Traceability status
+
 * **24.04.2014** _End of Sprint 9_
  - Close the sprint
  - Decide on priority for next sprint
