@@ -2,7 +2,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **10.05.2014** _End of Sprint 10_
+* **8.05.2014** _End of Sprint 10_
  - Close the sprint
  - Decide on priority for next sprint
 
