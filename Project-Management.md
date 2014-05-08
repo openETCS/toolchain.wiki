@@ -2,6 +2,11 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 10 (28-Apr-2014 - 9-May-2014)
 
+## Weekly Activities (8-May-2014)
+
+* **Tool Development Sprint 10 about to complete:** We completed [3 small issues](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=14&page=1&sort=created&state=closed) in this sprint.  No binary build will be provided, as none of the resolved issues affects the code base.
+* **Budget:** Sprint 10 is almost over, but only one partner provided their hours for the  [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) (thanks, TWT).  However, the sprint's progress reflects this, unfortunately.
+
 ## Weekly Activities (30-Apr-2014)
 
 * **Budget:** Please update your budget for Sprint 10 on the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log). **Most information is missing**, please provide it as soon as possible.
