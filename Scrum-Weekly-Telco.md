@@ -2,10 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **8.05.2014** _End of Sprint 10_
- - Close the sprint
- - Decide on priority for next sprint
-
+* **14.05.2014** _Beginning of Sprint 11_
+ - Data dictionary 
+ 
 _______________________
 
 ### How to participate
@@ -21,10 +20,15 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-
+* **16.05.2014** _Beginning of Sprint 11_
+ - Qualification process 
 _______
 
 ### Passed event
+* **8.05.2014** _End of Sprint 10_
+ - Close the sprint
+ - Decide on priority for next sprint
+
 * **29.04.2014** _Beginning of Sprint 10_
  - Sprint organization
  - Traceability status
