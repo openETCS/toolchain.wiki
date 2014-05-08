@@ -6,6 +6,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **Tool Development Sprint 10 about to complete:** We completed [3 small issues](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=14&page=1&sort=created&state=closed) in this sprint.  No binary build will be provided, as none of the resolved issues affects the code base.
 * **Budget:** Sprint 10 is almost over, but only one partner provided their hours for the  [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) (thanks, TWT).  However, the sprint's progress reflects this, unfortunately.
+* **Please provide information for itea review:** All partners, please provide your contributions in year 2 for WP7 asap [on the wiki](https://github.com/openETCS/toolchain/wiki/2014-itea-Review).  Still missing are **CEA, ERTMS Solutions, LAAS, SQS, Mitsubishi, Systerel, TWT, enseeiht, EclipseSource, Institute Telecom and Alstom**.  Thanks to all those who provided their information.
 
 ## Weekly Activities (30-Apr-2014)
 
