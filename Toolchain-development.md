@@ -38,8 +38,8 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S10 Effort |     |   |  |8h       | 5h  | 15  |          |
-S10 Issues |     |   |  |  Continuing work on git tutorial documentation|  Continuing work on tool qualification example  | Looking into merge conflict issue by investigating CDO with Papyrus  |          |
+S10 Effort |     |   |  |8h       | 5h  | 15h  |          |
+S10 Issues |     |   |  |  Continuing work on git tutorial documentation|  Continuing work on tool qualification example  | Looking into merge conflict issue by investigating CDO with Papyrus. Staring with documentation for existing and new SysML Constraints.  |          |
 S9 Effort |  8H   | 16h  | 24h |   0h    | 0h  | 20h  |          |
 S9 Issues |  On standby, reserving workforce for Luna M7 Papyrus related issues   | DataDictionary [#351](https://github.com/openETCS/toolchain/issues/351) [#327](https://github.com/openETCS/toolchain/issues/327) |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348) | git tutorial  |  | Constraint Checker, can help out DataDictionary, SysML to B Transformation    |       |  |   |          |
 S8 Issues |  Papyurus   |  DataDictionary |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#335](https://github.com/openETCS/toolchain/issues/335), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)  | git Tutorial | Example Tool Qualification | Constraint Checker, can help out DataDictionary, SysML to B Transformation | 
