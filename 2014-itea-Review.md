@@ -2,10 +2,10 @@ Please provide your organization's contribution to WP7.  This is information **f
 
 Organization | Effort (PY) | Contribution
 ------------ | ---- |-------
-CEA | 1.0PY | 
-Formal Mind | 1.0PY | WP7 Leadership; Evaluation of primary and secondary toolchains; initial Eclipse build; Traceability Plug-in.
-ERTMS Solutions | 1.0PY |
-LAAS | 0.8PY |
+CEA | 0.7PY | 
+Formal Mind | 0.5PY | WP7 Leadership; Evaluation of primary and secondary toolchains; initial Eclipse build; Traceability Plug-in.
+ERTMS Solutions | 0.5PY |
+LAAS | 0.5PY |
 SQS | 0.7PY |
 University of Rostock | 0.4PY | Evaluation of primary and secondary tools; toolchain integration of secondary tools; toolchain documentation
 Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary toolchains; tool chain development documents (dev plan, roadmap, toolchain design spec, qualification plan)
