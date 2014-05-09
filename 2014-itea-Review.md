@@ -6,7 +6,7 @@ CEA | 0.7PY |
 Formal Mind | 0.5PY | WP7 Leadership; Evaluation of primary and secondary toolchains; initial Eclipse build; Traceability Plug-in.
 ERTMS Solutions | 0.5PY |
 LAAS | 0.5PY |
-SQS | 0.7PY |
+SQS | 0.7PY | Definition on how to create User documentation; Development and optimization of the Documentation plugin; Structure the documentation wiki pages; Development of some documentation content
 University of Rostock | 0.4PY | Evaluation of primary and secondary tools; toolchain integration of secondary tools; toolchain documentation
 Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary toolchains; tool chain development documents (dev plan, roadmap, toolchain design spec, qualification plan)
 Mitsubishi Electric | 0.5PY |
