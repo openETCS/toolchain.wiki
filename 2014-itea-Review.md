@@ -9,7 +9,7 @@ LAAS | 0.5PY |
 SQS | 0.7PY | Definition on how to create User documentation; Development and optimization of the Documentation plugin; Structure the documentation wiki pages; Development of some documentation content
 University of Rostock | 0.4PY | Evaluation of primary and secondary tools; toolchain integration of secondary tools; toolchain documentation
 Uni Bremen | 0.6PY | Tool chain leadership; Evaluation of primary and secondary toolchains; tool chain development documents (dev plan, roadmap, toolchain design spec, qualification plan)
-Mitsubishi Electric | 0.5PY |
+Mitsubishi Electric | 0.5PY | Evaluation of primary and secondary tools; Work on SysML to C + Frama-C annotations transformation using Acceleo and Eclipse; review of deliverables
 Systerel | 0.5PY |
 TWT  | 0.25PY | Work on SystemC, CPNTools, Acceleo and Uppaal evaluation, evaluation models, review of deliverables, contribution to qualification plan
 FhG | 0.3PY | Development of a transformation from the Bitwalker xml to a UML model; Development of Eclipse plugin for providing the Data Dictionary; Development of a constraint checker for SysML model validation; Prototype of a SysML to Classical B transformation; Eclipse training for writing SysML constraints; Documentation for developed software artifacts; Evaluation of primary toolchain |
