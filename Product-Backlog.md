@@ -6,3 +6,6 @@ An attempt to reorganize the Backlog such that it is easier for partners to enga
 * Summarize the skill set below each item.
 * Break each item down into tasks.  Tasks that someone works on will have a corresponding item in the issue tracker.
 
+## As a developer, I want to have clear development guidelines
+
+* #70: Write a license guideline
