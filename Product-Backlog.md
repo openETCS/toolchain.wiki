@@ -10,4 +10,10 @@ An attempt to reorganize the Backlog such that it is easier for partners to enga
 
 ### As a developer, I want to have clear development guidelines
 
-* #70: Write a license guideline
+* #70 Write a license guideline
+* #249 Document the release process
+
+### As a modeler, I want to get started quickly
+
+* #243 Automate intial Git clone
+
