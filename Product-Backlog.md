@@ -1,11 +1,13 @@
 An attempt to reorganize the Backlog such that it is easier for partners to engage in WP7.
 
-### General Guideline
+## General Guideline
 
 * Each major item here represents a backlog item, typically a user story: "As a <ROLE>, I want <GOAL> [so that <BENEFIT>]."
 * Summarize the skill set below each item.
 * Break each item down into tasks.  Tasks that someone works on will have a corresponding item in the issue tracker.
 
-## As a developer, I want to have clear development guidelines
+## Product Backlog
+
+### As a developer, I want to have clear development guidelines
 
 * #70: Write a license guideline
