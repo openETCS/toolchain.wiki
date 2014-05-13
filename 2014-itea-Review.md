@@ -15,7 +15,7 @@ TWT  | 0.25PY | Work on SystemC, CPNTools, Acceleo and Uppaal evaluation, evalua
 FhG | 0.3PY | Development of a transformation from the Bitwalker xml to a UML model; Development of Eclipse plugin for providing the Data Dictionary; Development of a constraint checker for SysML model validation; Prototype of a SysML to Classical B transformation; Eclipse training for writing SysML constraints; Documentation for developed software artifacts; Evaluation of primary toolchain |
 enseeiht | |
 EclipseSource | 0.1PY |
-Institute Telecom | 0.1PY
+Institute Telecom | 0.1PY | Work on SysML to IF transformation using IFx-OMEGA. Development of a Java simulator to test IF models.
 Alstom | 0.1PY |
 Alstom Transport | 0.1PY
 
