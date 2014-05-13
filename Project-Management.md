@@ -2,6 +2,10 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 10 (28-Apr-2014 - 9-May-2014)
 
+## Weekly Activities (15-May-2014)
+
+* **Update from Institute Telecom:** Ana Cavalli will give an update on their work (Work on SysML to IF transformation using IFx-OMEGA. Development of a Java simulator to test IF models).
+
 ## Weekly Activities (8-May-2014)
 
 * **Tool Development Sprint 10 about to complete:** We completed [3 small issues](https://github.com/openETCS/toolchain/issues?direction=asc&milestone=14&page=1&sort=created&state=closed) in this sprint.  No binary build will be provided, as none of the resolved issues affects the code base.
