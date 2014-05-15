@@ -2,7 +2,7 @@ An attempt to reorganize the Backlog such that it is easier for partners to enga
 
 ## General Guideline
 
-* Each major item here represents a backlog item, typically a user story: "As a <ROLE>, I want <GOAL> [so that <BENEFIT>]."
+* Each major item here represents a backlog item, e.g. a user story: "As a <ROLE>, I want <GOAL> [so that <BENEFIT>]."
 * Summarize the skill set below each item.
 * Break each item down into tasks.  Tasks that someone works on will have a corresponding item in the issue tracker.
 
