@@ -38,7 +38,7 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S11 Effort |     | 30h | 24h    |         |  5h   |     |          |
+S11 Effort |     | 30h | 24h    | 8h        |  5h   |     |          |
 S11 Issues |     | [#359](https://github.com/openETCS/toolchain/issues/359), [#360](https://github.com/openETCS/toolchain/issues/360) + learning RCP & EMF |  [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), check qualification process   |         |  Review of EN 50128 w.r.t. tool qualification   |     |          |
 S10 Effort |     | 30h  | 8h  |8h       | 5h  | 15h  |          |
 S10 Issues |     | [#351](https://github.com/openETCS/toolchain/issues/351) + learning eclipse  | [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330) |  Continuing work on git tutorial documentation|  Continuing work on tool qualification example  | Looking into merge conflict issue by investigating CDO with Papyrus. Staring with documentation for existing and new SysML Constraints.  |          |
