@@ -66,7 +66,7 @@
 	
 #### to be continued
 Sources:
-Detailed tutorial: http://git-scm.com/book
-https://www.atlassian.com/git/tutorial/git-basics
-https://www.youtube.com/watch?v=mYjZtU1-u9Y
-https://www.youtube.com/watch?v=8r_IErxmoUc
+* Detailed tutorial: http://git-scm.com/book
+* https://www.atlassian.com/git/tutorial/git-basics
+* https://www.youtube.com/watch?v=mYjZtU1-u9Y
+* https://www.youtube.com/watch?v=8r_IErxmoUc
