@@ -1,9 +1,9 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **15.05.2014** 
- - Product Backlog 
- - Data dictionary
+
+* **20.05.2014** 
+ - Grooming Documentation
 
 
  
@@ -22,8 +22,7 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **20.05.2014** 
- - Feature and plug-in integration
+
 
 * **22.05.2014**  _End of Sprint 11_
   - Close the sprint
@@ -33,6 +32,9 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
+* **15.05.2014** 
+ - Product Backlog 
+ - Data dictionary
 * **14.05.2014** _Beginning of Sprint 11_
  - Data dictionary 
 * **8.05.2014** _End of Sprint 10_
