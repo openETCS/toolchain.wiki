@@ -2,10 +2,9 @@
 
 = Basic Tasks =
 
-== TODO Versioning (git) ==
-# Git Version Control
+== Git Version Control ==
 
-## General
+##  General
 * Git is a distributed version control and file management system
 	* everyone gets his/her own copy of the project on his own computer, that means:
 	* work offline --> very fast
