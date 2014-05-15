@@ -2,7 +2,7 @@
 
 = Basic Tasks =
 
-== Git Versioning Control ==
+== Git Version Control ==
 == TODO Modeling Blocks (SysML) ==
 
 == Data Dictionary ==
