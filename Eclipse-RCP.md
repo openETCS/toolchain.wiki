@@ -10,3 +10,4 @@ _Please add your questions here_
 
 ###  Participants
  * Cécile
+ * David Mentré, Thomas Bardot
