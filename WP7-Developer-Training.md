@@ -25,7 +25,7 @@ To make these sessions as efficient as possible ,the session trainer should prov
 * _Topic missing ? Please contact [Cécile](mailto:cecile.braunstein@informatik.uni-bremen.de)_
 
 1. [Setting up the openETCS product and how to build it](Setting-up-the-openETCS-product-and-how-to-build-it)
-2. [Eclipse RCP]
+2. [[Eclipse RCP]]
 3. Update the documentation of the various plug-ins and features
 (description, license information, etc.).
 4. Add feature in the build
