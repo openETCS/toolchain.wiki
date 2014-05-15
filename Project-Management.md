@@ -4,7 +4,11 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (15-May-2014)
 
+* **Tool Development Sprint 10 has been completed, Sprint 11 started:** We completed [4 issues](https://github.com/openETCS/toolchain/issues?milestone=14&state=closed) in sprint 10.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).  Please make sure that your numbers for the past are also entered.
 * **Update from Institute Telecom:** Ana Cavalli will give an update on their work (Work on SysML to IF transformation using IFx-OMEGA. Development of a Java simulator to test IF models).
+* **Please provide information for itea review:** All partners, please provide your contributions in year 2 for WP7 asap [on the wiki](https://github.com/openETCS/toolchain/wiki/2014-itea-Review).  Still missing are **CEA, ERTMS Solutions, LAAS, enseeiht EclipseSource and Alstom**.  Thanks to all those who provided their information.
+* **Product Backlog:** We're looking for ways to make it easier for non-programmers to contribute to WP7, and for customers (WP3 and WP4) to monitor our activities.  For this purpose, we created a wiki page that provides a [user-story based view](https://github.com/openETCS/toolchain/wiki/Product-Backlog) on our bug list.  Please join our two weekly meetings to help shaping this.
 
 ## Weekly Activities (8-May-2014)
 
