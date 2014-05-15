@@ -65,3 +65,8 @@
  * the `git commit -a` command commits a snapshot of all changes in the working directory, but only those files that are added at some point in their history (git add)
 	
 #### to be continued
+Sources:
+Detailed tutorial: http://git-scm.com/book
+https://www.atlassian.com/git/tutorial/git-basics
+https://www.youtube.com/watch?v=mYjZtU1-u9Y
+https://www.youtube.com/watch?v=8r_IErxmoUc
