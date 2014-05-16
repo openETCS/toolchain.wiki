@@ -2,7 +2,7 @@ Please provide your organization's contribution to WP7.  This is information **f
 
 Organization | Effort (PY) | Contribution
 ------------ | ---- |-------
-CEA | 0.7PY | 
+CEA | 0.7PY | Working on Papyrus, with bug correction wrt WP3 activities (diagrams, stereotypes), and Papyrus/Eclipse/Uml support for plugin devellopement (data dictionnary, sysml to b).
 Formal Mind | 0.5PY | WP7 Leadership; Evaluation of primary and secondary toolchains; initial Eclipse build; Traceability Plug-in.
 ERTMS Solutions | 0.5PY |
 LAAS | 0.5PY | Work on the Data Dictionary for the integration of radio messages ; Prototype of a SysML to Fiacre (Time Petri Net) transformation ; Extension of Tina (Time Petri Net Analyzer) for hybrid behaviors.
