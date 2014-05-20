@@ -9,7 +9,8 @@ The goal of these sessions to get Partners to a point where they can contribute 
 If so, please enter your name here:
 
 * Cécile Braunstein (Uni Bremen)
-* Lukasz Fronc (LAAS), maybe a second participant.
+* Lukasz Fronc (LAAS)
+* Ning Ge (LAAS)
 * David Mentré (MERCE)
 * ...
 
