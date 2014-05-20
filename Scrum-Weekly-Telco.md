@@ -2,9 +2,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **20.05.2014** 
- - Grooming Documentation
 
+* **22.05.2014**  _End of Sprint 11_
+  - Luna status
+  - Close the sprint
+  - Decide on priority for next sprint
 
  
 _______________________
@@ -24,14 +26,16 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-* **22.05.2014**  _End of Sprint 11_
-  - Close the sprint
-  - Decide on priority for next sprint
-
+* **27.05.2014**  _Start of Sprint 12_
+ - groom and assign tasks
+ - Documentation production
 
 _______
 
 ### Passed event
+
+* **20.05.2014** 
+ - Grooming Documentation
 * **15.05.2014** 
  - Product Backlog 
  - Data dictionary
