@@ -4,11 +4,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 * **22.05.2014**  _End of Sprint 11_
-  - Luna status
+  - Luna status*
   - Close the sprint
   - Decide on priority for next sprint
 
- 
+ * From @MatthieuPERIN: I have actually some connection problems with the CEA's firewall using GoToMeeting. I will try to join at all cost but cannot guarantee my presence.
 _______________________
 
 ### How to participate
