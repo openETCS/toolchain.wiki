@@ -8,7 +8,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
   - Close the sprint
   - Decide on priority for next sprint
 
- * From @MatthieuPERIN: I have actually some connection problems with the CEA's firewall using GoToMeeting. I will try to join at all cost but cannot guarantee my presence.
+*From @MatthieuPERIN: I have actually some connection problems with the CEA's firewall using GoToMeeting. I will try to join at all cost but cannot guarantee my presence.
 _______________________
 
 ### How to participate
