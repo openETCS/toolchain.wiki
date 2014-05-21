@@ -1,36 +1,9 @@
-
-
-
-
-
-
 An attempt to reorganize the Backlog such that it is easier for partners to engage in WP7.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Last Updated 'Monday, 19 May 2014 07:35PM'
+Last Updated 'Wednesday, 21 May 2014 06:16PM'
 = New Issues =
-* [https://github.com/openETCS/toolchain/issues/372 #372]  Document the compatibility constraints to import the openETCS models into SCADE System ''2014-05-19 15:01:24''
-* [https://github.com/openETCS/toolchain/issues/371 #371] Provide a transformation from openETCS UML models to SCADE System ''2014-05-19 14:39:02''
+* [https://github.com/openETCS/toolchain/issues/375 #375] Improve quality of git commits ''2014-05-21 08:11:00''
+* [https://github.com/openETCS/toolchain/issues/373 #373] How handle switch to Luna in SCADE System? ''2014-05-20 07:25:39''
 = General Guideline =
 
 * Each major item here represents a backlog item, e.g. a user story: "As a <ROLE>, I want <GOAL> [so that <BENEFIT>]."
@@ -47,6 +20,13 @@ Last Updated 'Monday, 19 May 2014 07:35PM'
 * [https://github.com/openETCS/toolchain/issues/254 #254] Document the tool qualification process ''2014-01-28 09:49:37''
 * [https://github.com/openETCS/toolchain/issues/322 #322]  Provide project specific settings ''2014-03-18 03:20:10
 * [https://github.com/openETCS/toolchain/issues/338 #338] Document the feature/plug-in integration process for developer ''2014-03-27 10:19:31''
+
+=== I want a good commits history ===
+
+* [https://github.com/openETCS/toolchain/issues/375 #375] Improve quality of git commits ''2014-05-21 08:11:00''
+* [https://github.com/openETCS/toolchain/issues/373 #373] How handle switch to Luna in SCADE System? ''2014-05-20 07:25:39''
+
+=== I want to be sure of Luna Compatibility ===
 
 == As a modeler ==
 
@@ -71,7 +51,7 @@ Last Updated 'Monday, 19 May 2014 07:35PM'
 
 === I need to know the SysML restrictions ===
 
-* [https://github.com/openETCS/toolchain/issues/372 #372]  Document the compatibility constraints to import the openETCS models into SCADE System ''2014-05-19 15:01:24''
+
 * [https://github.com/openETCS/toolchain/issues/366 #366] Document the Modeling part (SySML) of the tool chain  ''2014-05-15 14:23:40''
 
 === I need traceability between requirements and SysML ===
@@ -86,10 +66,6 @@ Last Updated 'Monday, 19 May 2014 07:35PM'
 === I need to have a data dictionary different subsets ===
 
 * [https://github.com/openETCS/toolchain/issues/360 #360] DataDictionary transform : produce SysML using papyrus commands.  ''2014-05-09 09:18:40''
-
-=== I need to transform Papyrus Model into compatible SysML for  SCADE system ===
-
-* [https://github.com/openETCS/toolchain/issues/371 #371] Provide a transformation from openETCS UML models to SCADE System ''2014-05-19 14:39:02''
 
 
 == As a user ==
