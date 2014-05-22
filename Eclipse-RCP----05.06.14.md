@@ -1,3 +1,4 @@
+
 This training focus on the creation of Eclipse [RCP](http://wiki.eclipse.org/Rich_Client_Platform) (rich client platform) applications. 
 
 ###  Material and reading
