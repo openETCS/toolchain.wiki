@@ -1,6 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Toolsprint 10 (28-Apr-2014 - 9-May-2014)
+# Toolsprint 11 (12-Apr-2014 - 23-May-2014)
+
+* **Tool Development Sprint 11 about to complete:** We completed [3 issues](https://github.com/openETCS/toolchain/issues?milestone=15&page=1&state=closed) in this sprint.  No binary build will be provided, as none of the resolved issues affects the code base.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).  Please make sure that your numbers for the past are also entered.
+* **New Team Member from LAAS:** Ning Ge from LAAS will join WP7 activities - welcome!
+* **Progress on Migration to Luna:** Matthieu worked hard to get openETCS ready for a migration to Luna.  There are some implications with respect to migrating the model, but nothing major.  The biggest issue seems to be that the Scade integration is still based on Kepler, and it is not clear (and unlikely) whether the same model can be edited with Kepler (via Scade) and Luna at the same time.  Therefore, we'll stay with the Kepler-based version for the time being.
+* **Holiday ahead:** Next week Thursday (May 22) is a holiday in Germany, with many organizations closed on Friday as well.  Therefore, The Tuesday Sprint meeting will be the only WP7 meeting next week (Thursday and Friday is cancelled).
+
+## Weekly Activities (22-May-2014)
 
 ## Weekly Activities (15-May-2014)
 
@@ -9,6 +17,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Update from Institute Telecom:** Ana Cavalli will give an update on their work (Work on SysML to IF transformation using IFx-OMEGA. Development of a Java simulator to test IF models).
 * **Please provide information for itea review:** All partners, please provide your contributions in year 2 for WP7 asap [on the wiki](https://github.com/openETCS/toolchain/wiki/2014-itea-Review).  Still missing are **CEA, ERTMS Solutions, LAAS, enseeiht EclipseSource and Alstom**.  Thanks to all those who provided their information.
 * **Product Backlog:** We're looking for ways to make it easier for non-programmers to contribute to WP7, and for customers (WP3 and WP4) to monitor our activities.  For this purpose, we created a wiki page that provides a [user-story based view](https://github.com/openETCS/toolchain/wiki/Product-Backlog) on our bug list.  Please join our two weekly meetings to help shaping this.
+
+# Toolsprint 10 (28-Apr-2014 - 9-May-2014)
 
 ## Weekly Activities (8-May-2014)
 
