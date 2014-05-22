@@ -2,13 +2,12 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
+* **27.05.2014**  _Start of Sprint 12_
+ - groom and assign tasks
+ - Documentation production
 
-* **22.05.2014**  _End of Sprint 11_
-  - Luna status*
-  - Close the sprint
-  - Decide on priority for next sprint
 
-*From @MatthieuPERIN: I have actually some connection problems with the CEA's firewall using GoToMeeting. I will try to join at all cost but cannot guarantee my presence.
+
 _______________________
 
 ### How to participate
@@ -26,14 +25,17 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-* **27.05.2014**  _Start of Sprint 12_
- - groom and assign tasks
- - Documentation production
+* **03.06.2014**  
+ -  Traceability
+ 
 
 _______
 
 ### Passed event
-
+* **22.05.2014**  _End of Sprint 11_
+  - Luna status
+  - Close the sprint
+  - Decide on priority for next sprint
 * **20.05.2014** 
  - Grooming Documentation
 * **15.05.2014** 
