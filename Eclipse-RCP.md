@@ -10,4 +10,7 @@ _Please add your questions here_
 
 ###  Participants
  * Cécile
+ * Silvano Dal Zilio
+ * Lukasz Fronc
+ * Ning Ge
  * David Mentré, Thomas Bardot
