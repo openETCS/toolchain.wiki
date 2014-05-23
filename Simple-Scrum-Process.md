@@ -1,6 +1,6 @@
 Based on discussions with Marc and Bernd, and suggestions from David:
 
-* Product Backlog items are typically user stories. Template: "As a <ROLE>, I want <GOAL>, [so that <BENEFIT>]"
+* Product Backlog items are typically user stories. Template: "As a {ROLE}, I want {GOAL}, [so that {BENEFIT}]"
 * Backog Items have short labels, for which we have corresponding Tags in the Issue tracker.
 * A Backlog item will be realized from Tasks, which are the issues in the issue tracker.
 * Tasks are estimated in Story Points, which are recorded at the end of the title like this: "(SP:3)"
