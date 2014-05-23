@@ -13,3 +13,7 @@ With this, we can automatically generate the following reports:
 * List of unassigned Tasks, ordered by Skill
 * Weekly performance of contributors in Story Points (we may want to keep a lookup table, so that we can track performance of an organization, rather than individuals)
 * Up to date status of what everybody is working on
+
+Further useful reports would be:
+* Progress on Product Backlog Items (e.g. in % completed)
+* Matching of progress against the Sprint-Tags
