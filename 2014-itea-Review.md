@@ -4,7 +4,7 @@ Organization | Effort (PY) | Contribution
 ------------ | ---- |-------
 CEA | 0.7PY | Working on Papyrus, with bug correction wrt WP3 activities (diagrams, stereotypes), and Papyrus/Eclipse/Uml support for plugin devellopement (data dictionnary, sysml to b); Evaluation of primary and secondary toolchains.
 Formal Mind | 0.5PY | WP7 Leadership; Evaluation of primary and secondary toolchains; initial Eclipse build; Traceability Plug-in.
-ERTMS Solutions | 0.5PY |
+ERTMS Solutions | 0.5PY | ERTMS Solutions worked one several axis: (1) Improve model coverage (current state : about 70%) and migration from version 3.2.0 to 3.3.0, (2) Simulation on a real scenario, (3) Improve usability and visualization (UI overhaul, graphical representation for model and tests, structured value edition and presentation, refactoring utility, hyperlinks in the model, auto-completion), (4) Various tool improvement (model based historical data and ‘blame’ information, software bus for easy integration)
 LAAS | 0.5PY | Work on the Data Dictionary for the integration of radio messages ; Prototype of a SysML to Fiacre (Time Petri Net) transformation ; Extension of Tina (Time Petri Net Analyzer) for hybrid behaviors.
 SQS | 0.7PY | Definition on how to create User documentation; Development and optimization of the Documentation plugin; Structure the documentation wiki pages; Development of some documentation content
 University of Rostock | 0.4PY | Evaluation of primary and secondary tools; toolchain integration of secondary tools; toolchain documentation
