@@ -14,7 +14,7 @@ Systerel | 0.4PY | Tools Evaluation task leader; Evaluation of tools for primary
 TWT  | 0.25PY | Work on SystemC, CPNTools, Acceleo and Uppaal evaluation, evaluation models, review of deliverables, contribution to qualification plan
 FhG | 0.3PY | Development of a transformation from the Bitwalker xml to a UML model; Development of Eclipse plugin for providing the Data Dictionary; Development of a constraint checker for SysML model validation; Prototype of a SysML to Classical B transformation; Eclipse training for writing SysML constraints; Documentation for developed software artifacts; Evaluation of primary toolchain |
 enseeiht | |
-EclipseSource | 0.1PY | Evaluation of primary and secondary tools. Setting up development process. Setting up infrastructure and initial tool chain. Integrating development from different partner. Setting up and maintaining tool chain build. 
+EclipseSource | 0.8PY | Evaluation of primary and secondary tools. Setting up development process. Setting up infrastructure and initial tool chain. Integrating development from different partner. Setting up and maintaining tool chain build. 
 Institute Telecom | 0.1PY | Work on SysML to IF transformation using IFx-OMEGA. Development of a Java simulator to test IF models.
 Alstom | 0.1PY |
 Alstom Transport | 0.1PY
