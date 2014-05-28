@@ -2,13 +2,19 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 11 (12-Apr-2014 - 23-May-2014)
 
+## Weekly Activities (28-May-2014)
+
+* **Horizon 2020 Follow-up:** Several partners are preparing for the H2020-Meeting in Munich on June 6/7, where openETCS-participants will present results from openETCS so far.
+* **itea review coming up:** There are also various activities regarding the itea review on June 12.  Thanks all for outlining [your contributions](https://github.com/openETCS/toolchain/wiki/2014-itea-Review).  Still missing are **enseeiht and Alstom**.
+* **Holiday ahead:** Due to tomorrow's holiday (May 22) and the fact that many partners are taking Friday off, there will be no further WP7 activities this week.
+
+## Weekly Activities (22-May-2014)
+
 * **Tool Development Sprint 11 about to complete:** We completed [3 issues](https://github.com/openETCS/toolchain/issues?milestone=15&page=1&state=closed) in this sprint.  No binary build will be provided, as none of the resolved issues affects the code base.
 * **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).  Please make sure that your numbers for the past are also entered.
 * **New Team Member from LAAS:** Ning Ge from LAAS will join WP7 activities - welcome!
 * **Progress on Migration to Luna:** Matthieu worked hard to get openETCS ready for a migration to Luna.  There are some implications with respect to migrating the model, but nothing major.  The biggest issue seems to be that the Scade integration is still based on Kepler, and it is not clear (and unlikely) whether the same model can be edited with Kepler (via Scade) and Luna at the same time.  Therefore, we'll stay with the Kepler-based version for the time being.
 * **Holiday ahead:** Next week Thursday (May 22) is a holiday in Germany, with many organizations closed on Friday as well.  Therefore, The Tuesday Sprint meeting will be the only WP7 meeting next week (Thursday and Friday is cancelled).
-
-## Weekly Activities (22-May-2014)
 
 ## Weekly Activities (15-May-2014)
 
