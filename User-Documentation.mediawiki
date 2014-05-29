@@ -3,7 +3,7 @@
 = Basic Tasks =
 
 == Git Version Control ==
-[[https://github.com/openETCS/toolchain/wiki/Introduction-to-Git]]
+[[https://github.com/openETCS/toolchain/wiki/Introduction_to_Git]]
 == TODO Modeling Blocks (SysML) ==
 
 == Data Dictionary ==
