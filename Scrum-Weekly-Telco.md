@@ -4,7 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 * **03.06.2014**  
- -  Traceability
+ -  Documentation Plug-in
 
 _______________________
 
