@@ -2,9 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-
-* **10.06.2014** _Beginning of Sprint 13_
+* **17.06.2014** 
  - Documentation plugin
+
 
 _______________________
 
@@ -21,8 +21,7 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **17.06.2014** _Beginning of Sprint 13_
- - Documentation plugin
+
 
 
 
@@ -31,9 +30,10 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
-* **05.06.2014**   _End of Sprint 12_ CANCELLED
-  - Close the sprint
-  - Decide on priority for next sprint
+* **10.06.2014** _Beginning of Sprint 13_
+ - Documentation plugin
+
+
 * **05.06.2014**   _End of Sprint 12_ CANCELLED
   - Close the sprint
   - Decide on priority for next sprint
