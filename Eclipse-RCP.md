@@ -1,5 +1,11 @@
 This training focus on the creation of Eclipse [RCP](http://wiki.eclipse.org/Rich_Client_Platform) (rich client platform) applications. 
 
+### Date (Add your name if you are avialable)
+- 19.06: Cecile 
+- 26.06: Cecile
+- 03.06: Cecile
+- 10:06: Cecile
+
 ###  Material and reading
  * http://wiki.eclipse.org/Rich_Client_Platform
  * http://wiki.eclipse.org/Rich_Client_Platform/FAQ
