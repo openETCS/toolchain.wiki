@@ -1,9 +1,10 @@
 An attempt to reorganize the Backlog such that it is easier for partners to engage in WP7.
 
-Last Updated 'Wednesday, 21 May 2014 06:16PM'
+
+Last Updated 'Wednesday, 11 June 2014 09:23AM'
 = New Issues =
-* [https://github.com/openETCS/toolchain/issues/375 #375] Improve quality of git commits ''2014-05-21 08:11:00''
-* [https://github.com/openETCS/toolchain/issues/373 #373] How handle switch to Luna in SCADE System? ''2014-05-20 07:25:39''
+* [https://github.com/openETCS/toolchain/issues/377 #377] Include Documentation plug-in in product build ''2014-06-02 08:00:13''
+* [https://github.com/openETCS/toolchain/issues/376 #376] Eclipse Kepler to Luna migration of the toolchain, compatibility issues with Papyrus & SCADE System ''2014-05-22 15:18:00''
 = General Guideline =
 
 * Each major item here represents a backlog item, e.g. a user story: "As a <ROLE>, I want <GOAL> [so that <BENEFIT>]."
@@ -24,9 +25,14 @@ Last Updated 'Wednesday, 21 May 2014 06:16PM'
 === I want a good commits history ===
 
 * [https://github.com/openETCS/toolchain/issues/375 #375] Improve quality of git commits ''2014-05-21 08:11:00''
-* [https://github.com/openETCS/toolchain/issues/373 #373] How handle switch to Luna in SCADE System? ''2014-05-20 07:25:39''
+
 
 === I want to be sure of Luna Compatibility ===
+* [https://github.com/openETCS/toolchain/issues/373 #373] How handle switch to Luna in SCADE System? ''2014-05-20 07:25:39''
+* [https://github.com/openETCS/toolchain/issues/376 #376] Eclipse Kepler to Luna migration of the toolchain, compatibility issues with Papyrus & SCADE System ''2014-05-22 15:18:00''
+
+=== I need to ensure the documentation to the the users ===
+* [https://github.com/openETCS/toolchain/issues/377 #377] Include Documentation plug-in in product build ''2014-06-02 08:00:13''
 
 == As a modeler ==
 
@@ -63,7 +69,7 @@ Last Updated 'Wednesday, 21 May 2014 06:16PM'
 
 * [https://github.com/openETCS/toolchain/issues/306 #306] Tracecing Requirements and SCADE Models ''2014-03-05 08:38:37''
 
-=== I need to have a data dictionary different subsets ===
+=== I need to have a data dictionary decomposed in  different subsets ===
 
 * [https://github.com/openETCS/toolchain/issues/360 #360] DataDictionary transform : produce SysML using papyrus commands.  ''2014-05-09 09:18:40''
 
