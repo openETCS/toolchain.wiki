@@ -1,8 +1,8 @@
 This training focus on the creation of Eclipse [RCP](http://wiki.eclipse.org/Rich_Client_Platform) (rich client platform) applications. 
 
 ### Date (Add your name if you are available)
-- 19.06: Cecile 
-- 26.06: Cecile Lukasz Ning Silvano
+- 19.06: Cecile Izaskun 
+- 26.06: Cecile Lukasz Ning Silvano Izaskun
 - 03.07: Cecile Lukasz Ning Silvano
 - 10:07: Cecile Lukasz Ning
 
