@@ -1,5 +1,18 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 13 (9-June-2014 - 20-June-2014)
+
+## Weekly Activities (13-June-2014)
+
+* **itea review feedback:** This week was dominated by the itea review on June 12.  The [WP7 slides](https://github.com/openETCS/toolchain/blob/master/itea_Reviews/2014/2014_06_itea_Review.pdf?raw=true) are available.
+* **Review board acknowledges problems:** In the presentation, we openly reported on the current challenges in WP7, which are (1) lack of maturity of used technologies, (2) Lack of crucial skills and (3) fragmentation of resources.  The review board was grateful for the open and frank communication.
+* **Review board accepts proposed solutions:** We proposed a number of specific solutions to these problems (see slides).  The review board approves this.  Particularly important, they confirm that we can shift resources between WPs **without** having to submit a change request, we just have to inform itea.  This means that we can start aggregating resources.
+* **Bremen to lead establishment of a core team:**  Cecile will lead the effort of building a WP7 core team that meets physically on a regular basis, for getting work done (i.e. not just a day of presentations, but actual collaborative work).  We already started to identify partners, which Cecile will contact shortly.
+* **SQS to lead testing effort:** Izaskun is about to complete their two tasks documentation and tool qualification plan.  Once completed, they will take on testing, as partly described in [#262](https://github.com/openETCS/toolchain/issues/262).  Crucially, we will ensure that we have clear metrics on progress (e.g. test coverage).
+* **Formal Mind to aggregate resources:** I will contact all 16 WP7 partners.  We will stop work on activities where relevance to WP7 cannot be demonstrated.  We will adjust fragmentation by either removing partners with too few resources, or by requesting them to increase their effort.
+* **DB to lead transparency via "Scrum of Scrums"**: Bernd will lead an effort to make progress trackable and comparable across WPs (once back from vacation).  This is an effort started by WP4 and WP7.  We have good processes that we will standardize and encourage to adapt across all WPs.
+* **French Funds available:** Due to Alstom's reduction in funds, there are hundreds of thousands of Euros available, ready to be picked up by French organizations willing to engage.  Therefore, I encourage again existing partners with WP7-specific skills to pick them up.  Further, if you are aware of French companies with Eclipse-specific software development skills, I would be greatful if you could establish the contact.
+
 # Toolsprint 12 (26-May-2014 - 6-June-2014)
 
 ## Weekly Activities (5-June-2014)
