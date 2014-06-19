@@ -3,9 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **19.06.2014**  _End of Sprint 13_
- - Documentation plugin
- - Traceability status
+* **24.06.2014** _Beginning of Sprint 14_
+ - grooming session with ll participants
 
 _______________________
 
@@ -23,15 +22,20 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **10.06.2014** _Beginning of Sprint 14_
- - grooming session with ll participants
 
 
- 
+
+* **26.06.2014** 
+ - Traceability
+ - Documentation
+
 
 _______
 
 ### Passed event
+* **19.06.2014**  _End of Sprint 13_ CANCELED
+ - Documentation plugin
+ - Traceability status
 * **17.06.2014** 
  - Documentation plugin CANCELED
 * **10.06.2014** _Beginning of Sprint 13_
