@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 13 (9-June-2014 - 20-June-2014)
 
+## Weekly Activities (20-June-2014)
+
+* **Problems building the documentation:** Izaskun has been trying to activate the documentation generation on Jenkins, so far unsuccessfully.  Hopefully we have it up and running soon.
+* **Scade Integration:** Alex made a proposal for integrating Scade.
+* **SysML-Requirements Traceability:** We are working on extending the traceability plug-in to also manage proxies for the requirements in SysML.  The ProR-side has been implemented, CEA will implement the Papyrus-side.
+
 ## Weekly Activities (13-June-2014)
 
 * **itea review feedback:** This week was dominated by the itea review on June 12.  The [WP7 slides](https://github.com/openETCS/toolchain/blob/master/itea_Reviews/2014/2014_06_itea_Review.pdf?raw=true) are available.
