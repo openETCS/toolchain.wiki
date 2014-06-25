@@ -2,10 +2,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-
 * **26.06.2014** 
- - Papyrus and data dictionary
- - Papyrus and traceability
+ - Qualification plan
+ 
+
 
 _______________________
 
@@ -26,7 +26,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
-* **26.06.2014** 
+* **01.07.2014** 
  - Papyrus and data dictionary
  - Papyrus and traceability
 
