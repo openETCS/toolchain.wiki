@@ -3,8 +3,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **24.06.2014** _Beginning of Sprint 14_
- - grooming session with ll participants
+* **26.06.2014** 
+ - Papyrus and data dictionary
+ - Papyrus and traceability
 
 _______________________
 
@@ -26,13 +27,16 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 * **26.06.2014** 
- - Traceability
- - Documentation
+ - Papyrus and data dictionary
+ - Papyrus and traceability
 
 
 _______
 
 ### Passed event
+
+* **24.06.2014** _Beginning of Sprint 14_
+ - grooming session with all participants
 * **19.06.2014**  _End of Sprint 13_ CANCELED
  - Documentation plugin
  - Traceability status
