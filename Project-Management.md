@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 14 (23-June-2014 - 04-July-2014)
+
+## Weekly Activities (26-June-2014)
+
+* **PDF of documentation is now generated:** We now have the generation of the [openETCS Handbook as PDF](https://openetcs.ci.cloudbees.com/job/openETCS-tycho/lastSuccessfulBuild/artifact/tool/bundles/org.openetcs.documentation/bin/documentation/OpenETCS%20Toolchain.pdf) up and running on Jenkins - thanks Izaskun.  Hopefully, with the next release, we will also integrate the documentation into the Eclipse Help system.
+* **Tool Qualification Plan:** The [qualification plan](https://github.com/openETCS/toolchain/blob/master/T7.3/D7.3/oetcs_qualification_process.pdf?raw=true) had been reviewed this week.  After another iteration, it will hopefully be released.
+* **itea Review:** The conclusions have been distributed via email by Klaus-Rüdiger.
+* **Resource Aggregation:** I started the process of aggregating WP7 resources.  The most promising news is that University of Bremen may provide an Eclipse Developer by the end of summer.
+
 # Toolsprint 13 (9-June-2014 - 20-June-2014)
 
 ## Weekly Activities (20-June-2014)
