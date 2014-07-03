@@ -5,6 +5,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **08.07.2014** _Beginning of Sprint 15_
  - grooming session with all participants
+
 _______________________
 
 ### How to participate
