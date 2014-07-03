@@ -3,10 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **03.07.2014** _End Sprint 14_
- - Close sprint
- - Qualification Plan
-
+* **08.07.2014** _Beginning of Sprint 15_
+ - grooming session with all participants
 _______________________
 
 ### How to participate
@@ -25,15 +23,18 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
-
+* **10.07.14**
+- Data dictionary 
 
   
-* **08.07.2014** _Beginning of Sprint 15_
- - grooming session with all participants
+
 _______
 
 ### Passed event
 
+* **03.07.2014** _End Sprint 14_
+ - Close sprint
+ - Qualification Plan
 
 * **01.07.2014** 
  - Luna issues
