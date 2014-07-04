@@ -2,6 +2,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 14 (23-June-2014 - 04-July-2014)
 
+## Weekly Activities (4-July-2014)
+
+* **Tool Development Sprint 14 about to complete:** We completed [3 issues](https://github.com/openETCS/toolchain/issues?milestone=18&page=1&state=closed) in this sprint.  There will be a new binary build, in particular to make the integrated openETCS documentation part of the tool (using the Eclipse Help System).
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).  Please make sure that your numbers for the past are also entered.
+* **Scrum of Scrum infrastructure:** The Sprint Activity Log is not working very well, and is limited to our WP.  Therefore, we are working with WP1, WP3 and WP4 to build a better scrum-based reporting infrastructure.  This is driven by Bernd, and we plan on rolling it out by the end of summer.  Until then, please continue to update the activity log.
+* **openIT4SR:** Most are aware that we're working on a proposal for an openETCS follow-up project, to be funded through Horizon2020.  There will be a project meeting next week in Paris, which will start the finalization process of the proposal.  This matters to openETCS in so far, as we're currently reviewing our tool choices, together with WP4 and WP3, to ensure that we have a smooth transition from openETCS to openIT4SR.  This may affect our openETCS tooling priorities as well.
+
 ## Weekly Activities (26-June-2014)
 
 * **PDF of documentation is now generated:** We now have the generation of the [openETCS Handbook as PDF](https://openetcs.ci.cloudbees.com/job/openETCS-tycho/lastSuccessfulBuild/artifact/tool/bundles/org.openetcs.documentation/bin/documentation/OpenETCS%20Toolchain.pdf) up and running on Jenkins - thanks Izaskun.  Hopefully, with the next release, we will also integrate the documentation into the Eclipse Help system.
