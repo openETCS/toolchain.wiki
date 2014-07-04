@@ -38,6 +38,14 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
+S15 Effort |     |     |     |         |     |     |          |
+S15 Issues |     |     |     |         |     |     |          |
+S14 Effort |     |     |     |         |     |     |          |
+S14 Issues |     |     |     |         |     |     |          |
+S13 Effort |     |     |     |         |     |     |          |
+S13 Issues |     |     |     |         |     |     |          |
+S12 Effort |     |     |     |         |     |     |          |
+S12 Issues |     |     |     |         |     |     |          |
 S11 Effort |     | 30h | 24h    | 8h        |  5h   |  15   |          |
 S11 Issues |     | [#359](https://github.com/openETCS/toolchain/issues/359), [#360](https://github.com/openETCS/toolchain/issues/360) + learning RCP & EMF |  [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), check qualification process   |  Continuing work on git tutorial documentation: [here](https://github.com/openETCS/toolchain/wiki/Introduction-to-Git)|  Review of EN 50128 w.r.t. tool qualification   |  Scade Integration   |          |
 S10 Effort |     | 30h  | 8h  |8h       | 5h  | 15h  |          |
