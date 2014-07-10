@@ -38,8 +38,8 @@ Every partner in the table must:
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
-S15 Effort |     |     |     |         |     |     |          |
-S15 Issues |     |     |     |         |     |     |          |
+S15 Effort |     | 30h |     |         |     |     |          |
+S15 Issues |     | waiting for papyrus API documentation + development for LAAS |     |         |     |     |          |
 S14 Effort |     |     |     |         |     |     |          |
 S14 Issues |     |     |     |         |     |     |          |
 S13 Effort |     |     |     |         |     |     |          |
