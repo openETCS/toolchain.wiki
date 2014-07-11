@@ -18,9 +18,9 @@
 * Each WP has a wiki page describing the interface to product backlog.
 * For each assigned Feature Part, there is a corresponding label in the format "##: <free text>", where ## is the ID of the corresponding feature part ID in the governance tracker.  The free text can be used to describe the feature part. (But the reporting tool will match labels by using the ID only).
 * The Feature Part is broken down into **Backlog Issues**, which are represented by tracker issues, that are labeled with the corresponding feature part label.
-* A Feature Part contains the following label-value-pairs:
+* A Backlog issue contains the following label-value-pairs:
   * Estimate: 5 // The estimate in SP
-* Milestones are used for tracking sprint cycles.  They must be named as follows: Tool Sprint 15 (Ends 18-07-14)
+* Milestones are used for tracking sprint cycles.  They must be named as follows: Tool Sprint 15 (Ends 18-07-14).  Backlog issues are assigned to Milestones.
 
 ## Additional reporting data structures
 
