@@ -2,23 +2,89 @@
 
 ## [Tool Sprint 15 (Ends 18-07-14)](https://github.com/openETCS/toolchain/issues?milestone=19&state=closed)
 
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | |  | 
+LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
+SQS      | |  | 
+Rostock  | |  | 
+TWT      | |  | 
+FhG      | |  | 
+enseeiht | |  | 
+
 ## [Toolspint 14 (Ends 05-July-2014)](https://github.com/openETCS/toolchain/issues?milestone=18&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+Rostock  | | 4h  | Continuing work on git tutorial documentation 	
 
 ## [Toolspint 13 (Ends 20-June-2014)](https://github.com/openETCS/toolchain/issues?milestone=17&state=closed)
 
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+Rostock  | | 4h | Continuing work on git tutorial documentation
+
 ## [Toolspint 12 (Ends 6-June-2014)](https://github.com/openETCS/toolchain/issues?milestone=16&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+Rostock  | | 4h  | Continuing work on git tutorial documentation 	
 
 ## [ToolSprint 11 (ends 23-May-14)](https://github.com/openETCS/toolchain/issues?milestone=15&state=closed)
 
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+LAAS     | | 30h |  [#359](https://github.com/openETCS/toolchain/issues/359), [#360](https://github.com/openETCS/toolchain/issues/360) + learning RCP & EMF
+SQS      | | 24h | [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), check qualification process
+Rostock  | | 8h |  Continuing work on git tutorial documentation: [here](https://github.com/openETCS/toolchain/wiki/Introduction-to-Git)
+TWT      | | 5h | Review of EN 50128 w.r.t. tool qualification
+FhG      | | 15 |  Scade Integration
+
 ## [Toolspint 10 (Ends 9-May-2014)](https://github.com/openETCS/toolchain/issues?milestone=14&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+LAAS     | | 30h | [#351](https://github.com/openETCS/toolchain/issues/351) + learning eclipse
+SQS      | | 8h |  [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330)
+Rostock  | | 8h | Continuing work on git tutorial documentation
+TWT      | | 5h | Continuing work on tool qualification example
+FhG      | | 15h | Looking into merge conflict issue by investigating CDO with Papyrus. Staring with documentation for existing and new SysML Constraints. 
 
 ## [Toolsprint 9 (ends 24-Apr-2014)](https://github.com/openETCS/toolchain/issues?milestone=13&state=closed)
 
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | | 8h | On standby, reserving workforce for Luna M7 Papyrus related issues  
+LAAS     | | 16h | DataDictionary [#351](https://github.com/openETCS/toolchain/issues/351) [#327](https://github.com/openETCS/toolchain/issues/327)
+SQS      | | 24h | [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)
+FhG      | | 20h | Constraint Checker, can help out DataDictionary, SysML to B Transformation
+
 ## [Toolsprint 8 (ends 11-Apr-2014)](https://github.com/openETCS/toolchain/issues?milestone=12&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | |  | Papyurus
+LAAS     | |  |  DataDictionary
+SQS      | |  | [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#335](https://github.com/openETCS/toolchain/issues/335), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)
+Rostock  | | 4h | git Tutorial
+TWT      | |  | Example Tool Qualification
+FhG      | |  | Constraint Checker, can help out DataDictionary, SysML to B Transformation
+enseeiht | |  | 
 
 ## [ToolSprint 7 (ends 28-March-14)](https://github.com/openETCS/toolchain/issues?milestone=11&state=closed)
 
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | | 24h  + 28h* |  Papyrus
+LAAS     | |  30h | [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary
+SQS      | |  24h | [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages-
+Rostock  | |  2h |  [#285](https://github.com/openETCS/toolchain/issues/285)
+TWT      | |  2h |  Participation in telcos only
+FhG      | |  30h | DataDictionary, SysML Constraints, Classical B  
+
+
 ## [ToolSprint 6 (ends 28-Feb-14)](https://github.com/openETCS/toolchain/issues?milestone=10&state=closed)
+
 Partner | Effort planned | Effort spent | Description (including issue references)
 ------- | -------------- | ------------ | ----------------------------------------
 CEA | | 24h  + 28h* | Papyrus Problems
