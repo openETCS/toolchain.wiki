@@ -1,5 +1,13 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 15 (7-July-2014 - 18-July-2014)
+
+## Weekly Activities (11-July-2014)
+
+* **Milestone build 14 now available:** The build artifacts for [Milestone 14](https://github.com/openETCS/toolchain/releases/tag/v1.0.M14) are now available for download.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+* **openIT4SR:** The preparations for the follow-up project took place earlier this week in Paris.
+* **Charta:** The [openETCS Charter](https://github.com/openETCS/Charta/blob/master/Proposal/openETCS_Project_Cooperation_Charta.pdf) is currently being reviewed.
 # Toolsprint 14 (23-June-2014 - 04-July-2014)
 
 ## Weekly Activities (4-July-2014)
