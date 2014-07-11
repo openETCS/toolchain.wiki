@@ -1,3 +1,10 @@
+# Process
+
+* Product Backlog Items are called **Features**, which are managed as **labels** in the governance issue tracker.
+* A Feature is broken down into **Feature Parts**.  A Feature Part is represented as an issue in the governance tracker.  A Feature Part is assigned to exactly one WP.
+* A feature part has an estimate in the form of SP.
+* A WP has a label corresponding to each feature part.  This allows the WP to brake down a feature part further into issues.
+
 Based on discussions with Marc and Bernd, and suggestions from David:
 
 * Product Backlog items are typically user stories. Template: "As a {ROLE}, I want {GOAL}, [so that {BENEFIT}]"
