@@ -1,25 +1,36 @@
-Major contributors to the Toolchain Development recorded their availability in the [Doodle](http://doodle.com/rwskpfb8ta7weqe9).  These are:
-
-Organization | 2014 |Contact | Status | Eclipse Skills | Notes
------------- | ---- |------- | ------ | ----- | ------
-CEA | 1.0PY | Mathieu Perrin, Mathilde Arnaud | Active | Yes | Papyurus; Works with Cecile on Datatypes. Bernd pointed out that WP3 and WP4 are also customers.
-Formal Mind | 1.0PY | Michael Jastram | 100% Active | Yes | No capacity due to WP7 leadership
-ERTMS Solutions | 1.0PY | Laurent Ferier | Active | No | https://github.com/openETCS/ERTMSFormalSpecs/issues?milestone=2&state=open
-LAAS | 0.8PY | Silvano Dal Zilio | Reengaging | Data Dictionary | Still don't know exactly what has to be done.  Alexander will work with Silvano on clarifying
-SQS | 0.7PY | Izaskun de la Torre | Active | Yes | Current focus on Documentation. (A group of 3 people will collaborate in the WP7 activities and the expected contribution is 8 hours/week each one. They have knowledge in java, eclipse IDE, Jenkins and in technical writing.) **Problem:** Documentation generation from eclipse.org works, but not from gitHub.  Jonas may be able to help
-University of Rostock | 0.4PY | Alexander Nitsch | Active | No | Generating SystemC-Code from SysML in close cooperation with TWT. 
-Uni Bremen | 0.6PY | Cécile Braunstein | Active | No | Little capacity due to T7.3 leadership
-Mitsubishi Electric | 0.5PY | David Mentré | Active | No | Will act as Stakeholder (Modeling), Tester and Tech Writer
-Systerel | 0.5PY | Marielle Petit-Doche | Active | Yes | Due to T7.2 activities, no capacity for toolchain development for now.
-TWT  | 0.25PY | Stefan Rieger | Yes | No| **Reduced efforts due to stronger WP3 commitment** Topics: Architecture, collaboration with Rostock regarding SystemC
-FhG | 0.3PY | Alexander Stante | Active | Yes | Supporting role in [#204](https://github.com/openETCS/toolchain/issues/204#issuecomment-28982276) (Data Dictionary) for now.  Also some work on Classical B.  Validation of SysML Plugin.
-enseeiht | | Marc Pantel | Active | Yes | Traceability
-EclipseSource | 0.1PY | Jonas Helming | Active | Yes
-Institute Telecom | 0.1PY
-Alstom | 0.1PY |
-Alstom Transport | 0.1PY
-
 # Sprint Activity Log
+
+## [Tool Sprint 15 (Ends 18-07-14)](https://github.com/openETCS/toolchain/issues?milestone=19&state=closed)
+
+## [Toolspint 14 (Ends 05-July-2014)](https://github.com/openETCS/toolchain/issues?milestone=18&state=closed)
+
+## [Toolspint 13 (Ends 20-June-2014)](https://github.com/openETCS/toolchain/issues?milestone=17&state=closed)
+
+## [Toolspint 12 (Ends 6-June-2014)](https://github.com/openETCS/toolchain/issues?milestone=16&state=closed)
+
+## [ToolSprint 11 (ends 23-May-14)](https://github.com/openETCS/toolchain/issues?milestone=15&state=closed)
+
+## [Toolspint 10 (Ends 9-May-2014)](https://github.com/openETCS/toolchain/issues?milestone=14&state=closed)
+
+## [Toolsprint 9 (ends 24-Apr-2014)](https://github.com/openETCS/toolchain/issues?milestone=13&state=closed)
+
+## [Toolsprint 8 (ends 11-Apr-2014)](https://github.com/openETCS/toolchain/issues?milestone=12&state=closed)
+
+## [ToolSprint 7 (ends 28-March-14)](https://github.com/openETCS/toolchain/issues?milestone=11&state=closed)
+
+## [ToolSprint 6 (ends 28-Feb-14)](https://github.com/openETCS/toolchain/issues?milestone=10&state=closed)
+Partner | Effort planned | Effort spent | Description (including issue references)
+------- | -------------- | ------------ | ----------------------------------------
+CEA | | 24h  + 28h* | Papyrus Problems
+LAAS | | 30h | Data Dictionary getting up to speed
+SQS | | 24h | Documentation (Plugin optimization, [#315](https://github.com/openETCS/toolchain/issues/315) automate plugin on jenkins)
+Rostock | | 2h  | SystemC
+TWT | | 5h | SystemC, Architecture
+FhG | | 30h | Data Dictionary
+enseeiht | | | Traceability  getting up to speed 
+
+* note from CEA, the + is to correct the omission of co-worker Papyrus dev guy time spend (late repart !)
+
 
 Every partner in the table must:
 
@@ -56,7 +67,27 @@ S8 Effort |     |   |  |    4h   |   |   |          |
 S8 Issues |  Papyurus   |  DataDictionary |[#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#335](https://github.com/openETCS/toolchain/issues/335), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)  | git Tutorial | Example Tool Qualification | Constraint Checker, can help out DataDictionary, SysML to B Transformation | 
 S7 Effort |  24h + 28h*  |  30h | 24 h  |   2h    | 2h  | 30h  |          |
 S7 Issues |  Papyrus   |    [#310](https://github.com/openETCS/toolchain/issues/310)  Data dictionnary |  [#304](https://github.com/openETCS/toolchain/issues/304)  Documentation Link , Installation Procedure, Optimize plugin -subpages- |         [#285](https://github.com/openETCS/toolchain/issues/285)|Participation in telcos only| DataDictionary, SysML Constraints, Classical B    |          |
-S6 Effort | 24h  + 28h*     | 30h | 24 h |      2h      | 5h     | 30h | ??h
-S6 Issues | Papyrus Problems | Data Dictionary getting up to speed | Documentation (Plugin optimization, [#315](https://github.com/openETCS/toolchain/issues/315) automate plugin on jenkins) | SystemC | SystemC, Architecture | Data Dictionary | Traceability  getting up to speed 
 
-* note from CEA, the + is to correct the omission of co-worker Papyrus dev guy time spend (late repart !)
+
+
+Major contributors to the Toolchain Development recorded their availability in the [Doodle](http://doodle.com/rwskpfb8ta7weqe9).  These are:
+
+Organization | 2014 |Contact | Status | Eclipse Skills | Notes
+------------ | ---- |------- | ------ | ----- | ------
+CEA | 1.0PY | Mathieu Perrin, Mathilde Arnaud | Active | Yes | Papyurus; Works with Cecile on Datatypes. Bernd pointed out that WP3 and WP4 are also customers.
+Formal Mind | 1.0PY | Michael Jastram | 100% Active | Yes | No capacity due to WP7 leadership
+ERTMS Solutions | 1.0PY | Laurent Ferier | Active | No | https://github.com/openETCS/ERTMSFormalSpecs/issues?milestone=2&state=open
+LAAS | 0.8PY | Silvano Dal Zilio | Reengaging | Data Dictionary | Still don't know exactly what has to be done.  Alexander will work with Silvano on clarifying
+SQS | 0.7PY | Izaskun de la Torre | Active | Yes | Current focus on Documentation. (A group of 3 people will collaborate in the WP7 activities and the expected contribution is 8 hours/week each one. They have knowledge in java, eclipse IDE, Jenkins and in technical writing.) **Problem:** Documentation generation from eclipse.org works, but not from gitHub.  Jonas may be able to help
+University of Rostock | 0.4PY | Alexander Nitsch | Active | No | Generating SystemC-Code from SysML in close cooperation with TWT. 
+Uni Bremen | 0.6PY | Cécile Braunstein | Active | No | Little capacity due to T7.3 leadership
+Mitsubishi Electric | 0.5PY | David Mentré | Active | No | Will act as Stakeholder (Modeling), Tester and Tech Writer
+Systerel | 0.5PY | Marielle Petit-Doche | Active | Yes | Due to T7.2 activities, no capacity for toolchain development for now.
+TWT  | 0.25PY | Stefan Rieger | Yes | No| **Reduced efforts due to stronger WP3 commitment** Topics: Architecture, collaboration with Rostock regarding SystemC
+FhG | 0.3PY | Alexander Stante | Active | Yes | Supporting role in [#204](https://github.com/openETCS/toolchain/issues/204#issuecomment-28982276) (Data Dictionary) for now.  Also some work on Classical B.  Validation of SysML Plugin.
+enseeiht | | Marc Pantel | Active | Yes | Traceability
+EclipseSource | 0.1PY | Jonas Helming | Active | Yes
+Institute Telecom | 0.1PY
+Alstom | 0.1PY |
+Alstom Transport | 0.1PY
+
