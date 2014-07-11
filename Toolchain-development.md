@@ -8,7 +8,7 @@ CEA      | |  |
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
 SQS      | |  | 
 Rostock  | |  | 
-TWT      | |  | 
+TWT      | 12h |  | Qualification plan
 FhG      | |  | 
 enseeiht | |  | 
 FM       | |  | 
