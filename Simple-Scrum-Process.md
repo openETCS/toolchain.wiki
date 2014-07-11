@@ -4,6 +4,8 @@
 * A Feature is broken down into **Feature Parts**.  A Feature Part is represented as an issue in the governance tracker.  A Feature Part is assigned to exactly one WP.
 * A feature part has an estimate in the form of SP.
 * A WP has a label corresponding to each feature part.  This allows the WP to brake down a feature part further into issues.
+* Each WP has a wiki page describing the interface to product backlog.
+
 
 Based on discussions with Marc and Bernd, and suggestions from David:
 
