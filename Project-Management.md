@@ -8,6 +8,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
 * **openIT4SR:** The preparations for the follow-up project took place earlier this week in Paris.
 * **Charta:** The [openETCS Charter](https://github.com/openETCS/Charta/blob/master/Proposal/openETCS_Project_Cooperation_Charta.pdf) is currently being reviewed.
+
 # Toolsprint 14 (23-June-2014 - 04-July-2014)
 
 ## Weekly Activities (4-July-2014)
