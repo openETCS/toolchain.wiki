@@ -1,7 +1,6 @@
-
 # Process
 
-## Project Level.
+## Project Level
 
 * On the project level, a **Product Backlog** is managed in the **governance repository**.
 * The Product Backlog consists of **Features**.  For each Feature, there is a **Label** in the issue tracker.
@@ -14,8 +13,7 @@
 * A feature part can use a user story template as the title, e.g.: "As a {ROLE}, I want {GOAL}, [so that {BENEFIT}]" (optional)
 * For the time being, a Story Point corresponds to one Person-Day.
 
-
-## WP-Level.
+## WP-Level
 
 * Each WP has a wiki page describing the interface to product backlog.
 * For each assigned Feature Part, there is a corresponding label in the format "##: <free text>", where ## is the ID of the corresponding feature part ID in the governance tracker.  The free text can be used to describe the feature part. (But the reporting tool will match labels by using the ID only).
