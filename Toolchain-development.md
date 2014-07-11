@@ -11,6 +11,13 @@ Rostock  | |  |
 TWT      | |  | 
 FhG      | |  | 
 enseeiht | |  | 
+FM       | |  | 
+UniBremen | |  | 
+ERTMS S. | |  | 
+Systerel | |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
 
 ## [Toolspint 14 (Ends 05-July-2014)](https://github.com/openETCS/toolchain/issues?milestone=18&state=closed)
 
@@ -97,21 +104,28 @@ enseeiht | | | Traceability  getting up to speed
 
 * note from CEA, the + is to correct the omission of co-worker Papyrus dev guy time spend (late repart !)
 
+## TEMPLATE: [Tool Sprint XXX (Ends ##-##-##)](https://github.com/openETCS/toolchain/issues?milestone=19&state=closed)
 
-Every partner in the table must:
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | |  | 
+LAAS     | |  |
+SQS      | |  | 
+Rostock  | |  | 
+TWT      | |  | 
+FhG      | |  | 
+enseeiht | |  | 
+FM       | |  | 
+UniBremen | |  | 
+ERTMS S. | |  | 
+Systerel | |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
 
-* At the beginning of the sprint: indicate their availability in hours (even if they are not active).  **This must be done by the end of the first day of the sprint** (typically Monday).
-* Broadly describe what they are working on (if useful, provide link to issue)
-* At the end of the sprint: Update the table.  **This must be done by the end of the last day of the sprint** (typically Friday).
+# Old Reporting Data
 
-## Special Partners, not listed in the table (except "other", if they are active):
-* **Formal Mind:** WP leadership (no technical resources)
-* **Uni Bremen:** Some technical resources, mostly T7.3
-* **ERTMS Solutions:** Exclusively working on ERTMS Formal Specs
-* **Systerel:** Use up most resources for T7.1 and T7.2.
-* **Eclipse Source:** Active with T7.4
-* **Institute Telecom:** Rarely active due to low overall resources
-* **Alstom:** Rarely active due to low overall resources
+This data is kept for reference.  Please don't add to it.
 
 Sprint #  | CEA | LAAS | SQS | Rostock | TWT | FhG | enseeiht | other
 --------- | --- | ---- | --- | ------- | --- | --- | -------- | -----
