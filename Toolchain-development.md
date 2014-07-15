@@ -11,8 +11,8 @@ Rostock  | |  |
 TWT      | 12h |  | Qualification plan
 FhG      | |  | 
 enseeiht | |  | 
-FM       | |  | 
-UniBremen | |  | 
+FM       | | 20h | WP Leadership; Backlog grooming; supporting #380 and #358.
+UniBremen | | | 
 ERTMS S. | |  | 
 Systerel | |  | 
 ESource  | |  | 
