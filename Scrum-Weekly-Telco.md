@@ -5,7 +5,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **17.07.2014** _End Sprint 15_
  - Close sprint
- - Qualification Plan
+ - Data Dictionary Session with WP3, WP4 and WP7
+
 _______________________
 
 ### How to participate
@@ -24,6 +25,9 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
+* **21.07.2014** _Beginning of Sprint 16_
+ - grooming session with all participants
+ - Qualification plan
 
 
   
