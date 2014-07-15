@@ -6,7 +6,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | |  | 
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
-SQS      | |  | 
+SQS      | |  | Qualification Plan, Test Plan (draft)
 Rostock  | |  | 
 TWT      | 12h |  | Qualification plan
 FhG      | |  | 
