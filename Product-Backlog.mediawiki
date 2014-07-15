@@ -76,6 +76,8 @@ Last Updated 'Wednesday, 11 June 2014 09:23AM'
 
 == As a user ==
 === I want to transform the Papyrus model to a Scade Suite model ===
+* [https://github.com/openETCS/toolchain/issues/391 #391] Provide transformation from Papyrus/UML to Scade Suite directly
+* [https://github.com/openETCS/toolchain/issues/371 #371] Provide a transformation from openETCS UML models to SCADE System
 
 === I want to know what is inside the tool chain ===
 
