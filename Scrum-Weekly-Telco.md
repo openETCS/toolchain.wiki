@@ -4,7 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 
-* **21.07.2014** _Beginning of Sprint 16_
+* **22.07.2014** _Beginning of Sprint 16_
  - grooming session with all participants
  - Data dictionary grooming
 
@@ -28,7 +28,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
-* **23.07.2014** 
+* **24.07.2014** 
  - Qualification Plan
   
 
