@@ -114,3 +114,11 @@ or has expressed by any other mean his willingness to license under the EUPL.
  ...
 
 </source>
+
+= Git Management =
+* Each new plug-in should  (not already integrated) should have an associated issue  named: 
+          [Plugin Name] Integration to the OpenETCS toolchain
+* The commit that performs the integration should close this issue 
+          git commit -m "[message] closes #Number"
+* All bugs and feature request related to a plug-in should be referenced in the issue tracker.
+* All commit that fix one or more issue should refer to them.
