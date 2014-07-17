@@ -27,7 +27,12 @@ The openETCS core product definition is made of the following project
 * org.openetcs.product: OpentETCS start up definition, splash screen ..
 * org.openetcs.intro: Welcome page definition
 
+= TODO Project Name Convention =
+* A project name will have the prefix  '''org.openetcs.'''
+* TODO Suffix definition
 = TODO Guidelines for plugin integration =
+
+
 * Feature and Use cases description
 * documentation
 * basic tests description
