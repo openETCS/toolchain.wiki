@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 15 (7-July-2014 - 18-July-2014)
 
+## Weekly Activities (18-July-2014)
+
+* **Sprint 15 about to end:** So far, only [one issue](https://github.com/openETCS/toolchain/issues?milestone=19&page=1&state=closed) has been resolved, relating to documentation.  Unless there are additional commits to the code, I don't see the need for a milstone release.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) both for the ending sprint (by providing your actual numbers) and for the upcoming sprint (planned effort).
+* **git Training:** Alexander Stante will offer a git training next Thursday.  This is open to all, not just WP7.
+
 ## Weekly Activities (11-July-2014)
 
 * **Milestone build 14 now available:** The build artifacts for [Milestone 14](https://github.com/openETCS/toolchain/releases/tag/v1.0.M14) are now available for download.
