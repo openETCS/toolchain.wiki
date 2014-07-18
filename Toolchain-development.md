@@ -9,7 +9,7 @@ LAAS     | |  |
 SQS      | |  | 
 Rostock  | |  | 
 TWT      | |  | 
-FhG      | |  | 
+FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
 enseeiht | |  | 
 FM       |  | | 
 UniBremen | | | 
