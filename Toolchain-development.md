@@ -23,7 +23,7 @@ Alstom | |  |
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | |  | 
+CEA      | 20h | 20h | Working on the Papyrus / ProR proxy (issues #349 #380)
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
 SQS      | |  | Qualification Plan, Test Plan (draft)
 Rostock  | |  | 
