@@ -4,7 +4,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | |  | 
+CEA      | 20h | | working on issue #380 
 LAAS     | |  | 
 SQS      | |  | 
 Rostock  | |  | 
