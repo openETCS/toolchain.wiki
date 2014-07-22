@@ -3,10 +3,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
+* **24.07.2014** 
+ - Data dictionary
 
-* **22.07.2014** _Beginning of Sprint 16_
- - grooming session with all participants
- - Data dictionary grooming
 
 _______________________
 
@@ -28,13 +27,17 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 
-* **24.07.2014** 
+* **29.07.2014** 
  - Qualification Plan
   
 
 _______
 
 ### Passed event
+
+* **22.07.2014** _Beginning of Sprint 16_
+ - grooming session with all participants
+ - Data dictionary grooming
 * **17.07.2014** _End Sprint 15_
  - Close sprint
  - Data Dictionary Session with WP3, WP4 and WP7
