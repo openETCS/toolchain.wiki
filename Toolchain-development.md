@@ -8,7 +8,7 @@ CEA      | |  |
 LAAS     | |  | 
 SQS      | |  | 
 Rostock  | |  | 
-TWT      | |  | 
+TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
 enseeiht | |  | 
 FM       |  | | 
@@ -27,7 +27,7 @@ CEA      | |  |
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
 SQS      | |  | Qualification Plan, Test Plan (draft)
 Rostock  | |  | 
-TWT      | 12h |  | Qualification plan
+TWT      | 12h | 6h | Qualification plan
 FhG      | |  | 
 enseeiht | |  | 
 FM       |  20h | | WP Leadership; Backlog grooming; supporting #380 and #358.
