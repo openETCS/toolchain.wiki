@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 16 (21-July-2014 - 1-August-2014)
+
+## Weekly Activities (24-July-2014)
+
+* **Sprint 15 complete:** No new binary build has been created, as no code changes were done during this iteration.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), if you have not done so already.
+* **Safety Architect:** All4Tec is working with WP4 to see how their Eclipse-based Safety Architect could be employed in the toolchain.
+* **Documentation:** There is plenty of work waiting to be done on the documentation - please contact Cecile or Michael if you have WP7 budget and need something to do.
+
 # Toolsprint 15 (7-July-2014 - 18-July-2014)
 
 ## Weekly Activities (18-July-2014)
