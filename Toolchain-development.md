@@ -25,18 +25,8 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 20h | 20h | Working on the Papyrus / ProR proxy (issues #349 #380)
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
-SQS      | |  | Qualification Plan, Test Plan (draft)
-Rostock  | |  | 
 TWT      | 12h | 6h | Qualification plan
-FhG      | |  | 
-enseeiht | |  | 
 FM       |  20h | | WP Leadership; Backlog grooming; supporting #380 and #358.
-UniBremen | | | 
-ERTMS S. | |  | 
-Systerel | |  | 
-ESource  | |  | 
-Inst. Telecom | |  | 
-Alstom | |  | 
 
 ## [Toolspint 14 (Ends 05-July-2014)](https://github.com/openETCS/toolchain/issues?milestone=18&state=closed)
 
