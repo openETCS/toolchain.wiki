@@ -4,7 +4,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 
+CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
 LAAS     | |  | 
 SQS      | |  | 
 Rostock  | |  | 
