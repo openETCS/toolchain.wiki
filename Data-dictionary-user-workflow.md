@@ -1,0 +1,49 @@
+This page proposes a user workflow using a registered package data dictionary.
+
+## Using registered packages for data dictionary
+
+### Pros: 
+
+Each time the plugin is built, a transformation in produced to update other models.
+
+
+### Issues: 
+
+* Each time someone modifies the data dictionary, a plugin has to be build and the workspace updated.
+
+* The data dictionary should not be part of the toolchain because it is workspace specific.
+
+* Users want fast feedback for their changes.
+
+
+## Proposed solution: 
+
+_Using a local eclipse update site that can be stored within the user project._
+
+This update site is part of the user git repository. It allows for local updates of user workspace and reviews of changes without pushing the git repository. A user can also pull the git repository and update his workspace using this local update site.
+
+### The user workflow
+
+![data dictionary user workflow](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/registered_package_datadictionary_user_workflow.png)
+
+## Automatisable steps:
+
+* Updating the data dictionary plugin.
+
+* Pushing the local update site.
+
+* Updating workspace (load the new plugin).
+
+
+## Issues
+
+* Conflicts may arise, they are similar to conflicts with other models.
+
+* The git repository may bloat up because we store binaries.
+
+
+
+
+
+
+
