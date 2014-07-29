@@ -12,7 +12,7 @@ TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
 enseeiht | |  | 
 FM       |  | | 
-UniBremen |20h | | Qualification plan, organization tasks 
+UniBremen |30h | | Qualification plan, organization tasks 
 ERTMS S. | |  | 
 Systerel | |  | 
 ESource  | |  | 
