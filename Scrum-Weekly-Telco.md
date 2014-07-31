@@ -4,7 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 
-* **07.08.2014** __End of Sprint 16__
+* **07.08.2014** _End of Sprint 16_
  - Export Scade suite plug-in
  - Data dictionary
 
