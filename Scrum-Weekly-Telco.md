@@ -3,9 +3,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **31.07.2014** 
- - Data dictionary
 
+* **07.08.2014** __End of Sprint 16__
+ - Export Scade suite plug-in
+ - Data dictionary
 
 _______________________
 
@@ -33,6 +34,9 @@ _______
 
 ### Passed event
 
+
+* **31.07.2014** 
+ - Data dictionary
 
 * **24.07.2014** 
  - Data dictionary
