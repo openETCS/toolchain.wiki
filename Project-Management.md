@@ -1,6 +1,12 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Toolsprint 16 (21-July-2014 - 1-August-2014)
+# Toolsprint 16 (21-July-2014 - 8-August-2014)
+
+## Weekly Activities (1-Aug-2014)
+
+* **Sprint 16 extended:** Due to a combination of features in the pipeline (e.g. Papyrus Traceability integration) and vacation schedules, we decided to extend Toolsprint 16 by a week, ending August 8th.
+* **Budget:** Please update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), accordingly.
+* **openETCS publication:** I just published an [article about the open ReqIF standard, using openETCS as a case study](http://re-magazine.ireb.org/issues/2014-3-gaining-height/open-up/).  This may be of interest to this community.
 
 ## Weekly Activities (24-July-2014)
 
