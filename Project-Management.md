@@ -6,6 +6,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **Sprint 16 extended:** Due to a combination of features in the pipeline (e.g. Papyrus Traceability integration) and vacation schedules, we decided to extend Toolsprint 16 by a week, ending August 8th.
 * **Budget:** Please update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), accordingly.
+* **SysML-ReqIF-Traceability:** Matthieu (CEA) completed the implementation of the Papyrus-Traceability-Proxy.  Once published, this allows users to see traces between SysML and requirements not only in ProR, but also in Papyrus.  This will be published by the end of next week.
+* **Data Dictionalry Activities:** Cecile, Lukasz and Alexander are continuing to work on [open issues with respect to the data dictionary](https://github.com/openETCS/toolchain/issues?q=is%3Aopen+is%3Aissue+data+dictionary).
 * **openETCS publication:** I just published an [article about the open ReqIF standard, using openETCS as a case study](http://re-magazine.ireb.org/issues/2014-3-gaining-height/open-up/).  This may be of interest to this community.
 
 ## Weekly Activities (24-July-2014)
