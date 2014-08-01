@@ -6,7 +6,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
 LAAS     | |  | 
-SQS      | |  | 
+SQS      |25 |  | Qualification Plan + test plan draft
 Rostock  | |  | 
 TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
@@ -179,4 +179,3 @@ EclipseSource | 0.1PY | Jonas Helming | Active | Yes
 Institute Telecom | 0.1PY
 Alstom | 0.1PY |
 Alstom Transport | 0.1PY
-
