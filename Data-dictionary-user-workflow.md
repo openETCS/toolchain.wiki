@@ -1,13 +1,13 @@
-This page proposes a user workflow using a registered package data dictionary.
+This page proposes a user workflows for data dictionary.
 
-## Using registered packages for data dictionary
+# Using registered packages for data dictionary
 
-### Pros: 
+## Pros: 
 
 Each time the plugin is built, a transformation in produced to update other models.
 
 
-### Issues: 
+## Issues: 
 
 * Each time someone modifies the data dictionary, a plugin has to be build and the workspace updated.
 
@@ -22,7 +22,7 @@ _Using a local eclipse update site that can be stored within the user project._
 
 This update site is part of the user git repository. It allows for local updates of user workspace and reviews of changes without pushing the git repository. A user can also pull the git repository and update his workspace using this local update site.
 
-### The user workflow
+## The user workflow
 
 ![data dictionary user workflow](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/registered_package_datadictionary_user_workflow.png)
 
@@ -41,6 +41,20 @@ This update site is part of the user git repository. It allows for local updates
 
 * The git repository may bloat up because we store binaries.
 
+
+# Using imported user packages
+
+Using imported packages is simpler. The only constraint here is to save all models before modifying a registered package, otherwise modifications will be discarded.
+
+## The workflow
+
+The workflow is easy to follow, but conflicts often arise. Then they has to be resolved which is much more difficult. For conflict resolution we propose **EMFCompare** which is allows for comparing and merging EMF models.
+
+![data dictionary user workflow](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/user_model_datadictionary_workflow.png)
+
+## Conflict resolution
+
+![conflict resolution](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/user_model_datadictionary_conflicts.png)
 
 
 
