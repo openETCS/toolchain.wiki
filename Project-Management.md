@@ -1,6 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 17 (11-August-2014 - 22-August-2014)
+
 # Toolsprint 16 (21-July-2014 - 8-August-2014)
+
+## Weekly Activities (7-Aug-2014)
+
+* **Sprint 16 about to complete:** Toolsprint 16 will be completed by the end of this week, including the Papyrus-ProR-Traceability and some Data Dictionary work.
+* **Data Dictionary Workflow:** Lukasz did some work on the Data Dictionary workflow and looked into using EMFCompare for team support (resolving merge conflicts).  He may give a demo on Friday, if time permits.
+* **Budget:** Please update the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
 
 ## Weekly Activities (1-Aug-2014)
 
