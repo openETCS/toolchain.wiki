@@ -4,9 +4,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 
-* **07.08.2014** _End of Sprint 16_
+* **14.08.2014** _End of Sprint 16_
  - Export Scade suite plug-in
- - Data dictionary
+ - Include EMF Compare
 
 _______________________
 
@@ -33,6 +33,10 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
+
+* **07.08.2014** _End of Sprint 16_
+ - Export Scade suite plug-in
+ - Data dictionary
 
 
 * **31.07.2014** 
