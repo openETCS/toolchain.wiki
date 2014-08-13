@@ -6,8 +6,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **14.08.2014** _End of Sprint 16_
  - Export Scade suite plug-in
- - Include EMF Compare
-
+ - Scade API status
 _______________________
 
 ### How to participate
