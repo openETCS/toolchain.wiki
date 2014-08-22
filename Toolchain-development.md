@@ -1,23 +1,52 @@
 # Sprint Activity Log
 
-## [Tool Sprint 16 (Ends 01-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+## [Tool Sprint 18 (Ends 05-09-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
+CEA      | |  |
 LAAS     | |  | 
-SQS      |25 |  | Qualification Plan + test plan draft
+SQS      | |  | 
 Rostock  | |  | 
-TWT      | 8 |  | Qualification Plan
-FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
+TWT      | |  | 
+FhG      | |  | 
 enseeiht | |  | 
-FM       |  | | 
-UniBremen |30h | | Qualification plan, organization tasks 
+FM       | |  | 
+UniBremen | | |
 ERTMS S. | |  | 
 Systerel | |  | 
 ESource  | |  | 
 Inst. Telecom | |  | 
 Alstom | |  | 
+
+## [Tool Sprint 17 (Ends 22-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | |  |
+LAAS     | |  | 
+SQS      | |  | 
+Rostock  | |  | 
+TWT      | |  | 
+FhG      | |  | 
+enseeiht | |  | 
+FM       | |  | 
+UniBremen | | |
+ERTMS S. | |  | 
+Systerel | |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
+
+## [Tool Sprint 16 (Ends 08-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
+SQS      |25 |  | Qualification Plan + test plan draft
+TWT      | 8 |  | Qualification Plan
+FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
+UniBremen |30h | | Qualification plan, organization tasks 
 
 ## [Tool Sprint 15 (Ends 18-07-14)](https://github.com/openETCS/toolchain/issues?milestone=19&state=closed)
 
