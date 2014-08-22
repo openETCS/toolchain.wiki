@@ -1,6 +1,6 @@
 # Sprint Activity Log
 
-## [Tool Sprint 18 (Ends 05-09-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -11,7 +11,7 @@ Rostock  | |  |
 TWT      | |  | 
 FhG      | |  | 
 enseeiht | |  | 
-FM       | 20 |  | Covering Task Leadership (Cecile on Vacation), Organization
+FM       | 40 |  | Covering Task Leadership (Cecile on Vacation), Organization
 UniBremen | | |
 ERTMS S. | |  | 
 Systerel | |  | 
