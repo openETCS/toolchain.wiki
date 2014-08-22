@@ -5,6 +5,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (22-Aug-2014)
 
 * **Sprint 17 about to complete:** Toolsprint 17 will complete, with 1 issues resolved [#313](https://github.com/openETCS/toolchain/issues/313).  This slow progress is mainly due to the holiday season, and due to the Horizon2020-Activities.  Hopefully, we'll have a release today.
+* **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), if you have not done so already.  According to the log, only 8 hours have been contributed to WP7 in the last 2 weeks.
+* **Papyrus-ProR-Traceability not yet in product:** Unfortunately, the plugin has been added to the code base, but not yet integrated into the product (#411).  There are also still some technical issues (#410).  We'll try to resolve them as quickly as possible.
 * **Follow-up Project:** Many partners have been tied up in the preparations of the follow-up project, openIT4SR (Horizon 2020).
 * **Test Plan Review:** Izaskun prepared a first draft of a [Test Plan](https://github.com/openETCS/toolchain/blob/master/T7.3/TestPlan/OpenETCS_Toolchain_TestPlan.pdf?raw=true).  Please provide feedback by the end of Sprint 18 (August 5) via the issue tracker.  This is not the official review yet - I expect significant changes before we start the actual review.
 
