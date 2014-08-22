@@ -11,7 +11,7 @@ Rostock  | |  |
 TWT      | |  | 
 FhG      | |  | 
 enseeiht | |  | 
-FM       | |  | 
+FM       | 20 |  | Covering Task Leadership (Cecile on Vacation), Organization
 UniBremen | | |
 ERTMS S. | |  | 
 Systerel | |  | 
@@ -30,7 +30,7 @@ Rostock  | |  |
 TWT      | |  | 
 FhG      | |  | 
 enseeiht | |  | 
-FM       | |  | 
+FM       | 8 | 8 | Organization, Issue Grooming
 UniBremen | | |
 ERTMS S. | |  | 
 Systerel | |  | 
@@ -46,6 +46,7 @@ CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try
 SQS      |25 |  | Qualification Plan + test plan draft
 TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
+FM       | 8 | 12 | Bug Fixes, Organization
 UniBremen |30h | | Qualification plan, organization tasks 
 
 ## [Tool Sprint 15 (Ends 18-07-14)](https://github.com/openETCS/toolchain/issues?milestone=19&state=closed)
