@@ -8,6 +8,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Sprint 18 extended:** Due to the absence of many partners, Sprint 18 has been doubled, ending on September 19.
 * **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), if you have not done so already.
 * **Test Plan Review:** We had a review of the test plan today.  Izaskun updated the schedule, and a revised version will be available on September 5.  We are looking for partners willing to both contribute to the test plan review, as well as the test activities later on.  Please check out the [Test Plan](https://github.com/openETCS/toolchain/blob/master/T7.3/TestPlan/OpenETCS_Toolchain_TestPlan.pdf?raw=true) and provide feedback via the issue tracker.
+* **Target Platform Definition:** We had some problems with the target platform definition, due to including the Scade libraries.
 
 # Toolsprint 17 (11-August-2014 - 22-August-2014)
 
