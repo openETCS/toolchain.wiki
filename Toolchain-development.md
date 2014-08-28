@@ -23,20 +23,7 @@ Alstom | |  |
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | |  |
-LAAS     | |  | 
-SQS      | |  | 
-Rostock  | |  | 
-TWT      | |  | 
-FhG      | |  | 
-enseeiht | |  | 
 FM       | 8 | 8 | Organization, Issue Grooming
-UniBremen | | |
-ERTMS S. | |  | 
-Systerel | |  | 
-ESource  | |  | 
-Inst. Telecom | |  | 
-Alstom | |  | 
 
 ## [Tool Sprint 16 (Ends 08-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
 
