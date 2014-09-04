@@ -5,8 +5,8 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (04-Sep-2014)
 
 * **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), if you have not done so already.  Note that the current iteration is four weeks, not two.  Also, according to the log, only 3 partners are active (SQS, Systerel and Formal Mind).  Please update the log if you are available for WP7.
-* **Test Plan Review:**
-
+* **Test Plan:**  While Iaskun is on vacation, Amaia will complete the plan for review.  The completion of the elaboration phase is planned for tomorrow.
+* **Face-to-Face WP7 workshop in October:** We plan on having a workshop on October 15 in Munich.  Details will be announced, but please save the date and [answer this Doodle by the end of the week](http://doodle.com/rizifmuycbh3m3pm) on whether you (or someone from your team) will attend.
 
 ## Weekly Activities (28-Aug-2014)
 
