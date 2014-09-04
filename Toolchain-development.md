@@ -14,7 +14,7 @@ enseeiht | |  |
 FM       | 40 |  | Covering Task Leadership (Cecile on Vacation), Organization
 UniBremen | | |
 ERTMS S. | |  | 
-Systerel | 4 |  | Review D7.3 (issue #402), document review
+Systerel | 4h |  | Review D7.3 (issue #402), document review
 ESource  | |  | 
 Inst. Telecom | |  | 
 Alstom | |  | 
