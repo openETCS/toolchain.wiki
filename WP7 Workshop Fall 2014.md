@@ -21,4 +21,13 @@ Summary | Requester | Notes | Interested Parties
 ------- | --------- | ----- | ------------------
 Learn how to build with Maven | Sample Developer | Our Jenkins system regularly builds the product using Maven, and I would like learn how to do this locally | All those interested, please add your name here.
 
-* **Optimal use of resources:**  We have a lot of partners 
+## Preliminary Agenda (4h, including break)
+
+* Opening (10 min)
+* Product Demo (20 mins)
+* WP3 needs (15 mins)
+* WP4 needs (15 mins)
+* Intro of improved scrum-of-scrum, including product backlog (60 mins)
+* Break (30 mins)
+* Resource Situation (45 mins)
+* WP7 Backlog grooming (45 mins)
