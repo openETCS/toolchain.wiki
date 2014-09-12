@@ -4,7 +4,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | |  |
+CEA      | 20h | | Looking at SysML2B transfo 
 LAAS     | |  | 
 SQS      |25 |  | Creation of a final Test Plan. Elaboration of the documentation test cases. 
 Rostock  | |  | 
@@ -29,7 +29,7 @@ FM       | 8 | 8 | Organization, Issue Grooming
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | | working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
+CEA      | 20h | 45h| working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
 SQS      |25 |  | Qualification Plan + test plan draft
 TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
@@ -40,7 +40,7 @@ UniBremen |30h | | Qualification plan, organization tasks
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | 20h | Working on the Papyrus / ProR proxy (issues #349 #380)
+CEA      | 20h | 50h | Working on the Papyrus / ProR proxy (issues #349 #380) (added workforce of my collegue)
 LAAS     | 30h |  | waiting for papyrus API documentation + development for LAAS
 TWT      | 12h | 6h | Qualification plan
 FM       |  20h | | WP Leadership; Backlog grooming; supporting #380 and #358.
