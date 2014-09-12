@@ -29,7 +29,7 @@ FM       | 8 | 8 | Organization, Issue Grooming
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | 45h| working on issue #380 , and issues #382 , #383 and #360 + try fixing the Maven build
+CEA      | 20h | 45h| working on issue #380 , and issues #382 , #383 and #360 + fixing the Maven build
 SQS      |25 |  | Qualification Plan + test plan draft
 TWT      | 8 |  | Qualification Plan
 FhG      | 30 |  | Working on Scade integration  #391, Providing git training #375, Continue working on #372, Work on Data Dictionary
@@ -96,7 +96,7 @@ FhG      | | 20h | Constraint Checker, can help out DataDictionary, SysML to B T
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | |  | Papyurus
+CEA      | | 25h | Papyurus
 LAAS     | |  |  DataDictionary
 SQS      | |  | [#315](https://github.com/openETCS/toolchain/issues/315), [#330](https://github.com/openETCS/toolchain/issues/330), [#335](https://github.com/openETCS/toolchain/issues/335), [#343](https://github.com/openETCS/toolchain/issues/343), [#348](https://github.com/openETCS/toolchain/issues/348)
 Rostock  | | 4h | git Tutorial
