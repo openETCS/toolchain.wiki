@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 18 (11-August-2014 - 19-September-2014)
 
+## Weekly Activities (12-Sep-2014)
+
+* **Face-to-Face WP7 workshop on October 15:** Please visit the [WP7 Workshop Wiki Page](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-Fall-2014), which outlines objectives and a preliminary agenda.  We are still awaiting a response from Bremen, Eclipse Source, Institute Telecom, Rostock and SQS.
+* **Budget:** An analysis of the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) in the time from February 17 to September 19, a time period of roughly 7 months, resulting in an effort of 1PM per month, while according to itea, we should have spent 7PM per months.  We have to resolve this discrepancy.
+* **Test Plan:**  The test plan is delayed and currently on hold, as both Izaskun and Amaia are absent.
+
 ## Weekly Activities (04-Sep-2014)
 
 * **Budget:** Please provide your hours in the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log), if you have not done so already.  Note that the current iteration is four weeks, not two.  Also, according to the log, only 3 partners are active (SQS, Systerel and Formal Mind).  Please update the log if you are available for WP7.
