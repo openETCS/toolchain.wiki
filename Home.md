@@ -1,6 +1,7 @@
 This page is the entry point for all toolchain related information.  This represents openETCS **toochain work package** (WP7)
 
 * Information for interested parties:
+  * [WP7 Fall 2014 Workshop](wiki/WP7-Workshop-Fall-2014) on October 15, 2014 in Munich.
   * [Feature Overview](wiki/Feature Overview) - helps you to understand the overall toolchain architecture.
   * [Documentation](wiki/Documentation) - Handbook for users of the tool chain.
   * [Release notes](https://github.com/openETCS/toolchain/blob/master/tool/releasenote/releaseshistory.org) - allows you to track improvements.
@@ -23,7 +24,6 @@ https://github.com/openETCS/toolchain/blob/master/DescriptionOfWork/ToolchainDes
  * Task Leader 4: Jonas Helming (Develop Open Source Ecosystem)
 * **[List of Documents](https://github.com/openETCS/toolchain/wiki/List-of-documents)**
 * **Ongoing Activities**
- * [Secondary Toolchain Activities](https://github.com/openETCS/model-evaluation/wiki/Secondary-Tools-Analyses) are happening right now - please contribute!
  * [Toolchain Development](https://github.com/openETCS/toolchain/wiki/Toolchain-Development)
 * **Project Management:** The [Project Management](wiki/Project-Management) page contains information about the ongoing and upcoming Scrum sprints.
 
