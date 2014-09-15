@@ -2,11 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-
-
-* **14.08.2014** _End of Sprint 16_
- - Export Scade suite plug-in
- - Scade API status
+* **18.09.2014** _End  of Sprint 18_
+- SysML2B  integration
+- Test plan
 
 _______________________
 
