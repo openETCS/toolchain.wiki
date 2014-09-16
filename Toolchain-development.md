@@ -4,7 +4,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | | Looking at SysML2B transfo 
+CEA      | 20h | | Looking at SysML2B transfo + correcting #410 & #411 + Looking for #423
 LAAS     | |  | 
 SQS      |25 |  | Creation of a final Test Plan. Elaboration of the documentation test cases. 
 Rostock  | |  | 
