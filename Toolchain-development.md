@@ -8,7 +8,7 @@ CEA      | 20h | | Looking at SysML2B transfo + correcting #410 & #411 + Looking
 LAAS     | |  | 
 SQS      |25 |  | Creation of a final Test Plan. Elaboration of the documentation test cases. 
 Rostock  | |  | 
-TWT      | |  | 
+TWT      |5 |  | Qualification Plan
 FhG      | 60 |  | SCADE Integration
 enseeiht | |  | 
 FM       | 40 |  | Covering Task Leadership (Cecile on Vacation), Organization
