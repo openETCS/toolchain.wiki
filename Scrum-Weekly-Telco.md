@@ -2,9 +2,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **18.09.2014** _End  of Sprint 18_
+* **25.09.2014** _Beginning  of Sprint 19_
 - SysML2B  integration
-- Test plan
+- SysML2ScadeSuite
+- Data dictionary
 
 _______________________
 
@@ -31,6 +32,9 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 _______
 
 ### Passed event
+* **18.09.2014** _End  of Sprint 18_
+- SysML2B  integration
+- Test plan
 
 * **07.08.2014** _End of Sprint 16_
  - Export Scade suite plug-in
