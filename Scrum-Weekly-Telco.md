@@ -3,9 +3,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **25.09.2014** _Beginning  of Sprint 19_
-- SysML2B  integration
-- SysML2ScadeSuite
-- Data dictionary
+ - SysML2B  integration
+ - SysML2ScadeSuite
+ - Data dictionary
 
 _______________________
 
