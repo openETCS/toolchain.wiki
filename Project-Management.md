@@ -2,6 +2,16 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 18 (11-August-2014 - 19-September-2014)
 
+## Weekly Activities (18-Sep-2014)
+
+* **Face-to-Face WP7 workshop on October 15:** Please visit the [WP7 Workshop Wiki Page](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-Fall-2014), which outlines objectives and a preliminary agenda.  We now have responses from most partners (still missing are Eclipse Source, Institute Telecom, Rostock).  So far we have 5 definite attendances and 4 maybes.  Bernd pointed out that hotels in Munich start filling up.
+* **Finalizing Face-to-Face WP7 workshop Agenda:** I suggest to use the WP7 time slot next week Tuesday for defining the focus of the face-to-face meeting.
+* **Test Plan:**  The work on the test plan has resumed, Izaskun will announce the review phase soon.
+* **SysML-to-B-Translator:** The Translator from Mitsubishi is about to be integrated into the product - thanks to Mitsubishi for creating it, and thanks to Matthieu for taking care of the integration.
+* **Qualification Process Reivew:** Officially, the review was over three days ago.  Last chance to comment on [#407](https://github.com/openETCS/toolchain/issues/407) if you have comments.
+* **Scade API:** Good news, we have permission from Esterel to include the Scade API in our open source tool.  Thanks to Payman for driving this.
+* **WP7 Product Backlog:** I created a [product backlog](https://github.com/openETCS/toolchain/wiki/Product-Backlog), consisting of user stories, for our WP7 activities.  I am still waiting to get detailed feedback from WP3 and WP4 leaders. Once reviewed, we will track these user stories using labels in the issue tracker.  The underlying goal is to work on prioritized issues first.
+
 ## Weekly Activities (12-Sep-2014)
 
 * **Face-to-Face WP7 workshop on October 15:** Please visit the [WP7 Workshop Wiki Page](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-Fall-2014), which outlines objectives and a preliminary agenda.  We are still awaiting a response from Bremen, Eclipse Source, Institute Telecom, Rostock and SQS.
