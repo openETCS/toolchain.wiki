@@ -33,8 +33,8 @@ _______
 
 ### Passed event
 * **18.09.2014** _End  of Sprint 18_
-- SysML2B  integration
-- Test plan
+ - SysML2B  integration
+ - Test plan
 
 * **07.08.2014** _End of Sprint 16_
  - Export Scade suite plug-in
