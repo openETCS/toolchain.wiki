@@ -6,6 +6,17 @@ As announced before, we will have a half-day or one day workshop in Munich (at D
 
 To ensure that WP7 will be effective and efficient in serving our customers (the other WPs) until the completion of the project by the end of 2015.
 
+## Next Preparation Meeting
+Tuesday, September 23, 10:00 - 10:30 (gotoMeeting)
+
+## Location
+
+Note that this will not be the usual location at DB in Munich:
+
+    Richelstraße, 1, 
+    München, Bahnzentrale
+    Room 0201
+
 ## Specific goals
 
 * **Roll-out of "Scrum of Scrum"** - We are currently working with other WPs to ensure that we always have a project-level, up to date product backlog.  There will be more announcements in the next few weeks, and on October 15, we want to start using it for good.
