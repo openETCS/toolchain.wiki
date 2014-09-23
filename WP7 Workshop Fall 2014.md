@@ -30,7 +30,8 @@ If you would like to request a technical break-out session, please indicated it 
 
 Summary | Requester | Notes | Interested Parties
 ------- | --------- | ----- | ------------------
-Learn how to build with Maven | Sample Developer | Our Jenkins system regularly builds the product using Maven, and I would like learn how to do this locally | All those interested, please add your name here.
+Learn how to build with Maven | Sample Developer | Our Jenkins system regularly builds the product using Maven, and I would like learn how to do this locally | Lukasz
+All those interested, please add your name here.
 
 ## Preliminary Agenda (4h, including break)
 
