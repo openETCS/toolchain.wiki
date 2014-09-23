@@ -1,3 +1,5 @@
+IMPORTANT: Outdated in favor of https://github.com/openETCS/playground/issues
+
 An attempt to reorganize the Backlog such that it is easier for partners to engage in WP7.
 
 # Backlog
