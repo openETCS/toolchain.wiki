@@ -1,5 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 19 (22-September-2014 - 3-October-2014)
+
+## Weekly Activities (25-Sep-2014)
+
+* **Toolchain Release:** Cecile issued a [new release](https://github.com/openETCS/toolchain/releases/tag/v1.0.M18), please check it out.  Thanks!
+* **Face-to-Face WP7 workshop on October 15:** The main part of the workshop will (tentatively) be from 9:00 - 13:00.  The afternoon is open for workshops.  Please make suggestions [directly on the WP7 Workshop Wiki Page](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-Fall-2014)
+* **Test Plan:**  Izaskun initiated the review of the test plan.  Please see [#429](https://github.com/openETCS/toolchain/issues/429) for details and log your review notes directly on the issue.
+* **SysML-to-B-Translator:** We discovered a name space conflict, resulting in a slight delay of integrating the code.
+* **Product Backlog:** I presented my ideas on how to manage the WP7 product backlog, until WP1 is ready to roll out a project-wide approach ([20-minute recording](http://youtu.be/vWR8WkJ735c)).  I plan on implementing it by the end of next week.  Note that it will have little impact on the daily work: We will still work with the issue tracker.  But issues will be tagged by their corresponding user story.  For now, we keep the user stories in the [playground](https://github.com/openETCS/playground/issues).  There is a useful free tool that provides a process-oriented view on the issues that also allows ordering called [Waffle](https://waffle.io/openETCS/playground). Check it out, or watch the video to learn more.
+* **Regular Product Backlog Grooming:** We (Marc, Bernd and myself) decided that it would be a good idea to start regular backlog grooming, aligned with our development sprint cycles.  One suggestion was to do this on Fridays, every other week.
+* **Michael on Vacation:** I will be on vacation for a week, October 6 - October 10.
+
 # Toolsprint 18 (11-August-2014 - 19-September-2014)
 
 ## Weekly Activities (18-Sep-2014)
