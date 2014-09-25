@@ -1,10 +1,10 @@
 # Sprint Activity Log
 
-## [Tool Sprint 19 (Ends 3-10-14)](https://github.com/openETCS/toolchain/issues?milestone=21&state=closed)
+## [Tool Sprint 19 (Ends 17-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 30h | | Integrating SysML2B transfo (#422)
+CEA      | 100h | | Integrating SysML2B transfo (#422)
 LAAS     | |  | 
 SQS      | |  |  
 Rostock  | |  | 
