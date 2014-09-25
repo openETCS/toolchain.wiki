@@ -2,9 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **25.09.2014** _Beginning  of Sprint 19_
- - SysML2B  integration
- - SysML2ScadeSuite
+* **30.09.2014** _Q1 sprint 19_
+ - SysML2B plugin integration
+ - SysML2ScadeSuite plugin
  - Data dictionary
 
 _______________________
@@ -31,7 +31,14 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 _______
 
+
 ### Passed event
+
+* **25.09.2014** _Beginning  of Sprint 19_ (@MatthieuPERIN)
+ - SysML2B  integration -> TBD for Sprint 19 (CEA working on it)
+ - SysML2ScadeSuite -> on going work, structure diagrams translated only for I/O, link still missing between operators (next action on the list), after that have to be tested by WP3. Next major update : launch transformation without re-writing the complete model, but no by-direction brifge (no scade to SysML translation)
+ - Data dictionary -> on going common work from CEA and LAAS, User profile definition have to be used with SysML ? WP3 have to position them self about the user profile.
+
 * **18.09.2014** _End  of Sprint 18_
  - SysML2B  integration
  - Test plan
