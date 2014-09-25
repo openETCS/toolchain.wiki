@@ -1,10 +1,29 @@
 # Sprint Activity Log
 
+## [Tool Sprint 19 (Ends 3-10-14)](https://github.com/openETCS/toolchain/issues?milestone=21&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | 30h | | Integrating SysML2B transfo (#422)
+LAAS     | |  | 
+SQS      | |  |  
+Rostock  | |  | 
+TWT      | |  | Qualification Plan
+FhG      |  |  | SCADE Integration
+enseeiht | |  | 
+FM       |  |  | 
+UniBremen | | |
+ERTMS S. | |  | 
+Systerel |  |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
+
 ## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | | Looking at SysML2B transfo + correcting #410 & #411 + Looking for #423
+CEA      | 20h |30h | Looking at SysML2B transfo + correcting #410 & #411 + Looking for #423
 LAAS     | |  | 
 SQS      |25 |  | Creation of a final Test Plan. Elaboration of the documentation test cases. 
 Rostock  | |  | 
