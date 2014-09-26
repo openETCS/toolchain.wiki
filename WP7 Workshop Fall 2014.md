@@ -6,8 +6,10 @@ As announced before, we will have a half-day or one day workshop in Munich (at D
 
 To ensure that WP7 will be effective and efficient in serving our customers (the other WPs) until the completion of the project by the end of 2015.
 
-## Next Preparation Meeting
-Tuesday, September 23, 10:00 - 10:30 (gotoMeeting)
+## Participants
+The List of registered participants can be found [in the Doodle](http://doodle.com/rizifmuycbh3m3pm).  We will have representatives of the other WPs, specifically:
+
+* WP4: KarstenFalk
 
 ## Location
 
