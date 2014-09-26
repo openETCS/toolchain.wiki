@@ -11,6 +11,7 @@ The List of registered participants can be found [in the Doodle](http://doodle.c
 
 * WP4: Karsten Falk
 * WP3: Uwe Steinke
+* WP1: [TBD](https://github.com/openETCS/toolchain/issues/426)
 
 ## Location
 
