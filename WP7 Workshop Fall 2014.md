@@ -9,7 +9,8 @@ To ensure that WP7 will be effective and efficient in serving our customers (the
 ## Participants
 The List of registered participants can be found [in the Doodle](http://doodle.com/rizifmuycbh3m3pm).  We will have representatives of the other WPs, specifically:
 
-* WP4: KarstenFalk
+* WP4: Karsten Falk
+* WP3: Uwe Steinke
 
 ## Location
 
