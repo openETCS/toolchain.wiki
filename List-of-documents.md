@@ -11,3 +11,4 @@
 | [Tool Chain Design Specification](https://github.com/openETCS/toolchain/blob/master/T7.3/ToolChainArchitecture/WP7-Toolchain_architecture.pdf) | _Abandoned_ for wiki|
 | [D7.3](https://github.com/openETCS/toolchain/blob/master/T7.3/D7.3/oetcs_qualification_process.pdf) | _In Review_|
 | [D7.4](../blob/master/T7.3/D7.4): OpenETCS 1st release| **Final**
+| [WP7 Test Plan](https://github.com/openETCS/toolchain/tree/master/T7.3/TestPlan/OpenETCS_Toolchain_TestPlan.pdf) | _In Review_|
