@@ -33,6 +33,10 @@ Delegate: Michael Jastram
 
 Delegate: Stefan Rieger
 
+Site: http://vetess.eu/
+
+Project will be ending in April 2015.
+
 ## EATS FP7 project
 
 Site: http://eats-eu.org/
