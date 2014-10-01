@@ -2,7 +2,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **30.09.2014** _Q1 sprint 19_
+* **02.10.2014** _Q1 sprint 19_
  - SysML2B plugin integration
  - SysML2ScadeSuite plugin
  - Data dictionary
