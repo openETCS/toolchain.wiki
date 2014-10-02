@@ -35,8 +35,8 @@ If you would like to request a technical break-out session, please indicated it 
 Summary | Requester | Notes | Interested Parties
 ------- | --------- | ----- | ------------------
 Work out Details on Scrum-of-Scrum | Marc & Michael | | Karsten Falk (WP4, DLR), Michael (WP7), TBD (WP1)
-Make a customization to the user interface (e.g. create a new Perspective for openETCS, hook an Action with a link to the openETCS website into the GUI, etc.)| WP7||Cécile
-How to test new added feature| Cécile | Find a process to test the how well works a new feature within the tool chain| Cécile
+Make a customization to the user interface (e.g. create a new Perspective for openETCS, hook an Action with a link to the openETCS website into the GUI, etc.)| WP7||Cécile, Lukasz
+How to test new added feature| Cécile | Find a process to test the how well works a new feature within the tool chain| Cécile, Lukasz
 
 
 ## Preliminary Agenda (4h, including break)
