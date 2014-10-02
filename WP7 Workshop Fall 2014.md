@@ -30,12 +30,17 @@ Note that this will not be the usual location at DB in Munich:
   * Product Demo (20 mins, TBD)
   * Resource Situation (15 mins)
   * Intro of improved scrum-of-scrum, including current product backlog (30 mins, Michael).
-  * Break (30 mins)
+  * Break (15 mins)
+* 10:30 First technical Session block (120 mins)
+* 12:30 - 13:30 Lunch
   * WP3 needs (15 mins, Uwe)
   * WP4 needs (15 mins, Karsten)
-  * Backlog grooming: Both Product Backlog and WP7 Backlog (75 mins)
-* 12:30 - 13:30 Lunch
-* 13:30 - 17:00 Afternoon Session(s): Attendees can suggest topics, ideally beforehand.  Currently it looks like we're going to do a hands-on workshop, covering topics like Maven, Build environment, GUI programming, etc.  Please add your requests to the "Technical sessions" section below.
+  * Backlog grooming: Both Product Backlog and WP7 Backlog (60 mins)
+* 15:00 Break (30 mins)
+* 15:30 Second technical session block (120 mins)
+* 17:30 End
+
+Afternoon Session(s): Attendees can suggest topics, ideally beforehand.  Currently it looks like we're going to do a hands-on workshop, covering topics like Maven, Build environment, GUI programming, etc.  Please add your requests to the "Technical sessions" section below.
 
 ## Technical sessions
 
