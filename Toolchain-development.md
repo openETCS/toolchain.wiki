@@ -5,7 +5,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 100h | | Integrating SysML2B transfo (#422)
+CEA      | 50h | | Integrating SysML2B transfo (#422)
 LAAS     | |  | 
 SQS      | |  |  
 Rostock  | |  | 
@@ -24,7 +24,7 @@ Alstom | |  |
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 100h | | Integrating SysML2B transfo (#422)
+CEA      | 50h | | Integrating SysML2B transfo (#422)
 LAAS     | |  | 
 SQS      | |  |  
 Rostock  | |  | 
