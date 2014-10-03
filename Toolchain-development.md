@@ -44,19 +44,11 @@ Alstom | |  |
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 20h |30h | Looking at SysML2B transfo + correcting #410 & #411 + Looking for #423
-LAAS     | |  | 
 SQS      |25 |  | Creation of a final Test Plan. Elaboration of the documentation test cases. 
-Rostock  | |  | 
 TWT      |5 |  | Qualification Plan
 FhG      | 60 |  | SCADE Integration
-enseeiht | |  | 
 FM       | 40 |  | Covering Task Leadership (Cecile on Vacation), Organization
-UniBremen | | |
-ERTMS S. | |  | 
 Systerel | 4h |  | Review D7.3 (issue #402), document review
-ESource  | |  | 
-Inst. Telecom | |  | 
-Alstom | |  | 
 
 ## [Tool Sprint 17 (Ends 22-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
 
