@@ -1,6 +1,26 @@
 # Sprint Activity Log
 
-## [Tool Sprint 19 (Ends 17-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
+
+## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | 100h | | Integrating SysML2B transfo (#422)
+LAAS     | |  | 
+SQS      | |  |  
+Rostock  | |  | 
+TWT      | |  | Qualification Plan
+FhG      |  |  | SCADE Integration
+enseeiht | |  | 
+FM       |  |  | 
+UniBremen | | |
+ERTMS S. | |  | 
+Systerel |  |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
+
+## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
