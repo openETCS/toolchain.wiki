@@ -1,7 +1,7 @@
 # Sprint Activity Log
 
 
-## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
+## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/issues?milestone=24&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -20,7 +20,7 @@ ESource  | |  |
 Inst. Telecom | |  | 
 Alstom | |  | 
 
-## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/milestones/ToolSprint%2019%20(Ends%2017-oct-2014))
+## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/issues?milestone=23&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -39,7 +39,7 @@ ESource  | |  |
 Inst. Telecom | |  | 
 Alstom | |  | 
 
-## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=22&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -50,7 +50,7 @@ FhG      | 60 |  | SCADE Integration
 FM       | 40 |  | Covering Task Leadership (Cecile on Vacation), Organization
 Systerel | 4h |  | Review D7.3 (issue #402), document review
 
-## [Tool Sprint 17 (Ends 22-08-14)](https://github.com/openETCS/toolchain/issues?milestone=20&state=closed)
+## [Tool Sprint 17 (Ends 22-08-14)](https://github.com/openETCS/toolchain/issues?milestone=21&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
