@@ -13,7 +13,7 @@ TWT      | |  | Qualification Plan
 FhG      |  |  | SCADE Integration
 enseeiht | |  | 
 FM       |  |  | 
-UniBremen | | |
+Uni Bremen | 15h| | Task organization 
 ERTMS S. | |  | 
 Systerel |  |  | 
 ESource  | |  | 
@@ -32,7 +32,7 @@ TWT      | |  | Qualification Plan
 FhG      |  |  | SCADE Integration
 enseeiht | |  | 
 FM       |  |  | 
-UniBremen | | |
+UniBremen |20h | | Qualification Plan and Task organization
 ERTMS S. | |  | 
 Systerel |  |  | 
 ESource  | |  | 
