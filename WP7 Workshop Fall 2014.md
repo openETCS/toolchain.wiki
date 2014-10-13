@@ -51,6 +51,7 @@ Summary | Requester | Notes | Interested Parties
 Work out Details on Scrum-of-Scrum | Marc & Michael | | Karsten Falk (WP4, DLR), Michael (WP7), TBD (WP1)
 Make a customization to the user interface (e.g. create a new Perspective for openETCS, hook an Action with a link to the openETCS website into the GUI, etc.)| WP7||Cécile, Lukasz
 How to test new added feature| Cécile | Find a process to test the how well works a new feature within the tool chain| Cécile, Lukasz
+Customization of Papyrus palette| Alex | OpenETCS only uses a SysML subset, a customized palette would be easier for the modellers to use | Alex |
 
 ## Specific goals
 
