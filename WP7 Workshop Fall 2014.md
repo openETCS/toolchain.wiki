@@ -2,6 +2,14 @@ Dear all,
 
 As announced before, we will have a half-day or one day workshop in Munich (at DB facilities) on **October 15, 2014**.  Please indicate your availability in [this Doodle](http://doodle.com/rizifmuycbh3m3pm).
 
+## Location
+
+**Important: The location has changed: We will now meet at** 
+
+    Völckerstrasse 5
+    D-80939 München
+    Room B117
+
 ## Objective
 
 To ensure that WP7 will be effective and efficient in serving our customers (the other WPs) until the completion of the project by the end of 2015.
@@ -12,15 +20,6 @@ The List of registered participants can be found [in the Doodle](http://doodle.c
 * WP4: Karsten Falk
 * WP3: Uwe Steinke
 * WP1: [TBD](https://github.com/openETCS/toolchain/issues/426)
-
-## Location
-
-Note that this will not be the usual location at DB in Munich:
-
-    Richelstraße, 1, 
-    München, Bahnzentrale
-    Room 0201
-
 
 ## Agenda
 
