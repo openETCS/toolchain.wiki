@@ -7,7 +7,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 50h | | Integrating SysML2B transfo (#422)
 LAAS     | |  | 
-SQS      | |  |  
+SQS      | |  |  Qualification Plan. Test Plan
 Rostock  | |  | 
 TWT      | |  | Qualification Plan
 FhG      |  |  | SCADE Integration
