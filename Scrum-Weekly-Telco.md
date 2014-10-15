@@ -3,7 +3,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **23.10.2014** 
- - Groom Tracebility
+ - Groom US-Traceability
  - Overview Diagram
  
 
