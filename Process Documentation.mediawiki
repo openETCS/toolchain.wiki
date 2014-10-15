@@ -1,8 +1,8 @@
 In this chapter, the underlying processes, used by WP3 and WP4, are documented.
 
-# Conventions
+= Conventions =
 
-## Requirements Identifiers from Subset-26
+== Requirements Identifiers from Subset-26 ==
 
 TODO Moritz will communicate the naming convention of his tool.
 
