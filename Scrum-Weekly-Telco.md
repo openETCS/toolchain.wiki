@@ -2,8 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **09.10.2014** 
- - SysML2ScadeSuite plugin status
+* **23.10.2014** 
+ - Groom Tracebility
+ - Overview Diagram
  
 
 _______________________
