@@ -1,5 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 20 (6-October-2014 - 17-October-2014)
+
+## Weekly Activities (17-Sep-2014)
+
+* **Scrum of Scrum:** As most of you know Peter worked hard to create a new Scrum-of-Scrum process, which will make communication within WPs more transparent, and will align how individual WPs work.  [The process has been published](https://github.com/openETCS/product-backlog/wiki/Scrum-of-scrum-process).
+* **WP7 Workshop in Munich:** We had a very constructive workshop on Wednesday in Munich, hosted by DB (thanks!).  All decisions have been recorded in the for of issues in the tracker. Outcomes were:
+  * **WP7 Product Backlog grooming:** As part of the Scrum-of-Scrum process, we have an overall [product backlog](https://github.com/openETCS/toolchain/issues), which we groomed, according to WP7 needs and aligned with our toolchain issue tracker.
+  * **Traceability high priority:** Traceability is the single most important issue for WP3, and also has high priority for WP4.  While we have some solutions in place, more features will need to be implemented, and the big picture is missing as well.  Cecile will lead this effort, to ensure that we have an overarching traceability architecture and swift implementation of the most important user stories.
+  * **Process Documentation.** Tools should support processes. We noted that it is an impediment for WP7 that the processes we are supposed to support are not always properly defined.  We extended [our documentation](https://github.com/openETCS/toolchain/wiki/Documentation) with a section on processes, and request processes to be documented there (keep in mind that we generate Eclipse Help and PDF from this).
+  * **Migration to Luna:** We could not find a reason to stick with Kepler, as the use of Scade Systems has been abandoned (only Scade Suite is used).  Therefore, we will initiate the migration to Luna.
+* **itea Proposal abandoned:** We started work on an itea proposal for a follow-up project.  Due to issues regarding consortium and timeline, this effort has been abandoned.  While this is not WP7-specific, tool development would have been a strong focus of that proposal.
+
 # Toolsprint 19 (22-September-2014 - 3-October-2014)
 
 ## Weekly Activities (25-Sep-2014)
