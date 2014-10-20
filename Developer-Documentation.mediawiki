@@ -37,10 +37,18 @@ The openETCS core product definition is made of the following project
 * documentation
 * basic tests description
 
-== Guidelines for licence and credit information ==
+== Guidelines for license and credit information ==
+A tool embeded into the toolchain must have an opensource  licence compatible with the the European 
+Union Public Licence (EUPL), Version 1.1.
 
-== Licence Template ==
-The licence should be stored as an html or a text file  in the root folder of each project, in a file named LICENSE.txt or .html.
+Note that using external tool into a unified GUI is not considered as a derivative work of the tool in used. Thus GPL tool may be included in the toolchain without having to change the toolchain license.
+
+Extra care must be take when developing new part of the tool chain, for example as mentioned by @astante :
+The LGPL is used for libraries that will be linked with a program. One example is the GNU Libc. If such a license would be GPL, then every C program compiled with gcc and which is linking against the libc would be derivative work, that must provide it source code. The LGPL basically grants the user to right to change the linked LGPL library with another version. If the program is dynamically linked, you can just distribute your binary. If your program is statically linked, the object files must be distributed, to allow the end user the change. A problem arise if library code is inlined or generated during compilation (e.g. C++ templates). For that reason, the GNU libstdc++ library is not under the LGPL but under GCC Runtime Library Exception.
+
+
+== License Template ==
+The license should be stored as an html or a text file  in the root folder of each project, in a file named LICENSE.txt or .html.
 <source>
 /*
  * Copyright (c) 2014 [NAME OF THE OTIGINAL AUTHOR OR AUTHORS]
@@ -62,7 +70,7 @@ The licence should be stored as an html or a text file  in the root folder of ea
  */
 </source>
 
-== Licence template for Eclipse new feature ==
+== License template for Eclipse new feature ==
 For a new feature or plug-in in eclipse platform the following information should be provided in the feature.xml file:
 *   Feature Description (optional url and text)
 *   Copyright Notice (optional url and text)
