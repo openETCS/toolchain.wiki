@@ -4,6 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **23.10.2014** 
  - Groom US-Luna-Migration
+ - Groom Scade API
  - Groom US-Traceability
  - Overview Diagram
  
