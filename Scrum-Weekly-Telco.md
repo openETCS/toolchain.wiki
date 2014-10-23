@@ -3,10 +3,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **23.10.2014** 
- - Groom US-Luna-Migration
- - Groom Scade API
- - Groom US-Traceability
- - Overview Diagram
+ - Status US-Luna-Migration
+ - Status Scade API
+ - Groom US-Latex-Traceability
+ - Groom US-SysML-Traceability
+
  
 
 _______________________
@@ -35,6 +36,12 @@ _______
 
 
 ### Passed event
+
+* **23.10.2014** 
+ - Groom US-Luna-Migration
+ - Groom Scade API
+ - Groom US-Traceability
+ - Overview Diagram
 
 * **09.10.2014** 
  - SysML2ScadeSuite plugin status
