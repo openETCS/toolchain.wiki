@@ -2,7 +2,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **23.10.2014** 
+* **27.10.2014** 
  - Status US-Luna-Migration
  - Status Scade API
  - Groom US-Latex-Traceability
