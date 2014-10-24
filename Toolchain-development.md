@@ -1,4 +1,22 @@
 # Sprint Activity Log
+## [Tool Sprint 21 (Ends 31-10-14)](https://github.com/openETCS/toolchain/issues?milestone=25&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      |  | | 
+LAAS     | |  | 
+SQS      | |  | 
+Rostock  | |  | 
+TWT      | |  | 
+FhG      | | |
+enseeiht | |  | 
+FM       | 40h |  | 
+Uni Bremen | | |
+ERTMS S. | |  | 
+Systerel |  |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
 
 
 ## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/issues?milestone=24&state=closed)
