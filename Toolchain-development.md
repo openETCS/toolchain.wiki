@@ -8,7 +8,7 @@ LAAS     | |  |
 SQS      | |  | 
 Rostock  | |  | 
 TWT      | |  | 
-FhG      | | |
+FhG      | 50h | | SCADE Integration, SysML Constraints
 enseeiht | |  | 
 FM       | 40h |  | 
 Uni Bremen | | |
@@ -28,7 +28,7 @@ LAAS     | |  |
 SQS      | |  |  Qualification Plan. Test Plan
 Rostock  | |  | 
 TWT      | |  | Qualification Plan
-FhG      |  |  | SCADE Integration
+FhG      | 50h  |  | SCADE Integration
 enseeiht | |  | 
 FM       |  |  | 
 Uni Bremen | 15h| | Task organization 
@@ -44,7 +44,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 50h | | Integrating SysML2B transfo (#422)
 TWT      | |  | Qualification Plan
-FhG      |  |  | SCADE Integration
+FhG      | 50h |  | SCADE Integration
 FM       |  40h | 40h | 
 UniBremen |20h | | Qualification Plan and Task organization
 
