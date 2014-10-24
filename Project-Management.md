@@ -1,5 +1,16 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 21 (20-October-2014 - 31-October-2014)
+
+## Weekly Activities (24-Sep-2014)
+
+* **Scrum of Scrum:** The [new Scrum of Scrum process](https://github.com/openETCS/product-backlog/wiki/Scrum-of-scrum-process) was received positively and is currently being implemented by WP7 and WP4.  We hope other WPs will follow.
+* **Toolchain Release:** Cecile published [OpenETCS Milestone 20](https://github.com/openETCS/toolchain/releases/tag/v1.0.M20), please check it out.  Thanks!
+* **Modeling redundancies and toolchain discontinuity:** In Munich, we [documented the ongoing modeling activities](https://github.com/openETCS/governance/blob/master/scrumMeetings/WP7-Toolchain/Figures/CR%20WP7%20141015.pdf?raw=true) (thanks Véronique). This created two large problems: (1) the modeling team is doing a lot of redundant work (using Papyrus and Scade Suite, respectively); and by essentially abandoning Scade System, we do not have a link between Papyrus and Scade any more.  We started to tackle this in Thursday's Scrum meeting.  Cecile is taking the lead.
+* **Subset-26 parser and identifiers:** Moritz Dorka, a student who is currently implementing a Word-to-ReqIF transformer, made significant progress that he presented in Munich.  Particularly important is the generation of unique IDs, which he documented and everybody is invited to review.
+* **Budget:** Please remember to fill out the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).  Note that we discovered significantly discrepancies between these numbers and those reported to itea (see activities of 12-Sep-2014).  We already brought these to the attention of the partners and project office. We now escalated to both itea and BMBF.
+* **Budget planning 2015:** I will soon initiate budget planning for 2015.  On the one hand, we'll have to stretch our budget due to the 6 month project extension.  But as outlined above, a lot of WP7 partners seem to have used up less budget then pledged.
+
 # Toolsprint 20 (6-October-2014 - 17-October-2014)
 
 ## Weekly Activities (17-Sep-2014)
