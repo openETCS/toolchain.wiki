@@ -3,8 +3,6 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **27.10.2014** 
- - Status US-Luna-Migration
- - Status Scade API
  - Groom US-Latex-Traceability
  - Groom US-SysML-Traceability
 
@@ -26,6 +24,9 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
+* **29.10.2014** 
+ - Status US-Luna-Migration
+ - Status Scade API
 
 
 
