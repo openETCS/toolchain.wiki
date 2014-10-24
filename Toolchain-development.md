@@ -25,19 +25,10 @@ Alstom | |  |
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 50h | | Integrating SysML2B transfo (#422)
-LAAS     | |  | 
-SQS      | |  |  
-Rostock  | |  | 
 TWT      | |  | Qualification Plan
 FhG      |  |  | SCADE Integration
-enseeiht | |  | 
-FM       |  |  | 
+FM       |  40h | 40h | 
 UniBremen |20h | | Qualification Plan and Task organization
-ERTMS S. | |  | 
-Systerel |  |  | 
-ESource  | |  | 
-Inst. Telecom | |  | 
-Alstom | |  | 
 
 ## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=22&state=closed)
 
