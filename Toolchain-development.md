@@ -11,7 +11,7 @@ TWT      | |  |
 FhG      | 50h | | SCADE Integration, SysML Constraints
 enseeiht | |  | 
 FM       | 40h |  | 
-Uni Bremen |30h | | Task organization
+Uni Bremen |40h | | Task organization
 ERTMS S. | |  | 
 Systerel |  |  | 
 ESource  | |  | 
