@@ -16,7 +16,7 @@ LAAS|0.5|0.5
 EclipseSource|0.1|0.1
 ERTMS Solutions|0.5|0
 Formal Mind|0.5|0.5|0.5|0.5| WP leadership; introduction of WP7-processes; organization of two workshops; implementation of a traceability plug-in, including tests and documentation; 
-Fraunhofer|0.34|0.04
+Fraunhofer|0.34|0.04 | | | Implementation of DataDictionary (Registration of UML Library, Transformation from Bitwalker XML to UML Model). Implementation and Documentation of SysML Constraint Checker. Implementation of an early version of a SysML to B Transformation (later abandoned in favor for SysML to Scade Transformation). Development of SysML to Scade transformation (ongoing work). Providing training for developing SysML constraint checks and git workflow.
 Institut Mines-Télécom|0.1|0.2
 enseehit|0.4|0.9
 Mitsubishi Electric|0.34|0.33
