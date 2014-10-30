@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 21 (20-October-2014 - 31-October-2014)
 
+## Weekly Activities (30-Sep-2014)
+
+* **WP7 Sprints on Tuesday and Thursday:** After the summer we are back to [two sprints a week](https://github.com/openETCS/toolchain/wiki/Scrum-Weekly-Telco).  We had some inconsistent gotoMeeting information posted, which we will fix.  Please attend those meetings which cover your activities.  Also, if you need a session for your WP7-related activities, please coordinate with Cecile.
+* **Scrum of Scrum:** The [new Scrum of Scrum process](https://github.com/openETCS/product-backlog/wiki/Scrum-of-scrum-process) was received positively and is currently being implemented.  The first overall backlog grooming session will take place next Friday (WP leaders only).
+* **Resources for 2014:** As you are aware, we have resource issues in WP7, which have been escalated to the project office, cluster leaders, and itea.  In the meantime, I started planning for 2015.  So [please document your spent 2014 resources and planned 2015 resources](https://github.com/openETCS/toolchain/wiki/Resources) by **November 7, 2014**.
+
 ## Weekly Activities (24-Sep-2014)
 
 * **Scrum of Scrum:** The [new Scrum of Scrum process](https://github.com/openETCS/product-backlog/wiki/Scrum-of-scrum-process) was received positively and is currently being implemented by WP1, WP4 and WP7.  We hope other WPs will follow.
