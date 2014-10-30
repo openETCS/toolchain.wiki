@@ -3,7 +3,7 @@
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      |  | | 
+CEA      | 20h | 30h | Working on Luna migration (#376 & #446) & Build issues (#445)
 LAAS     | |  | 
 SQS      | |  | 
 Rostock  | |  | 
@@ -23,7 +23,7 @@ Alstom | |  |
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 50h | | Integrating SysML2B transfo (#422)
+CEA      | 50h | 30h| Integrating SysML2B transfo (#422) & Luna migration (#376)
 LAAS     | |  | 
 SQS      | |  |  Qualification Plan. Test Plan
 Rostock  | |  | 
@@ -42,7 +42,7 @@ Alstom | |  |
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 50h | | Integrating SysML2B transfo (#422)
+CEA      | 50h | 30 h| Integrating SysML2B transfo (#422)
 TWT      | |  | Qualification Plan
 FhG      | 50h |  | SCADE Integration
 FM       |  40h | 40h | 
