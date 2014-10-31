@@ -9,6 +9,6 @@
 |[D7.1] (../blob/master/T7.1/D7.1/D7.1.pdf) | _In construction_ |
 | [Software development plan](https://github.com/openETCS/toolchain/blob/master/T7.3/DevelopmentPlan/WP7-ToolChainDevelpmentPlan.pdf) | _In construction_ |
 | [Tool Chain Design Specification](https://github.com/openETCS/toolchain/blob/master/T7.3/ToolChainArchitecture/WP7-Toolchain_architecture.pdf) | _Abandoned_ for wiki|
-| [D7.3](https://github.com/openETCS/toolchain/blob/master/T7.3/D7.3/oetcs_qualification_process.pdf) | _In Review_|
+| [D7.3](https://github.com/openETCS/toolchain/blob/master/T7.3/Deliverables/D7.3.pdf) |**Final**|
 | [D7.4](../blob/master/T7.3/D7.4): OpenETCS 1st release| **Final**
 | [WP7 Test Plan](https://github.com/openETCS/toolchain/tree/master/T7.3/TestPlan/OpenETCS_Toolchain_TestPlan.pdf) | _In Review_|
