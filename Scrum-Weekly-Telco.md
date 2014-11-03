@@ -6,7 +6,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
  - Status US-Luna-Migration
  - Status Scade API
  - Groom US-Latex-Traceability
- - Groom US-SysML-Traceability
+
 
  
 
