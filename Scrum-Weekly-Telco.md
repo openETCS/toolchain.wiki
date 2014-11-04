@@ -2,10 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **04.11.2014** 
- - Status US-Luna-Migration
- - Status Scade API
- - Groom US-Latex-Traceability
+* **11.11.2014** 
+ - Groom US-DataDictionary
+
 
 
  
@@ -29,7 +28,8 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 * **06.11.2014** 
- - Groom US-Latex-Traceability
+ - Groom US-DataDictionary
+ - Status on Defiing requirements ID
  - Groom US-SysML-Traceability
 
   
@@ -38,6 +38,11 @@ _______
 
 
 ### Passed event
+
+* **04.11.2014** 
+ - Status US-Luna-Migration -> still problem with the API
+ - Status Scade API -> we need an official statement from Esterel
+ - Groom US-Latex-Traceability -> wait for stable ID's
 
 * **23.10.2014** 
  - Groom US-Luna-Migration
