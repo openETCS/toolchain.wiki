@@ -2,11 +2,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **11.11.2014** 
+* **06.11.2014** 
  - Groom US-DataDictionary
-
-
-
+ - Status on Defiing requirements ID
+ - Groom US-SysML-Traceability
+ 
  
 
 _______________________
@@ -26,11 +26,9 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-
-* **06.11.2014** 
+* **11.11.2014** 
  - Groom US-DataDictionary
- - Status on Defiing requirements ID
- - Groom US-SysML-Traceability
+ - Status on the Build system
 
   
 
