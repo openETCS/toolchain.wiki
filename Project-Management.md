@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 22 (03-October-2014 - 14-October-2014)
+
+## Weekly Activities (6-Sep-2014)
+
+* **Munich Workshop:** Due to the workshop in Munich the Friday telco is cancelled.
+* **Resources for 2014:** In order to properly plan our activities next year, [please document your spent 2014 resources and planned 2015 resources](https://github.com/openETCS/toolchain/wiki/Resources) by **November 7, 2014**.  I am aware that some partners cannot commit to numbers, as some French cluster issues are being resolved.
+* **Scrum of Scrum:** Jonas will help building the infrastructure for our scrum of scrum process that is currently being rolled out.  We will make sure that the new process will not create additional burden for the partners doing the work.
+* **Traceability:** Even though we are not done yet with backlog grooming, it is already clear that traceability will be a high priority topic.  Moritz published the format for the Subset-26 IDs, and we reevaluate ReqCycle to see whether it is now fit for use.
+
 # Toolsprint 21 (20-October-2014 - 31-October-2014)
 
 ## Weekly Activities (30-Sep-2014)
