@@ -2,11 +2,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **06.11.2014** 
- - Groom US-DataDictionary
- - Status on Defiing requirements ID
- - Groom US-SysML-Traceability
- 
+* **13.11.14**
+ - (US-Traceability) Import Subset-026 into Req-IF form
+ - (US-DataDictionary) WP3 Data dictionary Process
+ - (US-SysMLTraceability) Status on the PROR-Papyrus Proxy 
  
 
 _______________________
@@ -26,8 +25,8 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-* **11.11.2014** 
- - Groom US-DataDictionary
+* **18.11.2014** 
+ - ReqCycle evaluation
  - Status on the Build system
 
   
@@ -37,6 +36,10 @@ _______
 
 ### Passed event
 
+* **06.11.2014** 
+ - Groom US-DataDictionary -> Need WP3 to explicit their process / Need some checks
+ - Status on Defining requirements ID -> To be Included  into the documentation/ Need a Req-IF format
+ 
 * **04.11.2014** 
  - Status US-Luna-Migration -> still problem with the API
  - Status Scade API -> we need an official statement from Esterel
