@@ -1,6 +1,13 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Toolsprint 22 (03-October-2014 - 14-October-2014)
+# Toolsprint 22 (03-October-2014 - 21-October-2014)
+
+## Weekly Activities (13-Sep-2014)
+
+* **Sprint Extension:** Due to Cecile's vacation (and low activity), I extended the sprint by one week.
+* **All Unit Tests Green again:** We had some broken unit tests in the traceability plug-in, caused by the Papyrus integration.  They have been fixed.
+* **Resources for 2014:** I need your [spent 2014 resources and planned 2015 resources](https://github.com/openETCS/horizon2020-management/wiki/WP7-Resources) in order to plan the remainder of the project.  Currently, I have only 4 out of 16 responses.  We have to wait for the French cluster issues to be worked out, but once this is done, please fill out your information asap.
+* **Scrum of Scrum:** We're progressing slowly, as it is hard to find time for all stakeholders.  I believe WP3, WP4 and WP7 all provided there user stories, what's missing is the joint grooming of the overall product backlog.
 
 ## Weekly Activities (6-Sep-2014)
 
