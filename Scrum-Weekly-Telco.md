@@ -4,13 +4,13 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **18.11.14**
  - (US-DataDictionary) WP3 Data dictionary Process Support
-   - Status
-   - What is missing ?
-   - Documentation Status
+    * Status
+    * What is missing ?
+    * Documentation Status
  - (US-Luna-Migation) 
-   - Status
-   - Release date
-   - Test Process 
+    * Status
+    * Release date
+    * Test Process 
  
  
 
