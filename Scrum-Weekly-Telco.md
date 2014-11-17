@@ -2,10 +2,16 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **13.11.14**
- - (US-Traceability) Import Subset-026 into Req-IF form
- - (US-DataDictionary) WP3 Data dictionary Process
- - (US-SysMLTraceability) Status on the PROR-Papyrus Proxy 
+* **18.11.14**
+ - (US-DataDictionary) WP3 Data dictionary Process Support
+   - Status
+   - What is missing ?
+   - Documentation Status
+ - (US-Luna-Migation) 
+   - Status
+   - Release date
+   - Test Process 
+ 
  
 
 _______________________
@@ -23,11 +29,11 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-
-
-* **18.11.2014** 
+* **20.11.2014**  
  - ReqCycle evaluation
- - Status on the Build system
+ - (US-Traceability) Import Subset-026 into Req-IF form
+- (US-SysMLTraceability) Status on the PROR-Papyrus Proxy 
+
 
   
 
@@ -36,6 +42,11 @@ _______
 
 ### Passed event
 
+
+**13.11.14** CANCELED
+ - (US-Traceability) Import Subset-026 into Req-IF form
+ - (US-DataDictionary) WP3 Data dictionary Process
+ - (US-SysMLTraceability) Status on the PROR-Papyrus Proxy 
 * **06.11.2014** 
  - Groom US-DataDictionary -> Need WP3 to explicit their process / Need some checks
  - Status on Defining requirements ID -> To be Included  into the documentation/ Need a Req-IF format
