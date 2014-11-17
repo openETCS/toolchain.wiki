@@ -48,7 +48,7 @@ Using imported packages is simpler. The only constraint here is to save all mode
 
 ## The workflow
 
-The workflow is easy to follow, but conflicts often arise. Then they has to be resolved which is much more difficult. For conflict resolution we propose **EMFCompare** which is allows for comparing and merging EMF models.
+The workflow is easy to follow, but conflicts can arise. For conflict resolution we propose **EMFCompare** which allows for comparing and merging EMF models.
 
 ![data dictionary user workflow](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/user_model_datadictionary_workflow.png)
 
