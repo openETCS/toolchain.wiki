@@ -2,15 +2,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **18.11.14**
- - (US-DataDictionary) WP3 Data dictionary Process Support
-    * Status
-    * What is missing ?
-    * Documentation Status
- - (US-Luna-Migation) 
-    * Status
-    * Release date
-    * Test Process 
+* **20.11.2014**  
+ - (US-Traceability) ReqCycle evaluation
+ - (US-Traceability) Import Subset-026 into Req-IF form
+ - (US-Traceability) Status on the PROR-Papyrus Proxy 
+ - (US-Luna-Migration) Matthieu will propose a release plan
  
  
 
@@ -29,7 +25,7 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **20.11.2014**  
+* **25.11.2014**  
  - ReqCycle evaluation
  - (US-Traceability) Import Subset-026 into Req-IF form
 - (US-SysMLTraceability) Status on the PROR-Papyrus Proxy 
@@ -42,7 +38,18 @@ _______
 
 ### Passed event
 
-
+* **18.11.14**
+ - (US-DataDictionary) WP3 Data dictionary Process Support
+-> Lukasz  will clean the documentation and propose a clean process
+    * Status
+    * What is missing ?
+    * Documentation Status
+ - (US-Luna-Migation) 
+-> Matthieu will propose a luna release process
+->  Major show-stoppers:
+   * Are we sure that Scade system will not come back
+   * We need a clear status on the Scade API
+    
 **13.11.14** CANCELED
  - (US-Traceability) Import Subset-026 into Req-IF form
  - (US-DataDictionary) WP3 Data dictionary Process
