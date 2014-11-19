@@ -1,29 +1,50 @@
-## Description
+# The Data Dictionary
+
+The Data Dictionary contain information from the SRS that should be shared between all created modeling artifacts. A way to make such shared data available is to create a SysML package which contains all the information of the Data Dictionary. A SysML Model could import such a package and then reuse all the contents of the Data Dictionary.
+
+This approach is already used in Eclipse to make primitive types of Java, Ecore, SysML, and XML available. 
+
+## Pros
++ Use of standard UML mechanisms makes it easier to use the artifacts with other tools e.g. other UML Modeler
++ Checks can be easily written to ensure for example that only data types from the Data Dictionary are used
++ Editor for the Data Dictionary already exists (Papyrus) and new entries can easily be added (Project members have already experience with Papyrus modelling)
+
+## Cons
+- Probably not every aspect can be described with plain SysML, however a profile or comments could be used, which adds missing information (e.g. value range)
+
+# Data dictionary model and general flow
+
+The initial model is automatically generated from Bitwalker version of subsets 26-7, 26-8 of the specification. The transformation is provide as standalone plugins. This is a _one-shot transformation_, once the model is used in production replacing it may result in many manual rewiring in user models. Regenerating this model often is bad practice.
+
+Moreover, user should add their own types to the data dictionary we recommend to use a distinct package in case regeneration has to be performed. this way we can easily extract user defined types from generated ones.
+ 
+The following image shows how the workflow should look like, for more detailed workflow refer to [this page](https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow)
+
+![][flow]
+
+# The Plugin (Not used)
 This plugin contains the data dictionary plugin which contains data stuctures, variables, messages, etc. from the ETCS System Requirements Specificaiton (SRS). The plugin registers a SysML model, which contains the information from the SRS. After import, the SysML model is available as a SysML library.
 
-## Plugins
 The plugin consists of the following parts:
 <pre>
 org.openetcs.datadictionary
 org.openetcs.datadictionary.feature
 </pre>
 
-## Usage
-
-**DEPRECATED no used**
+## Usage (Not used)
 
 To use the plugin, right click on the SysML model from the Papyrus model explorer and select `Import > Import Registered Package`. The select `openETCSDataDictionary`.
 
 ![][datadictionary]
 
-## Transformation
+# Transformation
 There are standalone plugins that generate a Papyrus project containing the data dictionary SysML model file from the Bitwalker XML files. The tools are 
 * `org.openetcs.datadictionary.transform` which implements the transformation;
 * `org.openetcs.datadictionary.transform.ui`  which provides a UI to select models and run the transformation.
 
 These plugins can be found in the standalone folder of this repository. To generate the Project add the plugins to `org.openetcs.datadictionary.feature`, launch the OpenETCS tool, and use the tool bar button or data dictionary menu. The project will be created in the workspace.
 
-## Links
+# Links
 * [Development Page](Data-Dictionary-Plugin-Development)
 * [Data Dictionary Specification Page](Data-Dictionary-Design-Specification)
 * [Original Proposal](Integration-of-Data-Dictionary-into-Papyrus)
@@ -34,11 +55,11 @@ These plugins can be found in the standalone folder of this repository. To gener
 
 [datadictionary]: https://raw.github.com/wiki/openetcs/toolchain/images/data-dictionary.png "Data Dictionary selection"
 
-## Transformation feedback: inconsistencies
+# Transformation feedback: inconsistencies
 
 The following warnings were generated during the transformation of subset 26-7.
 
-### Missing units
+## Missing units
 
     [W] L_MESSAGE min val has no unit ( 0 )
     [W] L_MESSAGE max val has no unit ( 1023 )
@@ -91,7 +112,7 @@ The following warnings were generated during the transformation of subset 26-7.
     [W] T_TIMEOUTRQST min val has no unit ( 0 )
     [W] T_TIMEOUTRQST max val has no unit ( 1022 )
 
-### Harmless inconsistencies resolved by the tool
+## Harmless inconsistencies resolved by the tool
 
     [W] inconsistency in units for variable D_ADHESION casting 0 form cm to km
     [W] inconsistency in units for variable D_AXLELOAD casting 0 form m to km
@@ -160,4 +181,4 @@ The following warnings were generated during the transformation of subset 26-7.
     [W] inconsistency in units for variable V_MAXTRAIN casting 0 form null to km/h
     [W] inconsistency in units for variable V_TRAIN casting 0 form null to km/h
 
-
+[flow]: https://raw.github.com/wiki/astante/openetcs-sysml-to-b/images/openetcs-flow-datadictionary.png
