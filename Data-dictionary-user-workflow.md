@@ -1,4 +1,4 @@
-This page proposes a user workflows for data dictionary.
+This page proposes a user workflows for data dictionary. The accepted proposition is [Using imported user packages](https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow#accepted-using-imported-user-packages).
 
 # (Rejected) Using registered packages for data dictionary
 
