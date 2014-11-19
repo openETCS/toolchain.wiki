@@ -8,31 +8,15 @@
 
 == Data Dictionary ==
 
-This plugin contains the data dictionary plugin which contains data structures, variables, messages, etc. from the ETCS System Requirements Specification (SRS). The plugin registers a UML model, which contains the information from the SRS. After registration, the UML model is available as a UML library.
+The Data Dictionary contains information from the SRS that should be shared between all created modeling artifacts. A way to make such shared data available is a SysML package which contains all the information of the Data Dictionary. A SysML Model can import this package and then reuse all of its contents.
 
-=== Plugins ===
-The plugin consists of the following parts:
-<pre>
-org.openetcs.datadictionary
-org.openetcs.datadictionary.feature
-</pre>
+The initial model is automatically generated from Bitwalker (XML) version of subsets 26-7, 26-8 of the specification. A [https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Plugin#transformation transformation] is provided as standalone plugins. This is a one-shot transformation, once the model is used in production replacing it may result in many manual rewiring in user models. ''Regenerating this model often is bad practice''.
 
-=== Usage ===
-To use the plugin, right click on the SysML model from the Papyrus model explorer and select <tt>Import | Import Registered Package</tt>. The select <tt>openETCSDataDictionary</tt>.
+The current Data Dictionary model is [https://raw.github.com/wiki/openetcs/toolchain/data/DataDictionary.zip DataDictionary.zip].
 
-[[https://raw.github.com/wiki/openetcs/toolchain/images/data-dictionary.png]]
+Users should add their own types to the data dictionary, we recommend to use a distinct package in case regeneration has to be performed. This way we can easily extract user defined types from generated ones.
 
-=== Transformation ===
-There is a standalone application that generates the <tt>.uml</tt> file from the Bitwalker XML files. The tool <tt>org.openetcs.datadictionary.transform</tt> can be found in the standalone folder of this repository. To generate the <tt>.uml</tt> file just execute it as a standalone Java application. The generated <tt>.uml</tt> file is saved into the <tt>/generated</tt> folder.
-
-=== Further Links ===
-* [https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Plugin-Development/ Data Dictionary Plugin Development]
-* [https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Design-Specification Data Dictionary Design Specification]
-* [https://github.com/openETCS/toolchain/wiki/Integration-of-Data-Dictionary-into-Papyrus Integration-of-Data-Dictionary-into-Papyrus] (Original Proposal)
-* [https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf D2.4 OpenETCS Methods: Definition of the methods used to perform the formal description]
-* [https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary]
-* [https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary.feature]
-* [https://github.com/openETCS/toolchain/tree/master/tool/standalone/org.openetcs.datadictionary.transform]
+For more details refer to page [https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Plugin Data-Dictionary-Plugin], for user workflow refer to page [https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow Data-dictionary-user-workflow].
 
 == (TODO) Requirements naming ==
 
