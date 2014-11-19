@@ -1,5 +1,5 @@
 ## Description
-This plugin contains the data dictionary plugin which contains data stuctures, variables, messages, etc. from the ETCS System Requirements Specificaiton (SRS). The plugin registers a UML model, which contains the information from the SRS. After registration, the UML model is available as a UML library.
+This plugin contains the data dictionary plugin which contains data stuctures, variables, messages, etc. from the ETCS System Requirements Specificaiton (SRS). The plugin registers a SysML model, which contains the information from the SRS. After import, the SysML model is available as a SysML library.
 
 ## Plugins
 The plugin consists of the following parts:
