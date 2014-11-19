@@ -1,3 +1,5 @@
+_This page was used as iterative steps to get to the Data dictionary we have now, some information may be out of date._
+
 The current implementation of the Data Dictionary consists of Primitive Data Types which are transformed from the Bitwalker XML. Additional information that shall be capture is (if applicable):
 
 * Minimum valid value
