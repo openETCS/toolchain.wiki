@@ -9,6 +9,7 @@ org.openetcs.datadictionary.feature
 </pre>
 
 ## Usage
+**DEPRECATED no used**
 To use the plugin, right click on the SysML model from the Papyrus model explorer and select `Import > Import Registered Package`. The select `openETCSDataDictionary`.
 
 ![][datadictionary]
