@@ -18,9 +18,9 @@ The initial model is automatically generated from Bitwalker version of subsets 2
 
 Moreover, user should add their own types to the data dictionary we recommend to use a distinct package in case regeneration has to be performed. This way we can easily extract user defined types from generated ones.
  
-The following image shows how the workflow should look like, for more detailed workflow refer to [this page](https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow)
+For more detailed workflow refer to [this page](https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow)
 
-![][flow]
+
 
 # The Plugin (Not used)
 This plugin contains the data dictionary plugin which contains data stuctures, variables, messages, etc. from the ETCS System Requirements Specificaiton (SRS). The plugin registers a SysML model, which contains the information from the SRS. After import, the SysML model is available as a SysML library.
