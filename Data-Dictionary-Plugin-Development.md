@@ -240,5 +240,3 @@ The actual implementation produces a model for subset 026-7. This section shows 
 ![Q_GDIR](https://raw.github.com/wiki/openetcs/toolchain/images/umlscade-q_gdir.png)
 
 We can see that many attributes are stored as comments, this is mainly due to SCADE importer limitations. Moreover this model is simple and has few structural constraints. Some of these comments can be transformed into static attributes but we have no knowledge how this will be handled by SCADE system, and because they are comments in the SCADE example we did the same.
-
-#### What is lacking: apply SysML profile on the model, use SysML stereotypes on some elements, maybe use \<\<Dimension\>\> and \<\<Unit\>\> to annotate minimal and maximal values (this implies that these values will be generated as static fields).
