@@ -42,7 +42,17 @@ There are standalone plugins that generate a Papyrus project containing the data
 * `org.openetcs.datadictionary.transform` which implements the transformation;
 * `org.openetcs.datadictionary.transform.ui`  which provides a UI to select models and run the transformation.
 
-These plugins can be found in the standalone folder of this repository. To generate the Project add the plugins to `org.openetcs.datadictionary.feature`, launch the OpenETCS tool, and use the tool bar button or data dictionary menu. The project will be created in the workspace.
+These plugins can be found in the standalone folder of this repository. To generate the Project add the plugins to `org.openetcs.datadictionary.feature`, launch the OpenETCS tool, then:
+
+1. use the tool bar button or data dictionary menu:
+
+    ![][datadictionary-transform-button]
+2. select subsets to transform:
+
+    ![][datadictionary-transform-window]
+3. inspect produced model:
+
+    ![][datadictionary-transform-model]
 
 # Links
 * [Development Page](Data-Dictionary-Plugin-Development)
@@ -182,3 +192,6 @@ The following warnings were generated during the transformation of subset 26-7.
     [W] inconsistency in units for variable V_TRAIN casting 0 form null to km/h
 
 [flow]: https://raw.github.com/wiki/astante/openetcs-sysml-to-b/images/openetcs-flow-datadictionary.png
+[datadictionary-transform-button]: https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/data-dictionary-transform-button.png
+[datadictionary-transform-window]: https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/data-dictionary-transform-window.png
+[datadictionary-transform-model]: https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/data-dictionary-transform-model.png
