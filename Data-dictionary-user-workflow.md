@@ -44,15 +44,17 @@ This update site is part of the user git repository. It allows for local updates
 
 # (Accepted) Using imported user packages
 
-Using imported packages is simpler. The only constraint here is to save all models before modifying a registered package, otherwise modifications will be discarded.
+Using imported packages is simpler. The only constraint here is to save all models before modifying an imported package, otherwise modifications will not be propagated.
 
 ## The workflow
 
-The workflow is easy to follow, but conflicts can arise. For conflict resolution we propose **EMFCompare** which allows for comparing and merging EMF models.
+The workflow is based on EMF compare tool, is easy to follow, but conflicts can arise (concurrent modifications on same objects). For conflict resolution we propose EMF Compare tool which allows for comparing and merging EMF models.
+
+The workflow is an usual process using git. First users pull the remote to have a version of the workspace that is up to date. Then they make their changes, commit the changes to their local repository and fetch upstream to get changes (if any) from the remote repository. Then there are two possibilities, there are no conflicts so the user can push his changes, otherwise he has to resolve conflicts first.
 
 ![data dictionary user workflow](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/user_model_datadictionary_workflow.png)
 
-## Conflict resolution
+If there are conflicts a dialog box pops up and asks what to do, the way to precise is depicted in the picture below.
 
 ![conflict resolution](https://raw.githubusercontent.com/wiki/openetcs/toolchain/images/user_model_datadictionary_conflicts.png)
 
