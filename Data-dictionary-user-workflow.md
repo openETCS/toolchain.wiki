@@ -1,6 +1,6 @@
 This page proposes a user workflows for data dictionary.
 
-# Using registered packages for data dictionary
+# **(_Rejected_)** Using registered packages for data dictionary
 
 ## Pros: 
 
@@ -42,7 +42,7 @@ This update site is part of the user git repository. It allows for local updates
 * The git repository may bloat up because we store binaries.
 
 
-# Using imported user packages
+# **(_Accepted_)** Using imported user packages
 
 Using imported packages is simpler. The only constraint here is to save all models before modifying a registered package, otherwise modifications will be discarded.
 
