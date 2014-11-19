@@ -16,7 +16,7 @@ This approach is already used in Eclipse to make primitive types of Java, Ecore,
 
 The initial model is automatically generated from Bitwalker version of subsets 26-7, 26-8 of the specification. The transformation is provide as standalone plugins. This is a _one-shot transformation_, once the model is used in production replacing it may result in many manual rewiring in user models. Regenerating this model often is bad practice.
 
-Moreover, user should add their own types to the data dictionary we recommend to use a distinct package in case regeneration has to be performed. this way we can easily extract user defined types from generated ones.
+Moreover, user should add their own types to the data dictionary we recommend to use a distinct package in case regeneration has to be performed. This way we can easily extract user defined types from generated ones.
  
 The following image shows how the workflow should look like, for more detailed workflow refer to [this page](https://github.com/openETCS/toolchain/wiki/Data-dictionary-user-workflow)
 
