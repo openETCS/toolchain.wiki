@@ -1,1 +1,0 @@
-Migrated to: https://github.com/openETCS/dataDictionary-Tool-Development/wiki
