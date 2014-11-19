@@ -14,7 +14,11 @@ To use the plugin, right click on the SysML model from the Papyrus model explore
 ![][datadictionary]
 
 ## Transformation
-There is a standalone application that generates the `.uml` file from the Bitwalker XML files. The tool `org.openetcs.datadictionary.transform` can be found in the standalone folder of this repository. To generate the `.uml` file just execute it as a standalone Java application. The generated `.uml` file is saved into the `/generated` folder.
+There are standalone plugins that generate a Papyrus project containing the data dictionary SysML model file from the Bitwalker XML files. The tools are 
+* `org.openetcs.datadictionary.transform` which implements the transformation;
+* `org.openetcs.datadictionary.transform.ui`  which provides a UI to select models and run the transformation.
+
+These plugins can be found in the standalone folder of this repository. To generate the Project add the plugins to `org.openetcs.datadictionary.feature`, launch the OpenETCS tool, and use the tool bar button or data dictionary menu. The project will be created in the workspace.
 
 ## Links
 * [Development Page](Data-Dictionary-Plugin-Development)
