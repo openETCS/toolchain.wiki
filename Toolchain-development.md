@@ -1,6 +1,6 @@
 # Sprint Activity Log
 
-## [Tool Sprint 23 (Ends 05-Dec-14)](https://github.com/openETCS/toolchain/issues?milestone=27&state=closed)
+## [Tool Sprint 23 (Ends 05-Dec-14)](https://github.com/openETCS/toolchain/issues?milestone=26&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -19,7 +19,7 @@ ESource  | |  |
 Inst. Telecom | |  | 
 Alstom | |  | 
 
-## [Tool Sprint 22 (Ends 21-11-14)](https://github.com/openETCS/toolchain/issues?milestone=26&state=closed)
+## [Tool Sprint 22 (Ends 21-11-14)](https://github.com/openETCS/toolchain/issues?milestone=25&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -38,7 +38,7 @@ ESource  | |  |
 Inst. Telecom | |  | 
 Alstom | |  | 
 
-## [Tool Sprint 21 (Ends 31-10-14)](https://github.com/openETCS/toolchain/issues?milestone=25&state=closed)
+## [Tool Sprint 21 (Ends 31-10-14)](https://github.com/openETCS/toolchain/issues?milestone=24&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -47,20 +47,18 @@ FhG      | 50h | | SCADE Integration, SysML Constraints
 FM       | 40h | 40h | WP7 Leadership
 Uni Bremen |40h | | Task organization
 
-## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/issues?milestone=24&state=closed)
+## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/issues?milestone=23&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | 50h | 30h| Integrating SysML2B transfo (#422) & Luna migration (#376)
-LAAS     | |  | 
 SQS      | |  |  Qualification Plan. Test Plan
-Rostock  | |  | 
 TWT      | |  | Qualification Plan
 FhG      | 50h  |  | SCADE Integration
 FM       | 40h | 40h | WP7 Leadership 
 Uni Bremen |40h| | Task organization and final Qualification Plan
 
-## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/issues?milestone=23&state=closed)
+## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/issues?milestone=22&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
@@ -70,7 +68,7 @@ FhG      | 50h |  | SCADE Integration
 FM       |  40h | 40h | 
 UniBremen |20h | | Qualification Plan and Task organization
 
-## [Tool Sprint 18 (Ends 19-09-14)](https://github.com/openETCS/toolchain/issues?milestone=22&state=closed)
+## Tool Sprint 18 (Ends 19-09-14)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
