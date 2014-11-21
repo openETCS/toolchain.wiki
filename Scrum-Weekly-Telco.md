@@ -24,6 +24,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 * **27.11.2014**  
 - Data dictionary status 
+- Marielle Feedback 
 
 
   
