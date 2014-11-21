@@ -1,23 +1,51 @@
 # Sprint Activity Log
-## [Tool Sprint 21 (Ends 31-10-14)](https://github.com/openETCS/toolchain/issues?milestone=25&state=closed)
+
+## [Tool Sprint 23 (Ends 05-Dec-14)](https://github.com/openETCS/toolchain/issues?milestone=27&state=closed)
 
 Partner  | Effort planned | Effort spent | Description (including issue references)
 -------- | -------------- | ------------ | ----------------------------------------
-CEA      | 20h | 30h | Working on Luna migration (#376 & #446) & Build issues (#445)
+CEA      | |  |
 LAAS     | |  | 
 SQS      | |  | 
 Rostock  | |  | 
 TWT      | |  | 
-FhG      | 50h | | SCADE Integration, SysML Constraints
+FhG      | |  |
 enseeiht | |  | 
-FM       | 40h |  | 
-Uni Bremen |40h | | Task organization
+FM       | 40h |  | WP7 Leadership 
+Uni Bremen | | |
 ERTMS S. | |  | 
 Systerel |  |  | 
 ESource  | |  | 
 Inst. Telecom | |  | 
 Alstom | |  | 
 
+## [Tool Sprint 22 (Ends 21-11-14)](https://github.com/openETCS/toolchain/issues?milestone=26&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | |  |
+LAAS     | |  | 
+SQS      | |  | 
+Rostock  | |  | 
+TWT      | |  | 
+FhG      | |  |
+enseeiht | |  | 
+FM       | 60h | 60h | WP7 Leadership 
+Uni Bremen | | |
+ERTMS S. | |  | 
+Systerel |  |  | 
+ESource  | |  | 
+Inst. Telecom | |  | 
+Alstom | |  | 
+
+## [Tool Sprint 21 (Ends 31-10-14)](https://github.com/openETCS/toolchain/issues?milestone=25&state=closed)
+
+Partner  | Effort planned | Effort spent | Description (including issue references)
+-------- | -------------- | ------------ | ----------------------------------------
+CEA      | 20h | 30h | Working on Luna migration (#376 & #446) & Build issues (#445)
+FhG      | 50h | | SCADE Integration, SysML Constraints
+FM       | 40h | 40h | WP7 Leadership
+Uni Bremen |40h | | Task organization
 
 ## [Tool Sprint 20 (Ends 17-10-14)](https://github.com/openETCS/toolchain/issues?milestone=24&state=closed)
 
@@ -29,14 +57,8 @@ SQS      | |  |  Qualification Plan. Test Plan
 Rostock  | |  | 
 TWT      | |  | Qualification Plan
 FhG      | 50h  |  | SCADE Integration
-enseeiht | |  | 
-FM       |  |  | 
+FM       | 40h | 40h | WP7 Leadership 
 Uni Bremen |40h| | Task organization and final Qualification Plan
-ERTMS S. | |  | 
-Systerel |  |  | 
-ESource  | |  | 
-Inst. Telecom | |  | 
-Alstom | |  | 
 
 ## [Tool Sprint 19 (Ends 03-10-14)](https://github.com/openETCS/toolchain/issues?milestone=23&state=closed)
 
