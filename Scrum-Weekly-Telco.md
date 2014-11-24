@@ -3,6 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **25.11.2014**  
+ - Scrum of scrum status
+ - (US-Traceability) Req-IF import status
  - (US-Traceability) ReqCycle evaluation
  
  
