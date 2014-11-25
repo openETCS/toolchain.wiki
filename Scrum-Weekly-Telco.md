@@ -2,11 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **25.11.2014**  
- - Scrum of scrum status
- - (US-Traceability) Req-IF import status
- - (US-Traceability) ReqCycle evaluation
- 
+ * **27.11.2014**  
+- Data dictionary status 
+- Marielle Feedback 
  
 
 _______________________
@@ -24,9 +22,9 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **27.11.2014**  
-- Data dictionary status 
-- Marielle Feedback 
+* **02.12.2014**  
+- New Build platform ? 
+- ReqCycle evaluation
 
 
   
@@ -35,6 +33,17 @@ _______
 
 
 ### Passed event
+
+
+* **25.11.2014**  
+ - Scrum of scrum status
+ -> In progress, some new sessions are coming
+ - (US-Traceability) Req-IF import status
+ -> In progress
+ -> WP3 neeeds some manual change of the requirements : Where to store the requirements data base ?
+ - (US-Traceability) ReqCycle evaluation
+ -> New branch wwith reqcycle will be available sson. Marielle and Cecile will experiments the use.
+
 * **20.11.2014**  
  - (US-Traceability) Import Subset-026 into Req-IF form
 -> first proposition sent
