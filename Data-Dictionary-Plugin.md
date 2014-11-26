@@ -62,6 +62,7 @@ These plugins can be found in the standalone folder of this repository. To gener
 * https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.datadictionary.feature
 * https://github.com/openETCS/toolchain/tree/master/tool/standalone/org.openetcs.datadictionary.transform
 * https://github.com/openETCS/toolchain/tree/master/tool/standalone/org.openetcs.datadictionary.transform.ui
+* [iterative steps and analysis of the Bitwalker](https://github.com/openETCS/toolchain/wiki/Data-Dictionary-Plugin-Development)
 
 [datadictionary]: https://raw.github.com/wiki/openetcs/toolchain/images/data-dictionary.png "Data Dictionary selection"
 
