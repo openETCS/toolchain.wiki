@@ -1,5 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 23 (24-Nov-2014 - 05-Dec-2014)
+
+## Weekly Activities (27-Sep-2014)
+* **New Release:** Cecile just released [openETCS v1.0.M22](https://github.com/openETCS/toolchain/releases/tag/v1.0.M22) - please give it a spin.  Unfortunately, the auto-update is still not working.
+* **Documentation:** Several partners complained about the lack of tool documentation.  We have a lot of documentation, but we acknowledge that it is not always easy to find, and there is room for improvement.  Having said that, please:
+  * If you have problems finding documentation that you think should be there, then please file an issue and assign it to Izaskun, who did a great job setting up our documentation infrastructure.
+  * Our main documentation is managed in gitHub: [Toolchain Documentation](https://github.com/openETCS/toolchain/wiki/Documentation).  You find this documentation also in Eclipse (Help|Help Contents), and as a PDF on the [openETCS Tool page](http://openetcs.org/tool/).
+  * All Eclipse-Projects that we use are also present in Eclipse (via Help|Help Contents).  This includes Papyrus, RMF (ProR) and git, amongst others.
+  * We are aware of existing process documentation, notably [D2.4](https://github.com/openETCS/requirements/blob/master/D2.4/D2_4.pdf?raw=true) and [D1.3.1](https://github.com/openETCS/governance/blob/master/QA%20Plan/D1.3.1_QA_Plan.pdf?raw=true).  We will look for ways of making this documentation more accessible.
+* **ITEA/ARTEMIS Co-Summit:** In March, there will be the Co-Summit.  It would be great is someone there could present the WP7 results.  Stefan will be there, but he has only limited bandwidth.
+* **Scrum of Scrum:**  There are a lot of grooming sessions going on right now, both within WPs, as well as between the WP leaders.  There is visible progress.  Once we're done with the overall product backlog, we will present the results.  In the meantime you can [have a look at the backlog at any time](https://github.com/openETCS/product-backlog/issues) to learn what's going on (we recommend to use [waffle.io](https://waffle.io/openETCS/product-backlog).
+
 # Toolsprint 22 (03-Nov-2014 - 21-Nov-2014)
 
 ## Weekly Activities (21-Sep-2014)
