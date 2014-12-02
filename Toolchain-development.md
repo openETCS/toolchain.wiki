@@ -9,7 +9,7 @@ LAAS     | |  |
 SQS      | |  | 
 Rostock  | |  | 
 TWT      | |  | 
-FhG      | |  |
+FhG      | 50h |  | SCADE Integration, SysML Constraints
 enseeiht | |  | 
 FM       | 40h |  | WP7 Leadership 
 Uni Bremen | | |
@@ -28,7 +28,7 @@ LAAS     | |  |
 SQS      | |  | 
 Rostock  | |  | 
 TWT      | |  | 
-FhG      | |  |
+FhG      | 50h |  | SCADE Integration, SysML Constraints
 enseeiht | |  | 
 FM       | 60h | 60h | WP7 Leadership 
 Uni Bremen | | |
