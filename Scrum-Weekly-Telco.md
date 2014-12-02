@@ -21,7 +21,8 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 * **04.12.2014**  
-
+  - Backlog process
+  - Align the Backlog-product to the WP7 backlog
 
 
   
