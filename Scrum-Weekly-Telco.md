@@ -2,8 +2,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 * **02.12.2014**  
-- New Build platform ? 
-- ReqCycle evaluation
+ - New Build platform ? 
+ - ReqCycle evaluation
 
 _______________________
 
