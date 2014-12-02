@@ -1,10 +1,10 @@
 Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
-* **02.12.2014**  
- - New Build platform ? 
- - ReqCycle evaluation
 
+* **04.12.2014**  
+  - Backlog process
+  - Align the Backlog-product to the WP7 backlog
 _______________________
 
 ### How to participate
@@ -20,10 +20,8 @@ Netherlands: +31 (0) 708 912 514 | Netherlands: +31 (0) 208 080 381
 Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
-* **04.12.2014**  
-  - Backlog process
-  - Align the Backlog-product to the WP7 backlog
 
+* **09.12.2014**  
 
   
 
@@ -31,6 +29,9 @@ _______
 
 
 ### Passed event
+* **02.12.2014**  CANCELED
+ - New Build platform ? 
+ - ReqCycle evaluation
 
  * **27.11.2014**  
 - Data dictionary status  -> Need explicit intend to use the data dictionary  between WP3 and WP4 
