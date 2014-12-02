@@ -16,12 +16,12 @@ These people are currently active.
 
 Person   | US  | Responsiblity
 -------- | --- | -------------
-Cecile   |     | Traceability
-Lukasz   |     | Data Dictionary
-Izaskun  |     | Documentation
-Matthieu |     | Papyrus
 Alex     |     | Scade Integration
-Michael  |     | ProR
+Cecile   |     | Task Leader / Traceability
+Izaskun  |     | Documentation
+Lukasz   |     | Data Dictionary
+Matthieu |     | Papyrus
+Michael  |     | WP Leader / ProR
 
 
 # Work Package Summary
