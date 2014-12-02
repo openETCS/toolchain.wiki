@@ -18,10 +18,13 @@ Person   | US  | Responsiblity
 -------- | --- | -------------
 Alex     |     | Scade Integration
 Cecile   |     | Task Leader / Traceability
-Izaskun  |     | Documentation
+Izaskun  |     | Documentation / Test Plan
 Lukasz   |     | Data Dictionary
 Matthieu |     | Papyrus
 Michael  |     | WP Leader / ProR
+David    |     | B integration
+Moritz   |     |  Subset 026 Import
+Marielle |     | beta-tester
 
 
 # Work Package Summary
