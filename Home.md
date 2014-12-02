@@ -14,14 +14,14 @@ This page is the entry point for all toolchain related information.  This repres
 # Core Team
 These people are currently active.
 
-Person | US | Responsiblity
------- | -- | -------------
-Cecile |    | Traceability
-Lukasz |    | Data Dictionary
-Izaskun |   | Documentation
-Matthieu |  | Papyrus
-Alex   |    | Scade Integration
-Michael |   | ProR
+Person   | US  | Responsiblity
+-------- | --- | -------------
+Cecile   |     | Traceability
+Lukasz   |     | Data Dictionary
+Izaskun  |     | Documentation
+Matthieu |     | Papyrus
+Alex     |     | Scade Integration
+Michael  |     | ProR
 
 
 # Work Package Summary
