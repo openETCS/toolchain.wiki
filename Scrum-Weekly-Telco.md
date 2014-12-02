@@ -5,6 +5,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 * **04.12.2014**  
   - Backlog process
   - Align the Backlog-product to the WP7 backlog
+
 _______________________
 
 ### How to participate
@@ -22,6 +23,8 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 * **09.12.2014**  
+ - New Build platform ? 
+ - ReqCycle evaluation
 
   
 
