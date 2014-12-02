@@ -11,6 +11,19 @@ This page is the entry point for all toolchain related information.  This repres
   * [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log) - lists available resources for each sprint.
   * [Release Process](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process) - Please follow it, Cecile is responsible.
 
+# Core Team
+These people are currently active.
+
+Person | US | Responsiblity
+------ | -- | -------------
+Cecile |    | Traceability
+Lukasz |    | Data Dictionary
+Izaskun |   | Documentation
+Matthieu |  | Papyrus
+Alex   |    | Scade Integration
+Michael |   | ProR
+
+
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
 * **DoW:** Toolchain [Description of Work](
