@@ -1,6 +1,6 @@
 *this page explains how to add the Data Dictionary model generated from Bitwalker XML*
 
-# Retrieve the generated Papyrus project
+# Retrieve the generated project
 
 Get the [Data Dictionary project archive (DataDictonary.zip)](https://raw.github.com/wiki/openetcs/toolchain/data/DataDictionary.zip) and unpack it.
 
