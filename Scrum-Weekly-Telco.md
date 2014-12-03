@@ -6,6 +6,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
   - Backlog process
   - Align the Backlog-product to the WP7 backlog
   - How to include Moritz script
+
 _______________________
 
 ### How to participate
