@@ -24,8 +24,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 * **11.12.2014**  
- - New Build platform ? 
- - ReqCycle evaluation
+
 
   
 
