@@ -2,10 +2,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **04.12.2014**  
-  - Backlog process
-  - Align the Backlog-product to the WP7 backlog
-  - How to include Moritz script
+
+* **09.12.2014**  
+ - New Build platform ? 
+ - ReqCycle evaluation
 
 _______________________
 
@@ -23,7 +23,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **09.12.2014**  
+* **11.12.2014**  
  - New Build platform ? 
  - ReqCycle evaluation
 
@@ -33,6 +33,12 @@ _______
 
 
 ### Passed event
+
+* **04.12.2014**  
+  - Backlog process -> scrum of scrum presentation
+  - Align the Backlog-product to the WP7 backlog -> todo
+  - Word to Req-IF -> hierarchy refinement
+
 * **02.12.2014**  CANCELED
  - New Build platform ? 
  - ReqCycle evaluation
