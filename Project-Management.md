@@ -2,7 +2,19 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 23 (24-Nov-2014 - 05-Dec-2014)
 
-## Weekly Activities (27-Sep-2014)
+## Weekly Activities (04-Dec-2014)
+
+* **Scrum of Scrum:**  On Thursday, we started with the alignment of WP7 activities with the new product backlog (not yet complete).  We have a [tentative assignment of partners to backlog user stories](https://github.com/openETCS/toolchain/wiki#core-team).  Please [have a look at the backlog at any time](https://github.com/openETCS/product-backlog/issues) to learn what's going on (we recommend to use [waffle.io](https://waffle.io/openETCS/product-backlog).
+* **Limited CEA availability:** Due to an accident of a colleague, Matthieu's workload increased significantly, so that he will not be able to contribute for the time being.
+He will still try to include ReqCycle on a Luna and Kepler Branch, so that we can do testing.
+* **Word-to-ReqIF conversion:** Moritz gave a presentation on the latest state of his converter, where we resolved the question on how gaps in the hierarchy are represented in the requirements model (we decided to insert filler elements).
+* **SysML to B translator:** David provided [Documentation for the SysML to B translator](https://github.com/openETCS/toolchain/tree/master/ToolDescription/MERCE-SysML-to-B).  He is working with Izaskun to integrate it into the openETCS documentation.  Thanks!
+* **Resources for 2014:** As we had some repository issues, Peter set up a [new, private repository](https://github.com/openETCS/resource-management/wiki/WP7-resources) for this purpose.  I also distributed the current status via email for those who did not have access.  Please provide your numbers, so that we can plan for 2015.  Also, please remember to fill out the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+* **End of Sprint:** We reached the end of another Sprint iteration.  Cecile will report on whether a release is planned.
+* **RMF/ProR release:** We just released ProR 0.12.0, which I will soon integrate into the build system.  A question that came up was whether we should preinstall ProR Essentials, which are non-open improvements to ProR.  Particularly useful would be the XHTML rendering.  Adding it would only affect the binaries that reside on CloudBees.
+
+
+## Weekly Activities (27-Nov-2014)
 * **New Release:** Cecile just released [openETCS v1.0.M22](https://github.com/openETCS/toolchain/releases/tag/v1.0.M22) - please give it a spin.  Unfortunately, the auto-update is still not working.
 * **Documentation:** Several partners complained about the lack of tool documentation.  We have a lot of documentation, but we acknowledge that it is not always easy to find, and there is room for improvement.  Having said that, please:
   * If you have problems finding documentation that you think should be there, then please file an issue and assign it to Izaskun, who did a great job setting up our documentation infrastructure.
