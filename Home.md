@@ -16,15 +16,20 @@ These people are currently active.
 
 Person   | US  | Responsiblity
 -------- | --- | -------------
-Alex     |     | Scade Integration
-Cecile   |     | Task Leader / Traceability
-David    |     | B integration
-Izaskun  |     | Documentation / Test Plan
-Lukasz   |     | Data Dictionary
+Alex     | US-SysML-to-Scade Prio: 100 | Scade Integration
+Cecile   | US-SysML-Traceability Prio: 61 | Task Leader / Traceability
+         | US-Scade-Traceability Prio: 60
+         | US-Latex-Traceability Prio: 52
+David    | US-SysML-to-B Prio: 50 | B integration
+Izaskun  | US-Test-Plan Prio: 800 | Documentation / Test Plan
+         | US-User-Docu Prio: 750
+         | US-Developer-Docu Prio: tbd
+Lukasz   | US-Data-Dictionary Prio: tbd | Data Dictionary
+         | US-Consistent-DataDictionary Prio: tbd
 Marielle |     | beta-tester
-Matthieu |     | Papyrus
+Matthieu | US-Luna-Migration Prio: 250 | Papyrus
 Michael  |     | WP Leader / ProR
-Moritz   |     |  Subset 026 Import
+Moritz   | US-Subset-openETCS-Translation (Word -> ReqIF) Prio: 750 |  Subset 026 Import
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
