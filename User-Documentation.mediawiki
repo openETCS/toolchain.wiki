@@ -175,3 +175,6 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/path.png]]
 
 Finally, push Save button to save the job and its settings.
+
+= Advanced Tasks =
+== (TODO) SysML to B transformation ==
