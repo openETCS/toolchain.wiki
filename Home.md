@@ -18,14 +18,13 @@ Person   | US  | Responsiblity
 -------- | --- | -------------
 Alex     |     | Scade Integration
 Cecile   |     | Task Leader / Traceability
+David    |     | B integration
 Izaskun  |     | Documentation / Test Plan
 Lukasz   |     | Data Dictionary
+Marielle |     | beta-tester
 Matthieu |     | Papyrus
 Michael  |     | WP Leader / ProR
-David    |     | B integration
 Moritz   |     |  Subset 026 Import
-Marielle |     | beta-tester
-
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
