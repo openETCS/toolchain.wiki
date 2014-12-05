@@ -4,8 +4,11 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 * **09.12.2014**  
- - New Build platform ? 
- - ReqCycle evaluation
+  - US-Test-Plan
+     - the selection os a test team,
+     - take a decisions regarding to the traceability between the tests and the toolchain requirements or/and documentation
+     - take a decision with the people involved in the tests regardins to the tool to be used to specify the tests cases
+
 
 _______________________
 
@@ -24,8 +27,8 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 * **11.12.2014**  
-
-
+ - New Build platform ? 
+ - ReqCycle evaluation
   
 
 _______
