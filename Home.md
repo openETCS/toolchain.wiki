@@ -16,18 +16,18 @@ These people are currently active.
 
 Person   | US  | Responsiblity
 -------- | --- | -------------
-Alex     | US-SysML-to-Scade Prio: 100 | Scade Integration
-Cecile   | US-Traceabiliy-Architecture Prio: 810 | Task Leader / Traceability
-David    | US-SysML-to-B Prio: 50 | B integration
-Izaskun  | US-Test-Plan Prio: 800 | Documentation / Test Plan
-         | US-User-Docu Prio: 750
-         | US-Developer-Docu Prio: tbd
-Lukasz   | US-Data-Dictionary Prio: tbd | Data Dictionary
-         | US-Consistent-DataDictionary Prio: tbd
+Alex     | [US-SysML-to-Scade](https://github.com/openETCS/toolchain/labels/US-SysML-to-Scade) Prio: 100 | Scade Integration
+Cecile   | [US-Traceabiliy-Architecture](https://github.com/openETCS/toolchain/labels/US-Traceabiliy-Architecture) Prio: 810 | Task Leader / Traceability
+David    | [US-SysML-to-B](https://github.com/openETCS/toolchain/labels/US-SysML-to-B) Prio: 50 | B integration
+Izaskun  | [US-Test-Plan](https://github.com/openETCS/toolchain/labels/US-Test-Plan) Prio: 800 | Documentation / Test Plan
+         | [US-User-Docu](https://github.com/openETCS/toolchain/labels/US-User-Docu) Prio: 750
+         | [US-Developer-Docu](https://github.com/openETCS/toolchain/labels/US-Developer-Docu) Prio: tbd
+Lukasz   | [US-Data-Dictionary](https://github.com/openETCS/toolchain/labels/US-Data-Dictionary) Prio: tbd | Data Dictionary
+         | [US-Consistent-DataDictionary](https://github.com/openETCS/toolchain/labels/US-Consistent-DataDictionary) Prio: tbd
 Marielle |     | beta-tester
-Matthieu | US-Luna-Migration Prio: 250 | Papyrus
+Matthieu | [US-Luna-Migration](https://github.com/openETCS/toolchain/labels/US-Luna-Migration) Prio: 250 | Papyrus
 Michael  |     | WP Leader / ProR
-Moritz   | US-Subset-openETCS-Translation (Word -> ReqIF) Prio: 750 |  Subset 026 Import
+Moritz   | [US-Subset-openETCS-Translation](https://github.com/openETCS/toolchain/labels/US-Subset-openETCS-Translation) (Word -> ReqIF) Prio: 750 |  Subset 026 Import
 
 # Work Package Summary
 * **Goal:** Language Definition and Tool Chain Development
