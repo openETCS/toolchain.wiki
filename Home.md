@@ -17,9 +17,7 @@ These people are currently active.
 Person   | US  | Responsiblity
 -------- | --- | -------------
 Alex     | US-SysML-to-Scade Prio: 100 | Scade Integration
-Cecile   | US-SysML-Traceability Prio: 61 | Task Leader / Traceability
-         | US-Scade-Traceability Prio: 60
-         | US-Latex-Traceability Prio: 52
+Cecile   | US-Traceabiliy-Architecture Prio: 810 | Task Leader / Traceability
 David    | US-SysML-to-B Prio: 50 | B integration
 Izaskun  | US-Test-Plan Prio: 800 | Documentation / Test Plan
          | US-User-Docu Prio: 750
