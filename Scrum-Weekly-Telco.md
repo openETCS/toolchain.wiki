@@ -3,11 +3,12 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **09.12.2014**  
-  - US-Test-Plan
-     - the selection os a test team,
-     - take a decisions regarding to the traceability between the tests and the toolchain requirements or/and documentation
-     - take a decision with the people involved in the tests regardins to the tool to be used to specify the tests cases
+* **11.12.2014**  
+ - New Build platform ? 
+ - US-Test : Need a test team
+ - US-Traceability-Architecture: Moritz status
+  
+
 
 
 _______________________
@@ -26,7 +27,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **11.12.2014**  
+* **16.12.2014**  
  - New Build platform ? 
  - ReqCycle evaluation
   
@@ -35,6 +36,12 @@ _______
 
 
 ### Passed event
+
+* **09.12.2014**  
+  - US-Test-Plan
+     - the selection of a test team -> delayed
+     - take a decisions regarding to the traceability between the tests and the toolchain requirements or/and documentation -> for the test team
+     - take a decision with the people involved in the tests regarding to the tool to be used to specify the tests cases 
 
 * **04.12.2014**  
   - Backlog process -> scrum of scrum presentation
