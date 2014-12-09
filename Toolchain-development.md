@@ -6,7 +6,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | |  |
 LAAS     | |  | 
-SQS      | |  | 
+SQS      | |  | Test Plan, Documentation
 Rostock  | |  | 
 TWT      | |  | 
 FhG      | 50h |  | SCADE Integration, SysML Constraints
@@ -25,7 +25,7 @@ Partner  | Effort planned | Effort spent | Description (including issue referenc
 -------- | -------------- | ------------ | ----------------------------------------
 CEA      | |  |
 LAAS     | |  | 
-SQS      | |  | 
+SQS      | |  | Test Plan, Documentation
 Rostock  | |  | 
 TWT      | |  | 
 FhG      | 50h |  | SCADE Integration, SysML Constraints
