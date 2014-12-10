@@ -4,8 +4,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 
 * **11.12.2014**  
- - New Build platform ? 
- - US-Test : Need a test team
+ - US story grooming
+ - US-Test-plan : Need a test team
  - US-Traceability-Architecture: Moritz status
   
 
