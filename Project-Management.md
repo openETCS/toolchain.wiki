@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 24 (08-Dec-2014 - 19-Dec-2014)
+
+## Weekly Activities (11-Dec-2014)
+
+* **ESF Review:** All4Tec initiated the review of the ESF project (Eclipse Safety Framework).  It belongs to the family of Polarsys projects and can be found [here](https://www.polarsys.org/proposals/eclipse-safety-framework).
+* **Scrum of Scrum:**  This is progressing and quite helpful in prioritizing our activities.  Please [have a look at the backlog at any time](https://github.com/openETCS/product-backlog/issues) to learn what's going on (we recommend to use [waffle.io](https://waffle.io/openETCS/product-backlog).
+* **Resources for 2015:** Thank you for all who provided input regarding their 2015 availability. We have a [dedicated private repository](https://github.com/openETCS/resource-management/wiki/WP7-resources) for this purpose.  Still missing are: Alstom France, Alstom Belgium, Institut Mines-Télécom, enseehit, Mitsubishi, SQS, Bremen and Rostock.
+* **Activity Log:** Please remember to fill out the [Sprint Activity Log](https://github.com/openETCS/toolchain/wiki/Toolchain-development#sprint-activity-log).
+
 # Toolsprint 23 (24-Nov-2014 - 05-Dec-2014)
 
 ## Weekly Activities (04-Dec-2014)
