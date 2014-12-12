@@ -1,4 +1,39 @@
-= TODO Overview =
+= Overview =
+== Tool Chain Goals ==
+One of the goals of the openETCS project is to "Provide a tool chain and process/methodologies
+for developing an on-board software that can fulfill the CENELEC requirements for SIL4
+software".
+
+The tool chain consists of  activities to support producing certifiable software such as:
+* Software planning
+* Requirements tracing
+* Tool confidences
+* Documentation/report production
+* Testing
+* Verification and validation
+
+The tool chain also takes care of providing the following functioning infrastructure to allow
+robust distributed development within the defined life cycle.
+* a continuous automated build system,
+* mechanisms to upgrade tools in the platform,
+* mechanisms to add tools to the chain at a later stage (without breaking compatibility),
+* modification and change control manager,
+* tool chain documentation system.
+
+== Tool Chain status == 
+The current implementation of the tool chain, e.g. the set of tools already integrated are depicted in the following diagram. The diagram groups the tool by activities. The green boxes represent the tool or feature already integrated, the yellow the work in progress and the red ones the soon-to-be integrated.
+
+[[https://raw.github.com/openETCS/toolchain/master/T7.3/ToolChainArchitecture/OpenETCSOverview/ToolChainmodel.png]]
+
+
+The openETCS tool chain is an eclipse product based on Eclipse-Kepler modeling tools, that groups a set of features or plugin used to implement the openETCS design process.
+
+The list of the current integrated plugin and feature are the following:
+* [http://wiki.eclipse.org/RMF/ProR ProR]
+* [http://www.eclipse.org/papyrus/usersCorner/usersCornerIndex.php Papyrus]
+* [http://eclipse.org/egit/ EGit]
+* Data Dictionary
+* SysML2B
 
 = Basic Tasks =
 
