@@ -3,11 +3,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **11.12.2014**  
- - US story grooming
- - US-Test-plan : Need a test team
- - US-Traceability-Architecture: Moritz status
-  
+* **16.12.2014**  
+ - US grooming session
+ - Status ReqCycle evaluation
 
 
 
@@ -27,16 +25,24 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 ### Proposed topics for next session
 
-* **16.12.2014**  
- - New Build platform ? 
- - ReqCycle evaluation
-  
+
+* **18.12.2014**  
+ - US grooming
+ - US-Test-plan : Need a test team
+ - US-Traceability-Architecture: Moritz status
+    
 
 _______
 
 
 ### Passed event
 
+
+
+* **11.12.2014**  CANCELED
+ - US story grooming
+ - US-Test-plan : Need a test team
+ - US-Traceability-Architecture: Moritz status
 * **09.12.2014**  
   - US-Test-Plan
      - the selection of a test team -> delayed
