@@ -4,13 +4,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (19-Dec-2014)
 
-* **Low activities:** As expected, due to the holidays, there were few activities this week.
+* **End of Sprint:** We reached the end of Toolsprint 24.  We will have a two-week break and will resume on January 5.
 * **Backlog grooming:** We had a productive backlog grooming session on Tuesday.  The owners of the most urgent User stories were present:
   * US-Traceabiliy-Architecture Prio: 810 - @cecilebraun
   * US-Data-Dictionary Prio: 800 - @lfronc
   * US-User-Docu Prio: 750 - @idelatorre
 * **Scrum of Scrum progress:** The process helped significantly to understand where WP7 can be most effective. We are in the process of finalizing a work plan for 2015.
-* **Michael unavailable in January:** Cecile will take over WP7 leadership responsiblities until January 30, including the dissemination and roll-out of the 2015 WP7 work plan.
+* **Michael unavailable in January:** Either Cecile or DB will take over WP7 leadership responsibilities until January 30, including the dissemination and roll-out of the 2015 WP7 work plan.
 * **Happy holidays,** and all the best for 2015!
 
 ## Weekly Activities (11-Dec-2014)
