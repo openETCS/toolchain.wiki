@@ -2,6 +2,16 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 24 (08-Dec-2014 - 19-Dec-2014)
 
+## Weekly Activities (19-Dec-2014)
+
+* **Low activities:** As expected, due to the holidays, there were few activities this week.
+* **Backlog grooming:** We had a productive backlog grooming session on Tuesday.  The owners of the most urgent User stories were present:
+  * US-Traceabiliy-Architecture Prio: 810 - @cecilebraun
+  * US-Data-Dictionary Prio: 800 - @lfronc
+  * US-User-Docu Prio: 750 - @idelatorre
+* **Scrum of Scrum progress:** The process helped significantly to understand where WP7 can be most effective. We are in the process of finalizing a work plan for 2015.
+* **Michael unavailable in January:** Cecile will take over WP7 leadership responsiblities until January 30, including the dissemination and roll-out of the 2015 WP7 work plan.
+
 ## Weekly Activities (11-Dec-2014)
 
 * **ESF Review:** All4Tec initiated the review of the ESF project (Eclipse Safety Framework).  It belongs to the family of Polarsys projects and can be found [here](https://www.polarsys.org/proposals/eclipse-safety-framework).
