@@ -3,9 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **18.12.2014**  
- - US DataDictionary
- - US-Traceability-Architecture: Moritz status
+* **06.01.2015**  
+ - US DataDictionaryWP7 position discussion
 
 
 
@@ -33,6 +32,9 @@ _______
 
 
 ### Passed event
+* **18.12.2014**  CANCELED
+ - US DataDictionary
+ - US-Traceability-Architecture: Moritz status
 
 * **16.12.2014**  
  - US grooming session
