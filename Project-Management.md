@@ -11,6 +11,7 @@ This page provides an overview of the project status of the openETCS toolchain w
   * US-User-Docu Prio: 750 - @idelatorre
 * **Scrum of Scrum progress:** The process helped significantly to understand where WP7 can be most effective. We are in the process of finalizing a work plan for 2015.
 * **Michael unavailable in January:** Cecile will take over WP7 leadership responsiblities until January 30, including the dissemination and roll-out of the 2015 WP7 work plan.
+* **Happy holidays,** and all the best for 2015!
 
 ## Weekly Activities (11-Dec-2014)
 
