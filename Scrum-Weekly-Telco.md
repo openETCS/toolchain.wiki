@@ -3,8 +3,10 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 
-* **06.01.2015**  
- - US DataDictionaryWP7 position discussion
+* **08.01.2015**  
+ - US DataDictionaryWP7 position discussion: What do we do ?
+ - US TraceabilityArchitecture: Presentation of the WP7 architecture +  discussion [#471](https://github.com/openETCS/toolchain/issues/471)
+ - US TestPlan : Build the test task force
 
 
 
