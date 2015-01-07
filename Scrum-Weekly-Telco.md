@@ -8,7 +8,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
  - US TraceabilityArchitecture: Presentation of the WP7 architecture +  discussion [#471](https://github.com/openETCS/toolchain/issues/471)
  - US TestPlan : 
    * Build the test task force
-   * Tool chain requirement traceability
+    * Tool chain requirement traceability
 
 
 
