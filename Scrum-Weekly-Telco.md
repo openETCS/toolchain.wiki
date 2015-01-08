@@ -3,8 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **13.01.2015**
-- US-TestPlan: Need a responsible for the requirements list
-- US-Traceability feedback
+ - US-TestPlan: Need a responsible for the requirements list
+ - US-Traceability feedback
 
 
 
