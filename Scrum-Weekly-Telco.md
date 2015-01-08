@@ -2,13 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-
-* **08.01.2015**  
- - US DataDictionaryWP7 position discussion: What do we do ?
- - US TraceabilityArchitecture: Presentation of the WP7 architecture +  discussion [#471](https://github.com/openETCS/toolchain/issues/471)
- - US TestPlan : 
-   * Build the test task force
-    * Tool chain requirement traceability
+* **13.01.2015**
+- US-TestPlan: Need a responsible for the requirements list
+- US-Traceability feedback
 
 
 
@@ -36,6 +32,16 @@ _______
 
 
 ### Passed event
+
+* **08.01.2015**  
+ - US DataDictionaryWP7 position discussion: What do we do ? -> WP3 is only using SCADE, WP4 needs the data used by WP3. We need a discussion with WP3 about their process to see if we can be any help.
+ - US TraceabilityArchitecture: Presentation of the WP7 architecture +  discussion [#471](https://github.com/openETCS/toolchain/issues/471)
+Need More feedback
+ - US TestPlan : 
+   * Build the test task force -> need More people present at the telco
+    * Tool chain requirement traceability -> we need a list of requirements
+     We also need Unit tests for each plugin
+
 * **18.12.2014**  CANCELED
  - US DataDictionary
  - US-Traceability-Architecture: Moritz status
