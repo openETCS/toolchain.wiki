@@ -4,7 +4,7 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 * **13.01.2015**
  - WP7 priorities discussion
- - US-TestPlan: Need a responsible for the requirements list
+ - US-TestPlan
  - US-Traceability feedback
 
 
