@@ -2,10 +2,12 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **13.01.2015**
- - WP7 priorities discussion
- - US-TestPlan
- - US-Traceability feedback
+* **20.01.2015**
+ - US-TestPlan:
+    1. Requirement lists
+    2. Have a traceability mechanism
+    3. (Parallel to 1/2) Unit tests for each feature 
+ 
 
 
 
@@ -33,6 +35,13 @@ _______
 
 
 ### Passed event
+* **13.01.2015**
+ - WP7 priorities discussion
+ - US-TestPlan:
+    1. Requirement lists
+    2. Have a traceability mechanism
+    3. (Parallel to 1/2) Unit tests for each feature 
+ - US-Traceability feedback : I need feedback 
 
 * **08.01.2015**  
  - US DataDictionaryWP7 position discussion: What do we do ? -> WP3 is only using SCADE, WP4 needs the data used by WP3. We need a discussion with WP3 about their process to see if we can be any help.
