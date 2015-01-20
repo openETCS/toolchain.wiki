@@ -37,6 +37,15 @@ The openETCS core product definition is made of the following project
 * documentation
 * basic tests description
 
+To include a new plugin and its unit test project into the build of openETCS product it is necessary to follow these steps:
+
+* Store the plugin and its unit test project in toolchain bundle
+* Update pom.xml file in org.openetcs.releng.parent project. Add the needed modules to execute the plugin and the unit tests projects. See the following example image for the documentation plugin.
+ 
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/pomxml.png]]
+
+* Run mvn clean verify (Maven) in org.openets.releng.parent directory to export OpenETCS product and execute the unit tests.
+
 == Guidelines for license and credit information ==
 A tool embeded into the toolchain must have an opensource  licence compatible with the the European 
 Union Public Licence (EUPL), Version 1.1.
