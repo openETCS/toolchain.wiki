@@ -2,11 +2,13 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **20.01.2015**
+* **22.01.2015**
+ - US-Traceability: Papyrus/proR status ?
+ - Constraints Plan
  - US-TestPlan:
-    1. Requirement lists
-    2. Have a traceability mechanism
-    3. (Parallel to 1/2) Unit tests for each feature 
+    1. Requirement lists, status ?
+    2. Documentation status ?
+    3. (Parallel to 1/2) Unit tests for each feature  status ?
  
 
 
@@ -35,6 +37,15 @@ _______
 
 
 ### Passed event
+* **20.01.2015**
+ 
+ - SysML/SCADE link vie @astante + constraints
+ - Are we migrating to Luna: Yes @MatthieuPERIN in charge
+ - @MatthieuPERIN check traceability
+ - US-TestPlan:
+    1. Requirement lists :@cecilebraun
+    2. Have a traceability mechanism 
+    3. (Parallel to 1/2) Unit tests for each feature 
 * **13.01.2015**
  - WP7 priorities discussion
  - US-TestPlan:
