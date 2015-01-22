@@ -3,8 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **27.01.2015**
-- Summary documents
-- Unit tests actions
+ - Summary documents
+ - Unit tests actions
 
 
 
@@ -26,7 +26,7 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 
 
 * **29.01.2015**
-- US-Subset-openETCS-Translation: 
+ - US-Subset-openETCS-Translation: 
 How inter-requirement links should be handled and what other metadata may be
 useful to us.
 
