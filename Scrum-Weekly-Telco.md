@@ -2,15 +2,9 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **22.01.2015**
- - US-Traceability: Papyrus/proR status ?
- - Constraints Plan
- - US-TestPlan:
-    1. Requirement lists, status ?
-    2. Documentation status ?
-    3. (Parallel to 1/2) Unit tests for each feature  status ?
- 
-
+* **27.01.2015**
+- Summary documents
+- Unit tests actions
 
 
 
@@ -31,12 +25,26 @@ Spain: +34 931 81 6668           | Spain: +34 931 81 6669
 ### Proposed topics for next session
 
 
-    
+* **29.01.2015**
+- US-Subset-openETCS-Translation: 
+How inter-requirement links should be handled and what other metadata may be
+useful to us.
+
 
 _______
 
 
 ### Passed event
+
+* **22.01.2015**
+ - Constraints Plan : Modeling rules https://github.com/openETCS/modeling/tree/master/ModelingRules/SysML_Constraints, SysML constraints to be added
+ - US-TestPlan:
+    1. Requirement lists, status ?
+    2. Documentation status In progress
+    3. (Parallel to 1/2) Unit tests for each feature  status ?
+
+-> We need to start a document "OpenETCS ToolChain Description" containing links to all documents and implementation we have
+ 
 * **20.01.2015**
  
  - SysML/SCADE link vie @astante + constraints
