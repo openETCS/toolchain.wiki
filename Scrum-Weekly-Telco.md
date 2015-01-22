@@ -3,7 +3,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 ### Upcoming session
 
 * **27.01.2015**
- - Summary documents
+ - Start New sprint
+ - Summary document
  - Unit tests actions
 
 
