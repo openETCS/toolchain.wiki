@@ -502,121 +502,65 @@ When all these tasks are done for all the imported machines, then the schedule o
 
 As example, the generated code for the B machine that corresponds to an instance of the block ''Controller'' is shown as follow. l_AddSugar, l_GrindCoffee, l_MixCoffeeAndWater, l_NewCup, l_StartTimer, l_SugarQuantity, l_TimeOut, l_TimerValue, l_ChangeAmount, l_GiveChange, l_StartNewCoffee, l_SugarLevel, l_WaterHeating are local variables used to store the value of the outputs of the imported B machines. part1 corresponds to the machine ''Timer'', part2 to the machine ''CoffeeMaker'', part 3 to the machine ''TemperatureCtrl'' and part4 corresponds to the machine ''Selector''. 
 
-Controller_1_schedule '''<nowiki>=</nowiki>'''
-
-'''VAR'''
-
-/* local variables used for buffering values */
-
-l_AddSugar,
-
-l_GrindCoffee,
-
-l_MixCoffeeAndWater,
-
-l_NewCup,
-
-l_StartTimer,
-
-l_SugarQuantity,
-
-l_TimeOut,
-
-l_TimerValue,
-
-l_ChangeAmount,
-
-l_GiveChange,
-
-l_StartNewCoffee,
-
-l_SugarLevel,
-
-l_WaterHeating
-
-'''IN'''
-
-part4.Phase_In;
-
-part4.Write_CreditAmount'''('''CreditAmount''')'''<nowiki>;</nowiki>
-
-part4.Write_MakeCoffee_CoffeeSelected'''('''MakeCoffee_CoffeeSelected''')'''<nowiki>;</nowiki>
-
-part4.Write_MakeCoffee_SugarLevel'''('''MakeCoffee_SugarLevel''')'''<nowiki>;</nowiki>
-
-part4.Phase_ScheduleReq;
-
-part4.Selector_1_schedule;
-
-l_ChangeAmount <-- part4.Read_ChangeAmount;
-
-l_GiveChange <-- part4.Read_GiveChange;
-
-l_StartNewCoffee <-- part4.Read_StartNewCoffee;
-
-l_SugarLevel <-- part4.Read_SugarLevel;
-
-part3.Write_WaterTempMeasure'''('''WaterTemperature''')'''<nowiki>;</nowiki>
-
-part3.TempController_1_schedule;
-
-l_WaterHeating <-- part3.Read_WaterHeating;
-
-part2.Write_GrindStatus'''('''GrindStatus''')'''<nowiki>;</nowiki>
-
-part2.Write_StartNewCoffee'''('''l_StartNewCoffee''')'''<nowiki>;</nowiki>
-
-part2.Write_SugarLevel'''('''l_SugarLevel''')'''<nowiki>;</nowiki>
-
-part2.Write_WaterTemperature'''('''WaterTemperature''')'''<nowiki>;</nowiki>
-
-part2.CoffeeMaker_1_schedule;
-
-l_AddSugar <-- part2.Read_AddSugar;
-
-l_GrindCoffee <-- part2.Read_GrindCoffee;
-
-l_MixCoffeeAndWater <-- part2.Read_MixCoffeeAndWater;
-
-l_NewCup <-- part2.Read_NewCup;
-
-l_StartTimer <-- part2.Read_StartTimer;
-
-l_SugarQuantity <-- part2.Read_SugarQuantity;
-
-l_TimeOut <-- part2.Read_TimeOut;
-
-l_TimerValue <-- part2.Read_TimerValue;
-
-part1.Write_StartTimer'''('''l_StartTimer''')'''<nowiki>;</nowiki>
-
-part1.Write_TimeOut'''('''l_TimeOut''')'''<nowiki>;</nowiki>
-
-part1.Write_TimerValue'''('''l_TimerValue''')'''<nowiki>;</nowiki>
-
-part1.Timer_schedule;
-
-
-/* Update instance outputs */
-
-AddSugar ''':=''' l_AddSugar;
-
-ChangeAmount ''':=''' l_ChangeAmount;
-
-GiveChange ''':=''' l_GiveChange;
-
-GrindCoffee ''':=''' l_GrindCoffee;
-
-MixCoffeeAndWater ''':=''' l_MixCoffeeAndWater;
-
-NewCup ''':=''' l_NewCup;
-
-SugarQuantity ''':=''' l_SugarQuantity;
-
-WaterHeating ''':=''' l_WaterHeating;
-
-/* Update Phase */
-
-Phase ''':=''' out
-
-'''END'''<nowiki>;</nowiki>
+<pre>
+Controller_1_schedule =
+	VAR
+		/* local variables used for buffering values */
+		l_AddSugar,
+		l_GrindCoffee,
+		l_MixCoffeeAndWater,
+		l_NewCup,
+		l_StartTimer,
+		l_SugarQuantity,
+		l_TimeOut,
+		l_TimerValue,
+		l_ChangeAmount,
+		l_GiveChange,
+		l_StartNewCoffee,
+		l_SugarLevel,
+		l_WaterHeating
+	IN
+	part4.Phase_In;		
+	part4.Write_CreditAmount(CreditAmount);
+	part4.Write_MakeCoffee_CoffeeSelected(MakeCoffee_CoffeeSelected);
+	part4.Write_MakeCoffee_SugarLevel(MakeCoffee_SugarLevel);
+	part4.Phase_ScheduleReq;		
+	part4.Selector_1_schedule;
+	l_ChangeAmount <-- part4.Read_ChangeAmount;
+	l_GiveChange <-- part4.Read_GiveChange;
+	l_StartNewCoffee <-- part4.Read_StartNewCoffee;
+	l_SugarLevel <-- part4.Read_SugarLevel;
+	part3.Write_WaterTempMeasure(WaterTemperature);
+	part3.TempController_1_schedule;
+	l_WaterHeating <-- part3.Read_WaterHeating;
+	part2.Write_GrindStatus(GrindStatus);
+	part2.Write_StartNewCoffee(l_StartNewCoffee);
+	part2.Write_SugarLevel(l_SugarLevel);
+	part2.Write_WaterTemperature(WaterTemperature);
+	part2.CoffeeMaker_1_schedule;
+	l_AddSugar <-- part2.Read_AddSugar;
+	l_GrindCoffee <-- part2.Read_GrindCoffee;
+	l_MixCoffeeAndWater <-- part2.Read_MixCoffeeAndWater;
+	l_NewCup <-- part2.Read_NewCup;
+	l_StartTimer <-- part2.Read_StartTimer;
+	l_SugarQuantity <-- part2.Read_SugarQuantity;
+	l_TimeOut <-- part2.Read_TimeOut;
+	l_TimerValue <-- part2.Read_TimerValue;
+	part1.Write_StartTimer(l_StartTimer);
+	part1.Write_TimeOut(l_TimeOut);
+	part1.Write_TimerValue(l_TimerValue);
+	part1.Timer_schedule;
+	
+	/* Update instance outputs */
+	AddSugar := l_AddSugar;		
+	ChangeAmount := l_ChangeAmount;		
+	GiveChange := l_GiveChange;		
+	GrindCoffee := l_GrindCoffee;		
+	MixCoffeeAndWater := l_MixCoffeeAndWater;		
+	NewCup := l_NewCup;		
+	SugarQuantity := l_SugarQuantity;		
+	WaterHeating := l_WaterHeating;		
+	/* Update Phase */
+		Phase := out
+	END;
+</pre>
