@@ -212,15 +212,11 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 Finally, push Save button to save the job and its settings.
 
 = Advanced Tasks =
-== (TODO) SysML to B transformation ==
-
-
-= Introduction =
-'''This document is under openETCS license.'''
+== SysML to B transformation ==
 
 This document describes how the SysML elements are translated in B code by the SysML to B translator tool.
 
-= Reference documents =
+=== Reference documents ===
 
 {| style="border-spacing:0;"
 | style="background-color:#f2f2f2;border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| <center>'''Tag'''</center>
@@ -237,8 +233,8 @@ This document describes how the SysML elements are translated in B code by the S
 | style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| SysML Modeling rules for SysML to B (MFR14-ARC-839)
 
 |}
-= B model overview =
-== architecture ==
+=== B model overview ===
+==== architecture ====
 The generated B model has the architecture shown on Figure 1.
 
 <center>[[Image:]]</center>
@@ -261,7 +257,7 @@ The machine ''Def_Types.mch'' is used to defined the enumerated sets that are us
 
 <center>'''Figure 4: ''Def_Types.mch'', where ''E_SugarLevel'' and ''Status'' are an example of a translation of SysML Enumeration Nodes. ''E_Phase'' is always generated'''</center>
 
-== Scheduling ==
+==== Scheduling ====
 A B machine which is a translation of an instance of a SysML block can have inputs and outputs.
 
 The scheduling of one B machine which corresponds to an instance of a SysML block must follow these steps:
@@ -274,16 +270,16 @@ A variable called ''Phase'' is used to distinguish these steps. The ''Phase'' va
 
 It is important to use the variable ''Phase'' for a B machine which is a translation of an instance of a SysML block that have a constraint. Indeed, a block constraint is translated to an invariant of the B machine (see §4.1.3). This invariant is valid only when the new value of the outputs is set, so when ''Phase'' value is "out".
 
-= Type translation =
-== Primitive Type Node ==
+=== Type translation ===
+==== Primitive Type Node ====
 A SysML element typed with a Primitive Type Node will be translated to a B variable typed with a type which has the same name than the Primitive Node (see [2]).
 
 For example, if a SysML Primitive Type called "NAT" is created, then a SysML element which is typed with this Primitive Type will be translated in B code to a variable typed with a type called NAT.
 
-== Enumeration Node ==
+==== Enumeration Node ====
 A SysML Enumeration node is translated in B code to a set. All the sets which correspond to an Enumeration Node are declared in the B machine ''Def_Types.mch''.
 
-== Data Type Node ==
+==== Data Type Node ====
 A SysML element typed with a Data Type Node will be translated to several variables. One variable will be created for each property of the Data Type typed with a Primitive Type or an Enumeration.
 
 An example is shown with the Figure 5 and Figure 6. The SysML output flow port ''MakeCoffee'' is translated in two B variables: ''MakeCoffee_CoffeeSelected'' and ''MakeCoffee_SugarLevel.''
@@ -296,13 +292,13 @@ An example is shown with the Figure 5 and Figure 6. The SysML output flow port '
 
 <center>'''Figure 6: a view of the translation of the SysML block ''DataAcquisition''. The output ''MakeCoffee'' is translated into two variables: ''MakeCoffee_CoffeeSelected'' and ''MakeCoffee_SugarLevel'''''</center>
 
-== Flow Specification Node  ==
+==== Flow Specification Node  ====
 A Flow Specification node is translated like a Data Type node.
 
-= Block translation =
+=== Block translation ===
 For each instance of a block, defined with an Instance Specification node, a B machine is created. So, a B machine corresponds to a unique instance of a unique SysML block.
 
-== B machine clauses ==
+==== B machine clauses ====
 The generated B machine contains these B clauses:
 
 * SEES
@@ -311,10 +307,10 @@ The generated B machine contains these B clauses:
 * INITIALISATION
 * OPERATIONS
 
-=== Clause SEES ===
+===== Clause SEES =====
 The SEES clause is used to see the B machine ''Def_Types'' which contains the enumerated sets used in the model.
 
-=== Clause ABSTRACT_VARIABLES ===
+===== Clause ABSTRACT_VARIABLES =====
 In the ABSTRACT_VARIABLES clause are declared the inputs, outputs and local variables of the B machine.
 
 The inputs variables of the B machine are the translation of the flow ports with "In" direction of the corresponding block.
@@ -331,7 +327,7 @@ An example of the ABSTRACT_VARIABLES clause is shown by Figure 7.
 
 <center>'''Figure 7: The ABSTACT_VARIABLES clause of the translation of the block ''TemperatureController. ''There is no variable ''Phase'' because the block ''TemperatureController'' does not have a constraint.'''</center>
 
-=== Clause INVARIANT ===
+===== Clause INVARIANT =====
 In the INVARIANT clause, the inputs, outputs and local variables of the B machine are typed.
 
 Also, if they exist, the constraints of the translated block are added to the INVARIANT clause. In this case, the constraints shall be valid only when ''Phase'' variable value is at out. ''Phase'' variable is also typed in this clause.
@@ -344,7 +340,7 @@ An example shown with the Figure 8: the block constraint "ChangeAmount<=CreditAm
 
 <center>'''Figure 8: ''SelectorController'' block and the clause INVARIANT of its translated B machine. The block constraints are translated into invariants pre-conditioned by ''Phase = out''.'''</center>
 
-=== Clause INITIALISATION ===
+===== Clause INITIALISATION =====
 In the INITIALISATION clause of the B machine, the inputs, outputs, local variables and ''Phase'' variable (if it exists) are initialized with a non-deterministic substitution. All the variables are weak-initialized. Only the ''Phase'' variable is initialized to a specific value: In.
 
 An example shown with the Figure 9.
@@ -353,7 +349,7 @@ An example shown with the Figure 9.
 
 <center>'''Figure 9:'' SelectorController'' block and the INITIALISATION clause of its translated B machine'''</center>
 
-=== Clause OPERATIONS ===
+===== Clause OPERATIONS =====
 The OPERATIONS clause of a B machine contains the following operations:
 
 * Schedule operation: a schedule operation is generated for all the B machine which are the translation of an instance of a SysML block (see §112);
@@ -361,7 +357,7 @@ The OPERATIONS clause of a B machine contains the following operations:
 * Read operations: Read operations are generated for each output of the B machine (see §19);
 * Phase functions: when the B machine is a translation of an instance of a SysML block which have a constraint, then ''Phase_In'' and ''Phase_ScheduleReq'' operations have to be generated (see §111)
 
-== B implementation clauses ==
+==== B implementation clauses ====
 The generated B implementation contains these B clauses:
 
 * SEES
@@ -370,10 +366,10 @@ The generated B implementation contains these B clauses:
 * INITIALISATION
 * OPERATIONS
 
-=== Clause SEES ===
+===== Clause SEES =====
 The SEES clause is used to see the B machine ''Def_Types'' which contains the sets used in the model.
 
-=== Clause IMPORTS ===
+===== Clause IMPORTS =====
 The clause IMPORTS is created only when the SysML block which corresponds to the B implementation contains a part property. 
 
 The B implementation imports each B machine which corresponds to the value of the slots of its corresponding SysML instance. 
@@ -392,17 +388,17 @@ For example, the block ''System'' has three parts: ''Acquisition'', ''Ctrl'' and
 
 <center>'''Figure 12: the IMPORTS clause of the B implementation of CoffeeMachine_1 '''</center>
 
-=== Clause CONCRETE_VARIABLES ===
+===== Clause CONCRETE_VARIABLES =====
 The variables declared in the clause CONCRETE_VARIABLES are the same than the variables declared in the clause ABSTRACT_VARIABLES of the B machine (see §4.1.2).
 
-=== Clause INITIALISATION ===
+===== Clause INITIALISATION =====
 In this clause, the variables are initialized to the default value specified in the SysML model.
 
 Phase variable, when it exists, is initialized to the value "In".
 
 A example is given with the Figure 13 and Figure 14. We can see that in the B generated code the variable ''MakeCoffee_SugarLevel'' is initialized to ''level2'' because the property ''SugarLevel'' of the data type ''CoffeeCmd'' has a default value set to ''level2''.
 
-=== Clause OPERATIONS ===
+===== Clause OPERATIONS =====
 Same operation is defined in §4.1.5.
 
 [[Image:]]
@@ -413,8 +409,8 @@ Same operation is defined in §4.1.5.
 
 <center>'''Figure 14:'' SelectorController'' block and the clause INITIALISATION of its translated B implementation'''</center>
 
-= Operations Description =
-== Read operations ==
+=== Operations Description ===
+==== Read operations ====
 The ''Read'' operations are generated for each output of the B machine.
 
 A ''Read'' operation of an output permits to access the value of the output produced by the owning B machine.
@@ -431,7 +427,7 @@ An example of ''Read'' operations is given with the Figure 15.
 
 <center>'''Figure 15: read operations for the outputs of the B module which corresponds to the block ''SelectorController''. On the left is the B machine, on the right the B implementation.'''</center>
 
-== Write operations ==
+==== Write operations ====
 The ''Write'' operations are generated for each input of the B machine.
 
 A ''Write'' operation of an input permits to modify the value of the input.
@@ -449,7 +445,7 @@ An example of ''Write'' operations is given in Figure 16.
 
 <center>'''Figure 16: write operations for the inputs of the B module which corresponds to the block ''SelectorController''. On the left is the B machine, on the right the B implementation.'''</center>
 
-== Phase operations ==
+==== Phase operations ====
 The ''Phase'' variable is set to one of these values: In, Out, ScheduleReq. 
 
 The value of the ''Phase'' variable is set to "In" by the ''Phase_In'' operation, and to " ScheduleReq " by the ''Phase_ScheduleReq'' operation. The ''Phase'' variable is set to "Out" by the Schedule operation of the same B machine.
@@ -462,13 +458,13 @@ The Phase operation are generated only when the B machine contains invariant com
 
 <center>'''Figure 17: operation Phase_In and Phase_ScheduleReq. The specification is identical to the implementation of these operations.'''</center>
 
-== Schedule operation ==
+==== Schedule operation ====
 Every B machine which is the translation of an instance of a SysML block has a schedule operation.
 
-=== B machine with no imported machine ===
+===== B machine with no imported machine =====
 If the B machine does not import other B machine (because the B machine is the translation of an instance of a block which does not have parts), then the schedule operation is the behavior of the B machine. This schedule operation should be refined and implemented manually.
 
-=== B machine with imported machines ===
+===== B machine with imported machines =====
 If the B machine imports other B machines (because the B machine is the translation of an instance of a block which contains parts), then the schedule operation manage the exchange of data between each imported B machine. Indeed, because the imported B machine are the translation of parts, the inputs and outputs of these machines shall exchange data.
 
 The connection between the inputs and outputs of the imported B machines are deduced from the internal block diagram (''ibd'') of the block corresponding to the translated SysML block.
