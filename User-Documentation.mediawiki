@@ -224,13 +224,11 @@ This document describes how the SysML elements are translated in B code by the S
 
 |-
 | style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| <center>[1]</center>
-| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| D2_4 ''Definition of the methods used to perform the formal description''
-
-[https://github.com/openETCS/requirements/blob/master/Reference/D2_4.pdf?raw=true https://github.com/openETCS/requirements/blob/master/Reference/D2_4.pdf?raw=true]
+| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| [https://github.com/openETCS/requirements/blob/master/Reference/D2_4.pdf?raw=true D2_4 Definition of the methods used to perform the formal description]
 
 |-
 | style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| <center>[2]</center>
-| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| SysML Modeling rules for SysML to B (MFR14-ARC-839)
+| style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| [https://github.com/openETCS/toolchain/blob/master/ToolDescription/MERCE-SysML-to-B/2014_12_04_SysMLModelingRules-for-SysMLtoB_MFR14-ARC-839--MFR14-ECD-530.pdf?raw=true SysML Modeling rules for SysML to B (MFR14-ARC-839)]
 
 |}
 
