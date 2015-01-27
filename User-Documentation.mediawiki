@@ -269,7 +269,7 @@ The scheduling of one B machine which corresponds to an instance of a SysML bloc
 
 A variable called ''Phase'' is used to distinguish these steps. The ''Phase'' variable is set to the value "in" during the setting of the inputs, to the value "ScheduleReq" during the calculation of the outputs and to the value "out" when the new value of the outputs is set. 
 
-It is important to use the variable ''Phase'' for a B machine which is a translation of an instance of a SysML block that have a constraint. Indeed, a block constraint is translated to an invariant of the B machine (see §4.1.3). This invariant is valid only when the new value of the outputs is set, so when ''Phase'' value is "out".
+It is important to use the variable ''Phase'' for a B machine which is a translation of an instance of a SysML block that have a constraint. Indeed, a block constraint is translated to an invariant of the B machine (see [[User-Documentation#clause-invariant|Clause INVARIANT]]). This invariant is valid only when the new value of the outputs is set, so when ''Phase'' value is "out".
 
 === Type translation ===
 ==== Primitive Type Node ====
@@ -320,7 +320,7 @@ The outputs variables of the B machine are the translation of the flow ports wit
 
 The local variables of the B machine are the translation of the properties of the corresponding block.
 
-A variable called ''Phase'' can also be declared in this clause. The ''Phase'' variable is used when at least one constraint is added to the block which is translated in the B machine (see §4.1.3).
+A variable called ''Phase'' can also be declared in this clause. The ''Phase'' variable is used when at least one constraint is added to the block which is translated in the B machine (see [[User-Documentation#clause-invariant|Clause INVARIANT]]).
 
 An example of the ABSTRACT_VARIABLES clause is shown by Figure 7.
 
@@ -333,7 +333,7 @@ In the INVARIANT clause, the inputs, outputs and local variables of the B machin
 
 Also, if they exist, the constraints of the translated block are added to the INVARIANT clause. In this case, the constraints shall be valid only when ''Phase'' variable value is at out. ''Phase'' variable is also typed in this clause.
 
-The translated constraint of a block shall be verified only after the outputs calculation. The ''Phase'' variable is set to the "out" value when the outputs have been calculated (see §5.1.2). It is why the specific invariants of a B machine (the translation of a block constraint) are verified only when the ''Phase'' variable value is "out".
+The translated constraint of a block shall be verified only after the outputs calculation. The ''Phase'' variable is set to the "out" value when the outputs have been calculated (see [[User-Documentation#b-machine-with-imported-machines|B machines with imported machines]]). It is why the specific invariants of a B machine (the translation of a block constraint) are verified only when the ''Phase'' variable value is "out".
 
 An example shown with the Figure 8: the block constraint "ChangeAmount<=CreditAmount" is translated in the invariant "Phase = out => (ChangeAmount<=CreditAmount)".
 
@@ -353,10 +353,10 @@ An example shown with the Figure 9.
 ===== Clause OPERATIONS =====
 The OPERATIONS clause of a B machine contains the following operations:
 
-* Schedule operation: a schedule operation is generated for all the B machine which are the translation of an instance of a SysML block (see §112);
-* Write operations: Write operations are generated for each input of the B machine (see §110);
-* Read operations: Read operations are generated for each output of the B machine (see §19);
-* Phase functions: when the B machine is a translation of an instance of a SysML block which have a constraint, then ''Phase_In'' and ''Phase_ScheduleReq'' operations have to be generated (see §111)
+* Schedule operation: a schedule operation is generated for all the B machine which are the translation of an instance of a SysML block (see [[User-Documentation#Schedule_operation|Schedule operation]]);
+* Write operations: Write operations are generated for each input of the B machine (see [[User-Documentation#write-operations|Write operations]]);
+* Read operations: Read operations are generated for each output of the B machine (see [[User-Documentation#Read_operations|Read operations]]);
+* Phase functions: when the B machine is a translation of an instance of a SysML block which have a constraint, then ''Phase_In'' and ''Phase_ScheduleReq'' operations have to be generated (see [[User-Documentation#schedule-operation|Schedule operation]])
 
 ==== B implementation clauses ====
 The generated B implementation contains these B clauses:
@@ -390,7 +390,7 @@ For example, the block ''System'' has three parts: ''Acquisition'', ''Ctrl'' and
 <center>'''Figure 12: the IMPORTS clause of the B implementation of CoffeeMachine_1 '''</center>
 
 ===== Clause CONCRETE_VARIABLES =====
-The variables declared in the clause CONCRETE_VARIABLES are the same than the variables declared in the clause ABSTRACT_VARIABLES of the B machine (see §4.1.2).
+The variables declared in the clause CONCRETE_VARIABLES are the same than the variables declared in the clause ABSTRACT_VARIABLES of the B machine (see [[User-Documentation#Clause_ABSTRACT_VARIABLES|Clause ABSTRACT VARIABLES]]).
 
 ===== Clause INITIALISATION =====
 In this clause, the variables are initialized to the default value specified in the SysML model.
@@ -400,7 +400,7 @@ Phase variable, when it exists, is initialized to the value "In".
 A example is given with the Figure 13 and Figure 14. We can see that in the B generated code the variable ''MakeCoffee_SugarLevel'' is initialized to ''level2'' because the property ''SugarLevel'' of the data type ''CoffeeCmd'' has a default value set to ''level2''.
 
 ===== Clause OPERATIONS =====
-Same operation is defined in §4.1.5.
+Same operation is defined in [[User-Documentation#Clause_OPERATIONS|Clause OPERATIONS of abstract machines]].
 
 [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SugarLevel_DefValue.png]]
 
@@ -420,7 +420,7 @@ The name of a ''Read'' operation is the name of the output prefixed with "Read_"
 
 A ''Read'' operation returns the value of the corresponding output.
 
-Because a ''Read'' operation read the value of a B machine output, a ''Read'' operation is called at the third step of the B machine scheduling (see §12), when the outputs have been calculated. So, if the B machine has specific invariants which are the translation of Block constraints, then these invariants have to be verified at the end of the ''Read'' operations. That is why the pre-condition ''Phase = out'' is added to the ''Read'' operation when the B machine is the translation of an instance of a SysML block which have block constraint.
+Because a ''Read'' operation read the value of a B machine output, a ''Read'' operation is called at the third step of the B machine scheduling (see [[User-Documentation#Scheduling|Scheduling]]), when the outputs have been calculated. So, if the B machine has specific invariants which are the translation of Block constraints, then these invariants have to be verified at the end of the ''Read'' operations. That is why the pre-condition ''Phase = out'' is added to the ''Read'' operation when the B machine is the translation of an instance of a SysML block which have block constraint.
 
 An example of ''Read'' operations is given with the Figure 15.
 
@@ -437,7 +437,7 @@ The name of a write operation of an input is the name of the input prefixed with
 
 A ''Write'' operation takes as argument the new value of the corresponding input.
 
-Because a ''Write'' operation set the value of a B machine input, a ''Write'' operation is called at the first step of the B machine scheduling (see §12). So, if the B machine has specific invariants which are the translation of Block constraint, then these invariants do not have to be verified at the end of the ''Write'' operations. That is why the pre-condition ''Phase = in'' is added to the ''Write'' operation when the B machine is the translation of an instance of a SysML block which have block constraint.
+Because a ''Write'' operation set the value of a B machine input, a ''Write'' operation is called at the first step of the B machine scheduling (see [[User-Documentation#Scheduling|Scheduling]]). So, if the B machine has specific invariants which are the translation of Block constraint, then these invariants do not have to be verified at the end of the ''Write'' operations. That is why the pre-condition ''Phase = in'' is added to the ''Write'' operation when the B machine is the translation of an instance of a SysML block which have block constraint.
 
 An example of ''Write'' operations is given in Figure 16.
 
