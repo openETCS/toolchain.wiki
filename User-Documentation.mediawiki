@@ -233,6 +233,7 @@ This document describes how the SysML elements are translated in B code by the S
 | style="border:none;padding-top:0cm;padding-bottom:0cm;padding-left:0.191cm;padding-right:0.191cm;"| SysML Modeling rules for SysML to B (MFR14-ARC-839)
 
 |}
+
 === B model overview ===
 ==== architecture ====
 The generated B model has the architecture shown on Figure 1.
@@ -243,17 +244,17 @@ The generated B model has the architecture shown on Figure 1.
 
 A root machine named Main is automatically generated. It has an operation named ''run_cycle'' which calls the schedule operation of the imported B machine. Figure 2 and Figure 3 shows the B code of the machine ''Main''.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/main.png]]</center>
 
 <center>'''Figure 2: Main.mch'''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/main_i.png]]</center>
 
 <center>'''Figure 3: Main_i.imp where ''CoffeeMachine_1_schedule'' is the schedule operation of the B machine which corresponds to the root SysML Instance Specification'''</center>
 
 The machine ''Def_Types.mch'' is used to defined the enumerated sets that are used by the model. An example of the Def_Type code is given in Figure 4.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/Def_types.png]]</center>
 
 <center>'''Figure 4: ''Def_Types.mch'', where ''E_SugarLevel'' and ''Status'' are an example of a translation of SysML Enumeration Nodes. ''E_Phase'' is always generated'''</center>
 
