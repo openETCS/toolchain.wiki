@@ -346,7 +346,7 @@ In the INITIALISATION clause of the B machine, the inputs, outputs, local variab
 
 An example shown with the Figure 9.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/InitMachineSelector1.png]]</center>
 
 <center>'''Figure 9:'' SelectorController'' block and the INITIALISATION clause of its translated B machine'''</center>
 
@@ -377,15 +377,15 @@ The B implementation imports each B machine which corresponds to the value of th
 
 For example, the block ''System'' has three parts: ''Acquisition'', ''Ctrl'' and ''Outputs'' (see Figure 11). ''CoffeeMachine_1 ''is an instance of this block. It has three slots which define the value of the parts'' Acquisition'', ''Ctrl'' and ''Outputs''. These value are respectively the block instances Input_Interface_1, Controller_1 and OutputInterface_1 (see Figure 10). So the block instance ''CoffeeMachine_1 ''is translated into the B implementation CoffeeMachine_1_i which imports the B machines ''OutputInterface_1'', ''Input_Interface_1'' and ''Controller_1'' (see Figure 12).
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/InstanceSpec.png]]</center>
 
 <center>'''Figure 10: example of three Instance Specification nodes'''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/Blocks.png]]</center>
 
 <center>'''Figure 11: example of a simple model composed of four blocks'''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ImportsClause.png]]</center>
 
 <center>'''Figure 12: the IMPORTS clause of the B implementation of CoffeeMachine_1 '''</center>
 
@@ -402,11 +402,11 @@ A example is given with the Figure 13 and Figure 14. We can see that in the B ge
 ===== Clause OPERATIONS =====
 Same operation is defined in §4.1.5.
 
-[[Image:]]
+[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SugarLevel_DefValue.png]]
 
 <center>'''Figure 13: the property ''SugarLevel'' of the data type ''CoffeeCmd'' has a default value set to ''level2'''''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/InitImplSelector1.png]]</center>
 
 <center>'''Figure 14:'' SelectorController'' block and the clause INITIALISATION of its translated B implementation'''</center>
 
@@ -424,7 +424,7 @@ Because a ''Read'' operation read the value of a B machine output, a ''Read'' op
 
 An example of ''Read'' operations is given with the Figure 15.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsImplSelector.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsMachineSelector.png]]</center>
 
 <center>'''Figure 15: read operations for the outputs of the B module which corresponds to the block ''SelectorController''. On the left is the B machine, on the right the B implementation.'''</center>
 
