@@ -248,7 +248,7 @@ A root machine named Main is automatically generated. It has an operation named 
 
 <center>'''Figure 2: Main.mch'''</center>
 
-<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/main_i.png]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/Main_i.png]]</center>
 
 <center>'''Figure 3: Main_i.imp where ''CoffeeMachine_1_schedule'' is the schedule operation of the B machine which corresponds to the root SysML Instance Specification'''</center>
 
@@ -285,11 +285,11 @@ A SysML element typed with a Data Type Node will be translated to several variab
 
 An example is shown with the Figure 5 and Figure 6. The SysML output flow port ''MakeCoffee'' is translated in two B variables: ''MakeCoffee_CoffeeSelected'' and ''MakeCoffee_SugarLevel.''
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/DataTypeExample.png]]</center>
 
 <center>'''Figure 5: the block ''DataAcquisition'' has an output ''MakeCoffee'' which is typed with the Data Type ''CoffeeCmd'''''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/DataType_BCode.png]]</center>
 
 <center>'''Figure 6: a view of the translation of the SysML block ''DataAcquisition''. The output ''MakeCoffee'' is translated into two variables: ''MakeCoffee_CoffeeSelected'' and ''MakeCoffee_SugarLevel'''''</center>
 
@@ -324,9 +324,9 @@ A variable called ''Phase'' can also be declared in this clause. The ''Phase'' v
 
 An example of the ABSTRACT_VARIABLES clause is shown by Figure 7.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/TempController.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/AbstractVarClause.png]]</center>
 
-<center>'''Figure 7: The ABSTACT_VARIABLES clause of the translation of the block ''TemperatureController. ''There is no variable ''Phase'' because the block ''TemperatureController'' does not have a constraint.'''</center>
+<center>'''Figure 7: The ABSTRACT_VARIABLES clause of the translation of the block ''TemperatureController. ''There is no variable ''Phase'' because the block ''TemperatureController'' does not have a constraint.'''</center>
 
 ===== Clause INVARIANT =====
 In the INVARIANT clause, the inputs, outputs and local variables of the B machine are typed.
@@ -337,7 +337,7 @@ The translated constraint of a block shall be verified only after the outputs ca
 
 An example shown with the Figure 8: the block constraint "ChangeAmount<=CreditAmount" is translated in the invariant "Phase = out => (ChangeAmount<=CreditAmount)".
 
-[[Image:]]
+[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/InvariantSelector1.png]]
 
 <center>'''Figure 8: ''SelectorController'' block and the clause INVARIANT of its translated B machine. The block constraints are translated into invariants pre-conditioned by ''Phase = out''.'''</center>
 
