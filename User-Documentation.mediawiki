@@ -424,9 +424,9 @@ Because a ''Read'' operation read the value of a B machine output, a ''Read'' op
 
 An example of ''Read'' operations is given with the Figure 15.
 
-<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsImplSelector.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsMachineSelector.png]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsMachineSelector.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ReadFunctionsImplSelector.png]]</center>
 
-<center>'''Figure 15: read operations for the outputs of the B module which corresponds to the block ''SelectorController''. On the left is the B machine, on the right the B implementation.'''</center>
+<center>'''Figure 15: read operations for the outputs of the B module which corresponds to the block ''SelectorController''. First the B machine, then the B implementation.'''</center>
 
 ==== Write operations ====
 The ''Write'' operations are generated for each input of the B machine.
@@ -442,9 +442,9 @@ Because a ''Write'' operation set the value of a B machine input, a ''Write'' op
 An example of ''Write'' operations is given in Figure 16.
 
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/SelectorBlock.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/WriteFunctionsMachineSelector.png]] [[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/WriteFunctionsImplSelector.png]]</center>
 
-<center>'''Figure 16: write operations for the inputs of the B module which corresponds to the block ''SelectorController''. On the left is the B machine, on the right the B implementation.'''</center>
+<center>'''Figure 16: write operations for the inputs of the B module which corresponds to the block ''SelectorController''. First the B machine, then the B implementation.'''</center>
 
 ==== Phase operations ====
 The ''Phase'' variable is set to one of these values: In, Out, ScheduleReq. 
@@ -455,7 +455,7 @@ The ''Phase_In'' and ''Phase_ScheduleReq'' operation are called by the Schedule 
 
 The Phase operation are generated only when the B machine contains invariant coming from SysML block constraint.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/PhaseOperations.png]]</center>
 
 <center>'''Figure 17: operation Phase_In and Phase_ScheduleReq. The specification is identical to the implementation of these operations.'''</center>
 
@@ -472,11 +472,11 @@ The connection between the inputs and outputs of the imported B machines are ded
 
 For example, the B machine ''Controller_1 ''is the translation of an instance of the SysML block ''Controller'' (see Figure 18) which is composed of the parts ''Selector'', ''TemperatureCtrl'', ''CoffeeMaker'' and ''Timer''. The ibd of the block ''Controller'' shows how these parts are connected to each other and to their owning block (see Figure 19).
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/ControllerBlock.png]]</center>
 
 <center>'''Figure 18: block ''Controller'', which has four parts: ''Selector'', ''TemperatureCtrl'', ''CoffeeMaker'' and ''Timer'''''</center>
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/IBDController.png]]</center>
 
 <center>'''Figure 19: internal block diagram of the block Controller.'''</center>
 
@@ -494,7 +494,7 @@ For example, in Figure 19, parts ''Selector'' and ''TemperatureCtrl'' are the pa
 
 Note that the SysML to B translator tool does not manage yet the case of parts connected to each other in both directions, like the example depicted by the Figure 20. Thus, all the parts of a block shall be connected without cycle.
 
-<center>[[Image:]]</center>
+<center>[[https://raw.githubusercontent.com/openETCS/toolchain/master/tool/documentation-artwork/sysml2b-documentation/CycleExample.png]]</center>
 
 <center>'''Figure 20: ''CoffeeMaker'' and ''Timer'' are connected to each other in both direction, ''CoffeeMaker'' transmits data to ''Timer'' and ''Timer'' transmits data to ''CoffeeMaker'', which is forbidden'''</center>
 
