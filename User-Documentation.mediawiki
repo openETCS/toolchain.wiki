@@ -263,9 +263,9 @@ A B machine which is a translation of an instance of a SysML block can have inpu
 
 The scheduling of one B machine which corresponds to an instance of a SysML block must follow these steps:
 
-# Set the value of the inputs: ''Write'' operations (see §110);
-# Determine the value of the outputs: ''Schedule'' operation (see §112);
-# Set the Value of the outputs: ''Read'' operations (see §19).
+# Set the value of the inputs: [[User-Documentation#write-operations|''Write'' operations]];
+# Determine the value of the outputs: [[User-Documentation#schedule-operation|''Schedule'' operation]];
+# Set the Value of the outputs: [[User-Documentation#read-operations|''Read'' operations]].
 
 A variable called ''Phase'' is used to distinguish these steps. The ''Phase'' variable is set to the value "in" during the setting of the inputs, to the value "ScheduleReq" during the calculation of the outputs and to the value "out" when the new value of the outputs is set. 
 
