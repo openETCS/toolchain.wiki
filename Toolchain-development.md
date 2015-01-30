@@ -1,3 +1,5 @@
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] Decision at the WP7 Telco at 31.01.2015: The Sprint Activity Log will not longer maintained. Instead, on the Friday Telcos a status round will be held in which every WP7 Partner gives a short summary of their activities in the last week.
+
 # Sprint Activity Log
 
 ## [Tool Sprint 23 (Ends 05-Dec-14)](https://github.com/openETCS/toolchain/milestones/Toolspint%2023%20(Ends%205-December-2014))
