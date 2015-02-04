@@ -2,10 +2,8 @@ Planning of Scrum telco meeting every Tuesdays and Thursdays
 
 ### Upcoming session
 
-* **27.01.2015**
- - Start New sprint
- - Summary document
- - Unit tests actions
+* **05.02.2015**
+ - High priority Tasks for the ITEA review
 
 
 
