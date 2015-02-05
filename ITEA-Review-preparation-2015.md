@@ -1,0 +1,16 @@
+For the ITEA Review on 25.03, WP7 will present their work and also do a live demo of the toolchain. For a successfull review, we have to collect the work that has been done in WP7 and also have to collect features and plugins of the toolchain that are worth to be shown.
+
+## Partner contribution for presentation slides
+Every WP7 Partner should fill the following list of their contributions within WP7 (tools, documents, etc.). Please provide also links to your work. The partner contribution is used to create presentation slides.
+
+* (Partner) : (Contribution)
+
+## Potential plugins to show for the live demo
+Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
+
+
+* CEA : Papyrus for SysML modeling (used in WP3 to model the OBU System Architecture)
+* MERCE: SysML to B transformation (formal specification of the System behavior according to the Open Proofs idea)
+* FM/CEA : ProR (requirements management)
+* FHG : SysML constraint checker (used in WP3 to check the models for transformation to B, transformation to Scade, naming conventions, etc.)
+* FHG: SysML to Scade Transformation (transform the system architecture model to an initial scade model for later refinement)
