@@ -11,13 +11,16 @@ Every WP7 Partner should fill the following list of their contributions within W
    * [Tool chain Architecture and Overview](https://github.com/openETCS/toolchain/tree/master/T7.3/ToolChainArchitecture)
 * TWT:
    * [Qualification Process](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3)
+* Mitsubishi Electric:
+   * SysML to B translator https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml2b.transformation
+   * Integration of SysML2B in toolchain GUI https://github.com/openETCS/toolchain/tree/SysML2B_GUI_integration/tool/bundles/org.openetcs.sysml2b.ui
    
 ## Potential plugins to show for the live demo
 Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
 
 
 * CEA : Papyrus for SysML modeling (used in WP3 to model the OBU System Architecture)
-* MERCE: SysML to B transformation (formal specification of the System behavior according to the Open Proofs idea)
+* MERCE: SysML to B transformation **Yes!** (formal specification of the System behavior according to the Open Proofs idea)
 * FM/CEA : ProR (requirements management)
 * FHG : SysML constraint checker (used in WP3 to check the models for transformation to B, transformation to Scade, naming conventions, etc.)
 * FHG: SysML to Scade Transformation (transform the system architecture model to an initial scade model for later refinement)
