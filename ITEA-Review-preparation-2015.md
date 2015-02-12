@@ -15,6 +15,8 @@ Every WP7 Partner should fill the following list of their contributions within W
    * SysML to B translator https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml2b.transformation
    * Integration of SysML2B in toolchain GUI https://github.com/openETCS/toolchain/tree/SysML2B_GUI_integration/tool/bundles/org.openetcs.sysml2b.ui
    * Documentation of SysML2B : https://github.com/openETCS/toolchain/wiki/User-Documentation#SysML_to_B_transformation
+   * Coffe Machine example: https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.sysml2b.example
+
    
 ## Potential plugins to show for the live demo
 Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
