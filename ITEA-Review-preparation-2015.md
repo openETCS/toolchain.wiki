@@ -27,6 +27,13 @@ Every WP7 Partner should fill the following list of their contributions within W
    * [Test Plan](https://github.com/openETCS/toolchain/tree/master/T7.3/TestPlan)
    * Documentation
 
+* CEA:
+   * Papyrus bug correction
+   * Toolchain plugin integration (UML to B)
+   * Eclipse GUI training
+   * Toolchain migration to Luna based Eclipse
+   * ProR <-> Papyrus plugin devellopement participation
+
 ## Potential plugins to show for the live demo
 Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
 
