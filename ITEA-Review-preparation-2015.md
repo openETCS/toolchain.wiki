@@ -21,7 +21,12 @@ Every WP7 Partner should fill the following list of their contributions within W
    * Analysis of the Ceiling Speed Monitoring  (CSM) model
 * ALL4TEC:
    * ESF (European Safety Framework) – Safety analysis of a Papyrus model
-   
+* SQS: 
+   * [Documentation Plugin](https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.documentation), [Documentation Plugin Unit Test](https://github.com/openETCS/toolchain/tree/master/tool/bundles/org.openetcs.documentation.test)
+   * [Qualification Process](https://github.com/openETCS/toolchain/tree/master/T7.3/D7.3)
+   * [Test Plan](https://github.com/openETCS/toolchain/tree/master/T7.3/TestPlan)
+   * Documentation
+
 ## Potential plugins to show for the live demo
 Please list plugins that potentially can be shown at the review. Every plugin that does not work stable till 27.02, can not be part of the live demo. The following list probably has to be prioritized.
 
