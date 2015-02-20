@@ -29,6 +29,8 @@ Every WP7 Partner should fill the following list of their contributions within W
 
 * CEA:
    * Papyrus bug correction
+        * https://bugs.eclipse.org/bugs/show_bug.cgi?id=439094
+        * https://bugs.eclipse.org/bugs/show_bug.cgi?id=452669
    * Toolchain plugin integration (UML to B)
    * Eclipse GUI training
    * Toolchain migration to Luna based Eclipse
