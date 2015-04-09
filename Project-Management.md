@@ -1,5 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 31 (30-Mar-2015 - 10-Apr-2015)
+
+## Weekly Activities (06-Apr-2015)
+
+* **Regrouping after WP7 leadership change:** In Q1, WP7 was lead by Alexander Stante.  We just changed back to Michael Jastram, who will lead the WP for the reminder of the project.
+* **Catching up with partners:** Michael talked to a number of partners in Paris, and had a number of individual phone calls this week to catch up.
+* **EclipseCon France:** The call for contributions is running until April 14, and it would be nice to submit a joint talk.  So far, there has been interest from Matthieu and Silvano.
+
+# Toolsprint 25 - 30
+
+Activities have not been recorded in this period, due to a change in WP Leadership in this time.
+
 # Toolsprint 24 (08-Dec-2014 - 19-Dec-2014)
 
 ## Weekly Activities (19-Dec-2014)
