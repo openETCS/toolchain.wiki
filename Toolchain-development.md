@@ -7,7 +7,7 @@ Formal Mind | WP Leadership | Q2-Q4
 Formal Mind | ProR-related development | Q2-Q4
 Fraunhofer | WP Leadership | Q1
 LAAS | Data Dictionary |
-MERCE | SysML-to-B (work on Luna, UI integration, experiment) | Q2-Q4
+MERCE | SysML-to-B (work on Luna, UI integration, tests, experiments) | Q2-Q4
 
 # Sprint Activity Log
 
