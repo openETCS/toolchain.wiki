@@ -9,10 +9,16 @@ This page provides an overview of the project status of the openETCS toolchain w
 * **Telco on Build Infrastructure:** We will use next week's timeslot to straighten up the build infrastructure.  This activity has been triggered by [US-SysML-to-B](https://github.com/openETCS/toolchain/labels/US-SysML-to-B), which can currently not be built, due to Eclipse dependency issues.
 * **Test Plan Presentation:** There have been discussions on presenting the Test plan on Friday at 10:00.  However, I have not seen an invitation to this.  Therefore, @idelatorre, please send a reminder if it will take place.
 * **WP7 summer workshop:** I started to work with DB to colocate a workshop with the 9th PCC meeting in Munich, probably the morning of July 2nd.
+* **Active organizations:** According to our [survey](https://github.com/openETCS/toolchain/wiki/Toolchain-development), the following organizations are active in WP7 for the rest of the year - anybody missing?
+  * CEA
+  * Formal Mind
+  * Fraunhofer
+  * LAAS
+  * MERCE
 
 # Toolsprint 31 (30-Mar-2015 - 10-Apr-2015)
 
-## Weekly Activities (06-Apr-2015)
+## Weekly Activities (09-Apr-2015)
 
 * **Regrouping after WP7 leadership change:** In Q1, WP7 was lead by Alexander Stante.  We just changed back to Michael Jastram, who will lead the WP for the reminder of the project.
 * **Catching up with partners:** Michael talked to a number of partners in Paris, and had a number of individual phone calls this week to catch up.
