@@ -1,5 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 32 (13-Apr-2015 - 24-Apr-2015)
+
+## Weekly Activities (16-Apr-2015)
+
+* **EclipseCon France:** We decided to postpone a joint submission for EclipseCon Europe.  I am not aware of any WP7-submissions, except one by myself that only marginally concerns openETCS.
+* **Thursday Telco:** We now have a Thursday Telco slot from 9:00-10:00, which should show up in all your calendars (if not, please contact the project office).  We will use this timeslot on an as-needed basis.
+* **Telco on Build Infrastructure:** We will use next week's timeslot to straighten up the build infrastructure.  This activity has been triggered by [US-SysML-to-B](https://github.com/openETCS/toolchain/labels/US-SysML-to-B), which can currently not be built, due to Eclipse dependency issues.
+* **Test Plan Presentation:** There have been discussions on presenting the Test plan on Friday at 10:00.  However, I have not seen an invitation to this.  Therefore, @idelatorre, please send a reminder if it will take place.
+* **WP7 summer workshop:** I started to work with DB to colocate a workshop with the 9th PCC meeting in Munich, probably the morning of July 2nd.
+
 # Toolsprint 31 (30-Mar-2015 - 10-Apr-2015)
 
 ## Weekly Activities (06-Apr-2015)
