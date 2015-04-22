@@ -2,7 +2,7 @@
 
 Partner | Activity | Timeframe
 ------- | -------- | ---------
-CEA     | Luna Migration | by the end of Q2
+CEA     | Luna Migration + builds | by the end of Q2
 ENSEEIHT | Marc Pantel: "the funding of academic partners in ITEA projects only covers non permanent people (...) currently, we did not find the appropriate candidate." 2015-Feb-03
 Formal Mind | WP Leadership | Q2-Q4
 Formal Mind | ProR-related development | Q2-Q4
