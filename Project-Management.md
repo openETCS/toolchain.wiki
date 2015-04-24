@@ -2,6 +2,20 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 32 (13-Apr-2015 - 24-Apr-2015)
 
+## Weekly Activities (24-Apr-2015)
+
+* **Build System:** During the migration from Kepler to Luna, our build system (Maven/Tycho/Eclipse/Cloudbees) stopped functioning.  Matthieu took this on, allowing development to continue (Thanks!).  We now need to automate the build system again and document the build process.  Ingo (Formal Mind) will take on this task.
+
+* **SysML2B:** SysML2B is currently not functioning with Luna.  David and Matthieu tracked this down to Acceleo.  David has both a simple test setup, as well contacts with the three projects that are involved (Papyrus, Acceleo and theSysML2B).  He is driving this issue.
+
+* **Subset26-to-ReqIF:** Moritz uploaded a [new version](https://github.com/morido/subset026reqif/blob/master/CHANGELOG.md) of the converted Subset-26.  Please check it out, he did a great job on this, thanks!.  He is also resolving the remaining issues regarding licensing - there were some questions due to the libraries that his plug-in uses.
+
+* **ProR rendering:** Related to the Subset-26, we (Formal Mind) are working on improvements to the ReqIF editor.  In particular, we are looking at ways to make it easier to see embedded images as a whole.
+
+* **Test Plan Presentation:** @idelatorre is working with the project office on identifying a time that works for all.
+
+* **LAAS Availability:** Lukasz (LAAS) is leaving openETCS, as he took on a new position.  Congratulations to Lukasz, but WP7 loses a strong team member.  Silvano will participate Friday (today), to propose an alternative solution to continue LAAS involvement in WP7.
+
 ## Weekly Activities (16-Apr-2015)
 
 * **EclipseCon France:** We decided to postpone a joint submission for EclipseCon Europe.  I am not aware of any WP7-submissions, except one by myself that only marginally concerns openETCS.
