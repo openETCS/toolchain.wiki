@@ -8,7 +8,7 @@ To set up a development environment for the openETCS tool, perform the following
 ## Choose a protocol (e.g. https or ssh)
 ## Choose the branch you want to clone and where the local copy will be set on your computer.
 ## Click Import existing project and select a project.
-# Set the target platform. It's located in org.openetcs.releng.target/openETCS-Kepler.target <br /> 
+# Set the target platform. It's located in org.openetcs.releng.target/openETCS-Luna.target <br /> 
 The target platform defines what need to be build to create the openETCS product.
 # To run openETCS as configured, use org.openetcs.releng.products/openETCS.product
 
