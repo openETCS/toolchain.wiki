@@ -1,6 +1,6 @@
 = Setting up the development environment =
 To set up a development environment for the openETCS tool, perform the following steps:
-# Download the Eclipse Modeling Tools (Kepler SR2)
+# Download the Eclipse Modeling Tools (Luna SR2)
 # Import the Eclipse projects from this git [https://github.com/openETCS/toolchain/tree/master/tool/bundles repository]. <br /> A tutorial on how to configure Egit may be found [http://eclipsesource.com/blogs/tutorials/egit-tutorial/ here].
 ## From Menu File>Import... select Git>Project from Git
 ## Choose "Clone URI"
