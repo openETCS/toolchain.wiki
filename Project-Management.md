@@ -1,5 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 33 (27-Apr-2015 - 8-May-2015)
+
+## Weekly Activities (7-May-2015)
+
+* **LAAS to work on Traceability:** Our highest priority backlog item is US-Traceabiliy-Architecture. LAAS volunteered to take this on and will get started soon.
+* **Build System:** We still didn't manage to fix our build system (Maven/Tycho/Jenkins) - please stay tuned for updates.
+* **All4Tec at EclipseCon France:**  All4Tec got accepted for an Ignite Talk at EclipseCon - congratulations!
+* **Acceleo incopatibility:** David talked to Obeo regarding the Acceleo incompatibility - it looks like a workaround is available.
+* **Test Plan:** We are still working on finding a timeslot for Izaskun to report her results.
+
+## Weekly Activities (30-Apr-2015)
+
+* **New Team Member:** LAAS (Silvano) added a new team member to the project, Faiez Zalila. Welcome!
+* **Resource Bottleneck at ENSEEIHT:** Marc Pantel currently does not have anyone for openETCS.  He is trying to recruit external help.
+* **May Holiday:** No Telco due to Holiday
+
 # Toolsprint 32 (13-Apr-2015 - 24-Apr-2015)
 
 ## Weekly Activities (24-Apr-2015)
