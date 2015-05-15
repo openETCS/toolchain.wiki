@@ -11,6 +11,14 @@ To set up a development environment for the openETCS tool, perform the following
 # Set the target platform. It's located in org.openetcs.releng.target/openETCS-Luna.target <br /> 
 The target platform defines what need to be build to create the openETCS product.
 # To run openETCS as configured, use org.openetcs.releng.products/openETCS.product
+## *Note:* A lot of components will be missing if run "as is".  Therefore, follow these steps to run the product through Eclipse:
+## Open openETCS.product and click "Launch an Eclipse application" from the "Overview" page.
+## Just close it right away after it started.
+## Now edit the Run configuration via "Run | Run Configurations..."
+## Select the correct run configuration in the left pane: "Eclipse Application | openETCS.product"
+## Select the tab "Plug-ins"
+## In the "Launch with" dropdown, select "all workspace and enabled target plug-ins"
+## That's it (launch with run).  You have to do this only once.
 
 To Build the  OpenETCS product
 # Install latest Maven 
@@ -18,6 +26,7 @@ To Build the  OpenETCS product
      mvn clean verify
 
 == OpenETCS Project description ==
+
 The openETCS core product definition is made of the following project 
 * org.openetcs.releng.parent: use for the maven build
 * org.openetcs.releng.products: List of included features, branding, licencing ...
