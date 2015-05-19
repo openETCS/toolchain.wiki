@@ -1,5 +1,21 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 33 (11-May-2015 - 22-May-2015)
+
+## Weekly Activities (21-May-2015)
+
+## Weekly Activities (14-May-2015)
+
+* **Maven-Build working again:** We managed to fix the maven build scripts to automatically create the openETCS product.  We are still looking into automating it again on CloudBees.  This is simple in principle, but we are concerned about the long-term viability of staying with CloudBees.
+
+* **ReqIF Converter:** Even though the Word-to-ReqIF conversion of Subset-26 already works extremely well, Moritz is continuing to make improvements.  For instance, he is working on the recognition of recurring phrases for traceability.
+
+* **LAAS to work on Traceability:** Faiez started to work on traceability, which is now our highest priority project backlog item.  He started by familiarizing himself with Cecile's traceability architecture document and will work with WP3 and WP4 to make sure that we will consider their requirements.
+
+* **ENSEEIHT:** There are still no news from Marc Pantel regarding using their funds. He is looking into using the funds to hire Raphael, who could provide ReqCycle expertise
+
+* ** 
+
 # Toolsprint 33 (27-Apr-2015 - 8-May-2015)
 
 ## Weekly Activities (7-May-2015)
