@@ -4,6 +4,10 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (21-May-2015)
 
+* **Munich workshop:** As we have an extremely small team, there will not be a formal workshop in Munich in July 2nd.
+* **Traceability:** Faiez started to study the existing materials to take over this important backlog item.
+* **Maven-Build:** Matthieu confirmed that the build scripts are working.
+
 ## Weekly Activities (14-May-2015)
 
 * **Maven-Build working again:** We managed to fix the maven build scripts to automatically create the openETCS product.  We are still looking into automating it again on CloudBees.  This is simple in principle, but we are concerned about the long-term viability of staying with CloudBees.
