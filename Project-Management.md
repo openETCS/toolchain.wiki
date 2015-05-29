@@ -1,5 +1,11 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (29-May-2015)
+
+* **Luna rollout:** We now have a working Luna build system and successfully built the toolchain on Cloudbees.  We plan on merge the Luna branch into the master branch next week.
+* **Word-to-ReqIF Converter:** As the converter has been completed, Moritz posted an updated version of the .reqif models.  Additionally, he is actively reaching out to the community to ensure that his work will survive the projects.  If anyone has c
+* **openETCS installation problems:** There were problems with the current toolchain in Windows due to long filenames. We're looking into this.
+
 # Toolsprint 33 (11-May-2015 - 22-May-2015)
 
 ## Weekly Activities (21-May-2015)
