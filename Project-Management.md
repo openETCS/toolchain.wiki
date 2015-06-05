@@ -6,7 +6,9 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **Luna rollout:** The Luna branch has been merged into master and a build successfully triggered on cloudbees.  The release is being prepared right now.
 * **openETCS installation problems:** Peter reported problems with the latest release, being unable to unpack the zip file due to "file names that are too long".  This is a known problem on Windows, but I could not reproduce it (on my Windows machine).  Does anybody else have this problem, or has a workaround?
-* **Build automation for WP4:** We started to work on [US-Model-Building-CI Prio](https://github.com/openETCS/product-backlog/issues/68) wor WP4.  How this task evolved is documented in [#487](https://github.com/openETCS/toolchain/issues/487) #487
+* **Build automation for WP4:** We started to work on [US-Model-Building-CI Prio](https://github.com/openETCS/product-backlog/issues/68) wor WP4.  How this task evolved is documented in [#487](https://github.com/openETCS/toolchain/issues/487)
+* **Traceability:** Here is the update from LAAS (Faiez): "I have just completed reading the three documents (D7.1, D7.2 deliverables and the Traceability Architecture Document). 
+Shortly, I wish obtain a detailed list of concrete tasks to do. "
 
 ## Weekly Activities (29-May-2015)
 
