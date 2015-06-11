@@ -1,8 +1,15 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-# Toolsprint 34 (25-May-2015 - 5-Jun-2015)
+# Toolsprint 35 (8-Jun-2015 - 19-Jun-2015)
 
-## Weekly Activities (5-May-2015)
+## Weekly Activities (11-Jun-2015)
+
+* **Luna rollout:** We're still ironing out a few kinks in the release, mainly related to the copying of the binaries.  The release is essentially done, the binaries available from cloudbees for now.
+* **Build automation for WP4:** An initial implementation of the build automation is active.  We are now working on improvements, as documented in  in [#492](https://github.com/openETCS/toolchain/issues/492)
+* **Test Plan presentation:** No updates from Izaskun
+* **Traceability:** No news from Faiez
+
+## Weekly Activities (5-Jun-2015)
 
 * **Luna rollout:** The Luna branch has been merged into master and a build successfully triggered on cloudbees.  The release is being prepared right now.
 * **openETCS installation problems:** Peter reported problems with the latest release, being unable to unpack the zip file due to "file names that are too long".  This is a known problem on Windows, but I could not reproduce it (on my Windows machine).  Does anybody else have this problem, or has a workaround?
