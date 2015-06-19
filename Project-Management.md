@@ -2,6 +2,13 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 # Toolsprint 35 (8-Jun-2015 - 19-Jun-2015)
 
+## Weekly Activities (19-Jun-2015)
+
+* **Luna rollout:** The rollout will take place this afternoon.
+* **Test Plan presentation:** Izaskun will coordinate with the project office to plan something for the 1st week of July.  She may join today's telco to give an update in person.
+* **SysML2B:** Ingo and David have been troubleshooting the problems with Luna ([#486](https://github.com/openETCS/toolchain/issues/486)), and made some progress. Hopefully, a solution will be available soon.
+* **July plans:** I have a lot of traveling coming up, as well as some vacation.  This means that I will not be available the next five Fridays.  Ingo will cover WP7 during that time, and I will be still available, via email at least.
+
 ## Weekly Activities (11-Jun-2015)
 
 * **Luna rollout:** We're still ironing out a few kinks in the release, mainly related to the copying of the binaries.  The release is essentially done, the binaries available from cloudbees for now.
