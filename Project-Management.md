@@ -1,5 +1,11 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+# Toolsprint 36 (22-Jun-2015 - 03-Jul-2015)
+
+## Weekly Activities (25-Jun-2015)
+
+* **Traceability:** Faiez (Laas) to work on  [#471](https://github.com/openETCS/toolchain/issues/471). WP3 and WP4, please observe and comment these activities.
+
 # Toolsprint 35 (8-Jun-2015 - 19-Jun-2015)
 
 ## Weekly Activities (19-Jun-2015)
