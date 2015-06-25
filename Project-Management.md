@@ -5,6 +5,9 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (25-Jun-2015)
 
 * **Traceability:** Faiez (Laas) to work on  [#471](https://github.com/openETCS/toolchain/issues/471). WP3 and WP4, please observe and comment these activities.
+* **Word-to-ReqIF-Converter:** Moritz completed his Diploma Thesis - congratulations!
+* **SysML2B-Converter:** Ingo and David made progress on the problems with Luna, and will report
+* **Test Plan presentation:** Izaskun is coordinating with the project office and will hopefully announce the date and time on Friday.
 
 # Toolsprint 35 (8-Jun-2015 - 19-Jun-2015)
 
