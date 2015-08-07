@@ -1,5 +1,19 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (7-Aug-2015)
+*    **Modelling CI:** The continuous integration for the modeling team via Jenkins (on Cloudbees) is up and running.
+*    **SysML2B:** We provided a workaround to the Acceleo-problem. However, this requires the tool to run via Eclipse, not ant, as it had been designed initially.
+*    **Future of SysML2Scade-Converter:** We had a brief discussion regarding the SysML2Scade converter from Fraunhofer. I don't think we can continue any development here, but would like to briefly bring it up in the discussion
+*    **EclipseCon Europe:** There were submissions by All4Tec and Formal Mind.  Did anyone else from WP7 submit something?
+*    **RMF release coming up end of August:** We will update openETCS accordingly.
+*    **Traceability:** Hopefully, LAAS will provide an update at today's telco.
+*    **Test Plan Presentation:** Hopefully, Izaskun will provide an update at today's telco
+*    **Q3/Q4 planning for WP7:** As openETCS will end in less than half a year, we started to plan the activities for this time period.  Expect some additional communication in the next days/weeks.
+
+# Summer break
+
+Activities continued informally during this time period.
+
 # Toolsprint 36 (22-Jun-2015 - 03-Jul-2015)
 
 ## Weekly Activities (25-Jun-2015)
