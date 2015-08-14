@@ -3,7 +3,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (14-Aug-2015)
 
 * **SysML2B Implementation:** With the workaround to the Acceleo-problem, we concluded today the user story [US-SysML-to-B](https://github.com/openETCS/product-backlog/issues/7).
-* **SysML2B Demonstration:** In addition, we created a new user story US-SysML-to-B-demonstration to create a case study that shows this technology on a small example.  David will drive this.
+* **SysML2B Demonstration:** In addition, we created a new user story [US-SysML-to-B-demonstration](https://github.com/openETCS/product-backlog/issues/75) to create a case study that shows this technology on a small example.  David will drive this.
 * **Lukasz leaves the team:** Lukasz Fronc left LAAS, who was driving the traceability architecture.  For the time being, Jan Welte will own traceability.  Hopefully, Silvano (LAAS) will soon tell us who will fill in for Lukasz.  Also, hopefully Raphaël Faudou from Samares will soon join the team.
 * **Talk accepted:** Moritz and I submitted a talk to [TdSE](http://www.tdse.org/), which is the German INCOSE conference.  The title is "Solide Anforderungen dank ReqIF im europäischen, grenzüberschreitenden Schienenverkehr" (Solid Requiremenets thanks to ReqIF in european, cross-border rail traffic"
 
