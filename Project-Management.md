@@ -2,7 +2,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (14-Aug-2015)
 
-* ** Test Plan presentation:** Izaskun presented the test plan, which will be uploaded to our YouTube-Channel shortly.  With this, we also closed [US-Test-Plan](https://github.com/openETCS/product-backlog/issues/3).
+* **Test Plan presentation:** Izaskun presented the test plan, which will be uploaded to our YouTube-Channel shortly.  With this, we also closed [US-Test-Plan](https://github.com/openETCS/product-backlog/issues/3).
 * **SysML2B Implementation:** With the workaround to the Acceleo-problem, we concluded today the user story [US-SysML-to-B](https://github.com/openETCS/product-backlog/issues/7).
 * **SysML2B Demonstration:** In addition, we created a new user story [US-SysML-to-B-demonstration](https://github.com/openETCS/product-backlog/issues/75) to create a case study that shows this technology on a small example.  David will drive this.
 * **Lukasz leaves the team:** Lukasz Fronc left LAAS, who was driving the traceability architecture.  For the time being, Jan Welte will own traceability.  Hopefully, Silvano (LAAS) will soon tell us who will fill in for Lukasz.  Also, hopefully Raphaël Faudou from Samares will soon join the team.
