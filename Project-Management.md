@@ -2,9 +2,10 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (21-Aug-2015)
 
-* **openETCS at EclipseCon:** Talk accepted: [openETCS - Eclipse in the Rail Domain](https://www.eclipsecon.org/europe2015/session/openetcs-eclipse-rail-domain)
+(https://www.eclipsecon.org/europe2015/session/openetcs-eclipse-rail-domain)
 * **US-Master-Branch-Error-Free:** First process has been created [#498](https://github.com/openETCS/toolchain/issues/498)
 * **US-Scade-to-Open:** New Product backlog item, which Silvano will take over
+* **openETCS at EclipseCon:** Talk accepted: [openETCS - Eclipse in the Rail Domain]
 
 ## Weekly Activities (14-Aug-2015)
 
