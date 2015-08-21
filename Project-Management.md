@@ -1,5 +1,11 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (21-Aug-2015)
+
+* **openETCS at EclipseCon:** Talk accepted: [openETCS - Eclipse in the Rail Domain](https://www.eclipsecon.org/europe2015/session/openetcs-eclipse-rail-domain)
+* **US-Master-Branch-Error-Free:** First process has been created [#498](https://github.com/openETCS/toolchain/issues/498)
+* **US-Scade-to-Open:** New Product backlog item, which Silvano will take over
+
 ## Weekly Activities (14-Aug-2015)
 
 * **Test Plan presentation:** Izaskun presented the test plan, which will be uploaded to our YouTube-Channel shortly.  With this, we also closed [US-Test-Plan](https://github.com/openETCS/product-backlog/issues/3).
