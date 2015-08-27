@@ -1,11 +1,17 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (28-Aug-2015)
+
+* **US-Master-Branch-Error-Free:** Please comment [#498](https://github.com/openETCS/toolchain/issues/498) if you have any more thoughts. We plan on realizing this starting next week.
+* **US-User-Docu:** Formal Mind took over this issue, as SQS, who was originally assigned, is out of resources.
+* **Traceability uncertainty:** Marc Pantel is working hard to get Samares on board, as they have the expertise to take on traceability. However, due to the unresponsiveness of the French Cluster Leader so far, this has not happened yet.
+* **US-Scade-to-Open:** Silvano will work on this important topic. So far, no team member from LAAS has been nominated.
+
 ## Weekly Activities (21-Aug-2015)
 
-(https://www.eclipsecon.org/europe2015/session/openetcs-eclipse-rail-domain)
 * **US-Master-Branch-Error-Free:** First process has been created [#498](https://github.com/openETCS/toolchain/issues/498)
 * **US-Scade-to-Open:** New Product backlog item, which Silvano will take over
-* **openETCS at EclipseCon:** Talk accepted: [openETCS - Eclipse in the Rail Domain]
+* **openETCS at EclipseCon:** Talk accepted: [openETCS - Eclipse in the Rail Domain](https://www.eclipsecon.org/europe2015/session/openetcs-eclipse-rail-domain)
 
 ## Weekly Activities (14-Aug-2015)
 
