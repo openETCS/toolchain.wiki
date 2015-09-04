@@ -1,5 +1,11 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (4-Sep-2015)
+
+* **RMF-Release imminent:** We are in the final stages of releasing RMF 0.13.0.
+* **Traceability:** Looks like we're making some progress on getting Samares as a subcontractor on board.  This will be discussed today at the PMB meeting
+* **US-Master-Branch-Error-Free:** Hopefully, next week, we'll have some results.
+
 ## Weekly Activities (28-Aug-2015)
 
 * **US-Master-Branch-Error-Free:** Please comment [#498](https://github.com/openETCS/toolchain/issues/498) if you have any more thoughts. We plan on realizing this starting next week.
