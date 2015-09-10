@@ -86,13 +86,47 @@ It is recommended to work on a separate branch, if a modification is expected to
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] Note that it's (almost) impossible to merge binary files.  Therefore, use feature branches only for text files.
 
-=== Build Master Workflow ===
+=== Buildmaster Workflow ===
 
 The build master is responsible for updating the ''stable'' branch such that it contains a model with certain quality criteria.
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] It is up to the modeling teams to define the quality criteria and is explicitly not listed here.  At a minimum, ''stable'' should not contain compile errors.
 
-To ensure that work takes place on the
-  A consumer shall '''not''' commit model changes 
+The buildmaster performs the following steps:
 
-== Modeler Workflow ==
+==== Create Release Branch ====
+
+The buildmaster creates a new release branch:
+
+'''Create Release Branch'''
+ git checkout -b release
+
+==== QA on Release Branch ====
+
+Now the buildmaster can ensure that the release branch has the required quality, without affecting other users.
+
+This is also the right time to bump up version numbers, if desired.
+
+==== Releasing to ''stable'' ====
+
+Once everything is as desired, the ''release'' branch can be merged into stable:
+
+''Merge into stable''
+ git checkout master
+ git merge --no-ff release
+
+It is recommended to create a tag (enter the correct version, of course):
+
+''Tag the release''
+ git tag -a v.2
+
+Last, the changes the buildmaster performed need to be merged back into the master branch:
+
+''Update master''
+ git checkout master
+ git merge --no-ff release
+
+At this point, the release branch is not needed any more and can be deleted:
+
+''Delete Release''
+git branch -d release
