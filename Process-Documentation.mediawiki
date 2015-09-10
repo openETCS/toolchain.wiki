@@ -37,4 +37,4 @@ One requirement is to impose as little inconveniences to the team as possible.  
 
 == Detailed process ==
 
-[[File:https://raw.github.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.svg]]
+[[https://raw.github.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.svg]]
