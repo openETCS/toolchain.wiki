@@ -35,6 +35,10 @@ One requirement is to impose as little inconveniences to the team as possible.  
 # Once stable is stabilized, the adjustments are merged back into master.
 # The stable model is tagged
 
+== Prerequisites ==
+
+This is not a git tutorial.  We provide command line commands for your convenience, but won't cover their meaning in Detail.
+
 == Detailed process ==
 
 The following image depicts the process.  There are two mandatory branches, ''master'' and ''stable''. Modelers can also create an arbitrary number of feature branches. The rule of thumb is:
@@ -45,18 +49,38 @@ The following image depicts the process.  There are two mandatory branches, ''ma
 
 [[https://raw.githubusercontent.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.png]]
 
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] This process is kept concise on purpose.  If you need more background, or if you need a more exotic functionality, please consult the [gitFlow](http://nvie.com/posts/a-successful-git-branching-model/) documentation.
+
 === Consumer Workflow ===
 
 A consumer is interested in always working on a stable model, even if it is slightly outdated.  To ensure that a consumer does not accidentally changes the branch, the model shall be used only read-only, by checking it out anonymously, as follows:
 
- '''Initial Consumer Checkout'''
- git clone https://github.com/openETCS/modeling.git
+'''Initial Consumer Checkout'''
+ git clone -b stable https://github.com/openETCS/modeling.git
 
 To update the model with a new version, use the following command in the model folder:
 
- '''Update the stable model'''
+'''Update the stable model'''
  git pull
 
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] Note: Nothing is stopping you from modifying the model, you just cannot update the repository.  If you modify the model (by accident or purpose), you may want to check out a fresh version, as you may get merge conflicts otherwise.
+
+=== Producer Workflow ===
+
+A producer is actively working on the model.  '''All changes''' should be done on the ''master'' branch, '''no exceptions!'''
+
+As master is checked out by default, producers can clone without specifying a branch.  There are approaches to cloning the repository:
+
+'''Committers''' of the openETCS modeling repository can check out the repository using their gitHub identity.  This allows them to push changes directly to the repository.
+
+'''Non-Committers''' must check out the repository read-only. To push changes, they must issue a pull request.
+
+'''Check out the development repository as a committer'''
+ git clone git@github.com:openETCS/modeling.git
+
+
+
+To ensure that work takes place on the
   A consumer shall '''not''' commit model changes 
 
 == Modeler Workflow ==
