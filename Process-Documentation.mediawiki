@@ -29,10 +29,10 @@ One requirement is to impose as little inconveniences to the team as possible.  
 
 == High-Level process description ==
 
-1. Modellers work on master
-2. Optionally, they may use features branches that are merged into master upon completion
-3. On regular intervals (or as needed), the build master will merge the changes from master into stable.
-4. Once stable is stabelized, the adjustments are merged back into master.
-5. The stable model is tagged
+# Modelers work on master
+# Optionally, they may use features branches that are merged into master upon completion
+# On regular intervals (or as needed), the build master will merge the changes from master into stable.
+# Once stable is stabilized, the adjustments are merged back into master.
+# The stable model is tagged
 
 == Detailed process ==
