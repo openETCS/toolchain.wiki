@@ -37,4 +37,10 @@ One requirement is to impose as little inconveniences to the team as possible.  
 
 == Detailed process ==
 
+The following image depicts the process.  There are two mandatory branches, ''master'' and ''stable''. Modelers can also create an arbitrary number of feature branches. The rule of thumb is:
+
+'''Producers''' of content should work on the ''master'' branch, which should contain the latest greatest, but may be broken.
+
+'''Consumers''' of content should use the ''stable'' branch, which is guaranteed to work, but may be outdated.
+
 [[https://raw.githubusercontent.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.png]]
