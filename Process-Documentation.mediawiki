@@ -23,7 +23,7 @@ As a modeler, I want to see the requirement(s) associated with a model element, 
 
 For the modeling and V&V teams it is important that the modeling repository contains only artifacts that compile without errors (at a minimum).  Due to the nature of the tools used (Scade Suite requiring expensive licenses), it is not possible to perform build automation within openETCS.
 
-Therefore, a lightweight, manual process is needed to ensure error-freeness in the repository. The following process is inspired by [gitFlow](http://nvie.com/posts/a-successful-git-branching-model/).
+Therefore, a lightweight, manual process is needed to ensure error-freeness in the repository. The following process is inspired by [http://nvie.com/posts/a-successful-git-branching-model/ gitFlow].
 
 One requirement is to impose as little inconveniences to the team as possible.  They are currently working on the master branch. We will keep it that way, even though gitFlow works differently.  In fact, the main change can be seen as a change in naming convention: (gitFlow)develop becomes (openETCS) master, and (gitFlow) master becomes (openETCS) stable.
 
@@ -49,7 +49,7 @@ The following image depicts the process.  There are two mandatory branches, ''ma
 
 [[https://raw.githubusercontent.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.png]]
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] This process is kept concise on purpose.  If you need more background, or if you need a more exotic functionality, please consult the [gitFlow](http://nvie.com/posts/a-successful-git-branching-model/) documentation.
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] This process is kept concise on purpose.  If you need more background, or if you need a more exotic functionality, please consult the [http://nvie.com/posts/a-successful-git-branching-model/ gitFlow] documentation.
 
 === Consumer Workflow ===
 
@@ -63,7 +63,7 @@ To update the model with a new version, use the following command in the model f
 '''Update the stable model'''
  git pull
 
-[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] Note: Nothing is stopping you from modifying the model, you just cannot update the repository.  If you modify the model (by accident or purpose), you may want to check out a fresh version, as you may get merge conflicts otherwise.
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] Note: Nothing is stopping you from modifying the model, you just cannot update the repository.  If you modify the model (by accident or purpose), you may want to check out a fresh version, as you may get merge conflicts otherwise.
 
 === Producer Workflow ===
 
@@ -78,7 +78,19 @@ As master is checked out by default, producers can clone without specifying a br
 '''Check out the development repository as a committer'''
  git clone git@github.com:openETCS/modeling.git
 
+You can work, commit and push changes on this branch as you see fit, but please, don't break it on purpose. :-)
 
+==== Feature Branches ====
+
+It is recommended to work on a separate branch, if a modification is expected to take more than a day.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/alert.png]] Note that it's (almost) impossible to merge binary files.  Therefore, use feature branches only for text files.
+
+=== Build Master Workflow ===
+
+The build master is responsible for updating the ''stable'' branch such that it contains a model with certain quality criteria.
+
+[[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]] It is up to the modeling teams to define the quality criteria and is explicitly not listed here.  At a minimum, ''stable'' should not contain compile errors.
 
 To ensure that work takes place on the
   A consumer shall '''not''' commit model changes 
