@@ -19,4 +19,20 @@ As a modeler, I want to see the requirement(s) associated with a model element, 
 
 = WP4 V&V =
 
+= Continuous Integration Process =
 
+For the modeling and V&V teams it is important that the modeling repository contains only artifacts that compile without errors (at a minimum).  Due to the nature of the tools used (Scade Suite requiring expensive licenses), it is not possible to perform build automation within openETCS.
+
+Therefore, a lightweight, manual process is needed to ensure error-freeness in the repository. The following process is inspired by [gitFlow](http://nvie.com/posts/a-successful-git-branching-model/).
+
+One requirement is to impose as little inconveniences to the team as possible.  They are currently working on the master branch. We will keep it that way, even though gitFlow works differently.  In fact, the main change can be seen as a change in naming convention: (gitFlow)develop becomes (openETCS) master, and (gitFlow) master becomes (openETCS) stable.
+
+== High-Level process description ==
+
+1. Modellers work on master
+2. Optionally, they may use features branches that are merged into master upon completion
+3. On regular intervals (or as needed), the build master will merge the changes from master into stable.
+4. Once stable is stabelized, the adjustments are merged back into master.
+5. The stable model is tagged
+
+== Detailed process ==
