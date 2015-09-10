@@ -36,3 +36,5 @@ One requirement is to impose as little inconveniences to the team as possible.  
 # The stable model is tagged
 
 == Detailed process ==
+
+[[File:flow-overview.svg]]
