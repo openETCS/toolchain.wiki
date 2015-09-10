@@ -44,3 +44,19 @@ The following image depicts the process.  There are two mandatory branches, ''ma
 '''Consumers''' of content should use the ''stable'' branch, which is guaranteed to work, but may be outdated.
 
 [[https://raw.githubusercontent.com/openETCS/toolchain/master/T7.3/ModelingProcess/flow-overview.png]]
+
+=== Consumer Workflow ===
+
+A consumer is interested in always working on a stable model, even if it is slightly outdated.  To ensure that a consumer does not accidentally changes the branch, the model shall be used only read-only, by checking it out anonymously, as follows:
+
+ '''Initial Consumer Checkout'''
+ git clone https://github.com/openETCS/modeling.git
+
+To update the model with a new version, use the following command in the model folder:
+
+ '''Update the stable model'''
+ git pull
+
+  A consumer shall '''not''' commit model changes 
+
+== Modeler Workflow ==
