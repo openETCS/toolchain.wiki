@@ -111,22 +111,22 @@ This is also the right time to bump up version numbers, if desired.
 
 Once everything is as desired, the ''release'' branch can be merged into stable:
 
-''Merge into stable''
+'''Merge into stable'''
  git checkout master
  git merge --no-ff release
 
 It is recommended to create a tag (enter the correct version, of course):
 
-''Tag the release''
+'''Tag the release'''
  git tag -a v.2
 
 Last, the changes the buildmaster performed need to be merged back into the master branch:
 
-''Update master''
+'''Update master'''
  git checkout master
  git merge --no-ff release
 
 At this point, the release branch is not needed any more and can be deleted:
 
-''Delete Release''
-git branch -d release
+'''Delete Release'''
+ git branch -d release
