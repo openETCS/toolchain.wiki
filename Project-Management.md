@@ -1,5 +1,11 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (17-Sep-2015)
+
+* **Traceability:** Samares is now officially on board and started to work on traceability.  He will essentially pick up with the Traceability Architecture at the point where Cecille left off in December.
+* **US-Master-Branch-Error-Free:** We got one minor comment on the [first draft of the process](https://github.com/openETCS/toolchain/wiki/Process-Documentation#continuous-integration-process), see [#498](https://github.com/openETCS/toolchain/issues/498). If there are no further comments, then I guess we can close the issue.
+* **RMF-Release imminent:** Still just imminent.
+
 ## Weekly Activities (10-Sep-2015)
 
 * **RMF-Release imminent:** RMF is still not released, as the Eclipse release process requires a lot of diligence.  As soon as RMF 0.13.0 is released, openETCS will be updated.
