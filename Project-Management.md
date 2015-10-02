@@ -2,6 +2,12 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (25-Sep-2015)
 
+* **Scade-to-open:** Silvano will propose an outline for the report ([#500](https://github.com/openETCS/toolchain/issues/500))
+* **Traceability:** Raphael will report on the progress of Samares ([#471](https://github.com/openETCS/toolchain/issues/471)).
+* **Documentation:** Getting the documentation to a state where it is self-contained is now the focus of our work.
+
+## Weekly Activities (25-Sep-2015)
+
 * **Addressing open Backlog Issues:** WP7 currently has 6 backlog items which we need to address by the end of the project. This goes hand-in-hand with the following:
 * **Cleaning up Issue Tracker:** We started to clean up the WP7 issue tracker, to ensure that all important tasks are taken care of, before the project officially ends.  To that end, we may reassign issues and ask for your help to resolve them in a timely manner.
 * **Scade-to-open:** An important backlog item is the migration to an open scade alternative. We created a project plan [#500](https://github.com/openETCS/toolchain/issues/500)for Silvano to implement.
