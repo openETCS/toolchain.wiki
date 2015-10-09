@@ -1,6 +1,13 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-## Weekly Activities (25-Sep-2015)
+## Weekly Activities (09-Oct-2015)
+
+* **Scade-to-open:** Silvano made an initial proposal ([#500](https://github.com/openETCS/toolchain/issues/500#issuecomment-146350231)) and will execute it.  The first workshop took place Thursday.
+* **Traceability:** Raphael got started at this. WP7 members, please vote on [#501](https://github.com/openETCS/toolchain/issues/501), so that Raphael can get write access to the repository.
+* **RMF 0.13.0 released:** The new RMF has finally been released, we'll incorporate it into the toolchain soon.
+* **Papyrus Model incompatibilities:** David discovered that some SysML models cannot be opened with the openETCS toolchain, and that other models produce errors.  We should make sure that (1) for each model, we document the tool version (e.g. in a Readme in the same folder), and (2) that models that are supposed to work with the current tool actually work.
+
+## Weekly Activities (02-Oct-2015)
 
 * **Scade-to-open:** Silvano will propose an outline for the report ([#500](https://github.com/openETCS/toolchain/issues/500))
 * **Traceability:** Raphael will report on the progress of Samares ([#471](https://github.com/openETCS/toolchain/issues/471)).
