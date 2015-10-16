@@ -4,10 +4,10 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 * **US-User-Docu:** We will start with restructuring the WP7 Homepage
 * **US-Scade-to-Open:** Update from Silvano
-* **US-Traceability:** Raphael is still in the process of getting up to speed (and getting to terms with Latex). We are about to conclude the committer election process
+* **US-Traceability:** Raphael is still in the process of getting up to speed (and getting to terms with Latex). We are about to conclude the committer election process.
 * **US-Model-Validation:** Update Alexander (if any)
-* **US-Auto-Update:** Changed to "US-stable-CI
-
+* **US-Auto-Update:** We changed then name to "US-Toolchain-CI-Automation" to make it clearer what activities are required to achive this task.
+* **US-SysML-to-B-demonstration:** We will integrate Acceleo into the toolchain, so that David can continue on this one.
 
 ## Weekly Activities (09-Oct-2015)
 
