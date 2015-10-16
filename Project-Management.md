@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (16-Oct-2015)
+
+* **US-User-Docu:** We will start with restructuring the WP7 Homepage
+* **US-Scade-to-Open:** Update from Silvano
+* **US-Traceability:** Raphael is still in the process of getting up to speed (and getting to terms with Latex). We are about to conclude the committer election process
+* **US-Model-Validation:** Update Alexander (if any)
+* **US-Auto-Update:** Changed to "US-stable-CI
+
+
 ## Weekly Activities (09-Oct-2015)
 
 * **Scade-to-open:** Silvano made an initial proposal ([#500](https://github.com/openETCS/toolchain/issues/500#issuecomment-146350231)) and will execute it.  The first workshop took place Thursday.
