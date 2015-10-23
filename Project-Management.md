@@ -3,6 +3,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 ## Weekly Activities (23-Oct-2015)
 
 * **US-Scade-to-Open:** Silvano will publish a draft on Tuesday - we're looking for Reviewers.
+* **US-Traceability:** Raphael will try to join to telco. He is working with Marc, Silvano and Esterel to complete the Traceability Architecture.
 
 ## Weekly Activities (16-Oct-2015)
 
