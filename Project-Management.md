@@ -1,5 +1,12 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (30-Oct-2015)
+
+* **US-Traceability:** Raphael significantly revised and extended the [Traceability Architecture Document](https://github.com/openETCS/toolchain/raw/master/T7.3/TraceabilityArchitecture/oetc_WP7_traceability.pdf).  Please have a look at it. We will recruit reviewers on Friday, and Raphael will present his work next Thursday.
+* **US-Scade-to-Open:** Silvano has just been granted committer rights, so once his work is pushed, we can initiate a review of this work.
+* **US-Toolchain-CI-Automation:** We fixed the build system, which is now stable again.  The new build includes Acceleo and RMF 0.14.0.  We will perform a clean release next week.  In the meantime, the new build is available via [CloudBees](https://openetcs.ci.cloudbees.com/job/openETCS-tycho/)
+* **November Workshop:** I set up a [Wiki page for WP7](https://github.com/openETCS/ecosystem/wiki/WP7_Workshop_November_2015)
+
 ## Weekly Activities (23-Oct-2015)
 
 * **US-Scade-to-Open:** Silvano will publish a draft on Tuesday - we're looking for Reviewers.
