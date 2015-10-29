@@ -2,7 +2,7 @@ This page provides an overview of the project status of the openETCS toolchain w
 
 ## Weekly Activities (30-Oct-2015)
 
-* **US-Traceability:** Raphael significantly revised and extended the [Traceability Architecture Document](https://github.com/openETCS/toolchain/raw/master/T7.3/TraceabilityArchitecture/oetc_WP7_traceability.pdf).  Please have a look at it. We will recruit reviewers on Friday, and Raphael will present his work next Thursday.
+* **US-Traceability:** Raphael significantly revised and extended the [Traceability Architecture Document](https://github.com/openETCS/toolchain/raw/master/T7.3/TraceabilityArchitecture/oetc_WP7_traceability.pdf).  Please have a look at it. Unfortunately, he has to leave at 11:00, so he'll just miss the WP7 slot.  However, he will be present from 9:45 - 11:00 Therefore: Stakeholders (WP3, WP4), please take advantage of his presence during your sessions.
 * **US-Scade-to-Open:** Silvano has  just published his draft of the [Migration Scade to Open Alternative](https://github.com/openETCS/toolchain/raw/Scade2OpenReport/T7.3/MigrationScade2OpenAlternative/OpenETCS_MigrationScade2OpenAlternative.pdf).
 * **US-Toolchain-CI-Automation:** We fixed the build system, which is now stable again.  The new build includes Acceleo and RMF 0.14.0.  We will perform a clean release next week.  In the meantime, the new build is available via [CloudBees](https://openetcs.ci.cloudbees.com/job/openETCS-tycho/)
 * **November Workshop:** I set up a [Wiki page for WP7](https://github.com/openETCS/ecosystem/wiki/WP7_Workshop_November_2015)
