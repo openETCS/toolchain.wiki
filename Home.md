@@ -1,5 +1,6 @@
 This page is the entry point for all toolchain related information.  This represents openETCS **toochain work package** (WP7)
 
+* Next Event: [November Workshop](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-November-2015)
 * [Documentation](wiki/Documentation) - Handbook for users of the tool chain.
 * [Release notes](https://github.com/openETCS/toolchain/blob/master/tool/releasenote/releaseshistory.org) - allows you to track improvements.
 * [Release Process](https://github.com/openETCS/toolchain/wiki/Tool-chain-Release-Process) - Please follow it, Cecile is responsible.
