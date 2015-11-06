@@ -1,5 +1,12 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (6-Nov-2015)
+
+* **US-Traceability:** Review is currently tracked via [#506](https://github.com/openETCS/toolchain/issues/506) - please join the discussion.
+* **US-Scade-to-Open:** Review is currently tracked via [#505](https://github.com/openETCS/toolchain/issues/505) - please join the discussion.
+* **Workshop in Munich:** The main goal for the [Workshop](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-November-2015) is the collection and documentation of specific outcomes of WP7.  We will go through the list today.
+* **EclipseCon Europe & TdSE:** I presented openETCS there this week, the talk was well-received. Next week there will be another talk at TdSE.
+
 ## Weekly Activities (30-Oct-2015)
 
 * **US-Traceability:** Raphael significantly revised and extended the [Traceability Architecture Document](https://github.com/openETCS/toolchain/raw/master/T7.3/TraceabilityArchitecture/oetc_WP7_traceability.pdf).  Please have a look at it. Unfortunately, he has to leave at 11:00, so he'll just miss the WP7 slot.  However, he will be present from 9:45 - 11:00 Therefore: Stakeholders (WP3, WP4), please take advantage of his presence during your sessions.
