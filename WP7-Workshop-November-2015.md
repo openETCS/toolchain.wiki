@@ -7,7 +7,7 @@ The objective is to properly identify and document all outcomes of WP7.  This in
 # Deliverables
 
 * D7.1 - D7.4 have been delivered.
-* D7.5 still missing: 2Ecosystem Artefacts". This is just a summary of Terms, Committer Agreements, etc. and will be produced by Formal Mind.
+* D7.5 still missing: "Ecosystem Artefacts". This is just a summary of Terms, Committer Agreements, etc. and will be produced by Formal Mind.
 
 ## WP7 Outcomes
 
