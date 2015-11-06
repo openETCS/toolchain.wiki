@@ -9,7 +9,7 @@ The objective is to properly identify and document all outcomes of WP7.  This in
 * D7.1 - D7.4 have been delivered.
 * D7.5 still missing: "Ecosystem Artefacts". This is just a summary of Terms, Committer Agreements, etc. and will be produced by Formal Mind.
 
-## WP7 Outcomes
+# WP7 Outcomes
 
 These are the concrete outcomes of WP7:
 
@@ -32,4 +32,10 @@ For the ITEA presentation and WP7 website, I would like to have (1) one paragrap
   * Eclipse Safety Framework (All4Tec)
   * Bitwalker Data Dictionary (Uwe)
 
-  
+# Exploitation
+
+In the following, please create one Table per Exploitable Item.
+
+
+
+
