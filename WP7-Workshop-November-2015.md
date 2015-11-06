@@ -34,8 +34,21 @@ For the ITEA presentation and WP7 website, I would like to have (1) one paragrap
 
 # Exploitation
 
-In the following, please create one Table per Exploitable Item.
+In the following, please create one Table per exploitable item. WP7 partners, please add yourself to those blocks containing items you plan to exploit, and add new ones as necessary.
 
+## Word2ReqIF Converter
+
+Item | Description
+---: | ---
+**Provider:** | Formal Mind
+**Contact:** | Moritz Dorka
+**Main Features** | Converter specific to Subset26, to convert Word to ReqIF
+**Inputs:** | MS Word (only Subset-26)
+**Outputs:** | Requirements Interchange Format (ReqIF) archive
+**USP** | Produces atomic requirements; consumable by any RE-tool; unique, reproducible IDs
+**Integration Constraints:** | Java/Eclipse
+**Intended Users:** | Subset-26 authors and Subset-26 users (e.g. UNISYS)
+**Conditions for Reuse:** | EUPL
 
 
 
