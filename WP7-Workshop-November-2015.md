@@ -2,23 +2,34 @@ There will be a timeslot for WP7 at the [openETCS Workshop on November 23/24](ht
 
 # Objective
 
-* Ongoing Activities
-  
-* Prepare the Final ITEA Review
-* Ensure that WP7 is properly wrapped up by the end of the year.
+The objective is to properly identify and document all outcomes of WP7.  This information will be used for the itea review in December.
 
-## Final ITEA Review
+# Deliverables
 
-For the presentation, I would like to have one slide for every relevant backlog item. These are:
+* D7.1 - D7.4 have been delivered.
+* D7.5 still missing: 2Ecosystem Artefacts". This is just a summary of Terms, Committer Agreements, etc. and will be produced by Formal Mind.
 
+## WP7 Outcomes
+
+These are the concrete outcomes of WP7:
+
+For the ITEA presentation and WP7 website, I would like to have (1) one paragraph for every specific outcome and (2) a URL pointing to "more information".  Here are the outcomes - please let Michael know if anything is missing!
+
+  * openETCS Tool (Michael)
+  * openETCS Tool Build Infrastructure (Michael)
   * ERTMS Formal Specs (Stan)
-  * US-Traceability (Raphael)
-  * US-Scade-to-Open (Silvano)
-  * US-Model-Validation (Alexander)
-  * US-SysML-to-Scade  (Alexander)
-  * US-SysML-to-B (David)
-  * US-Subset-openETCS-Translation (Moritz/Michael)
-  * US-Test-Plan (Izaskun)
-  * US-Qualification-Plan (Izaskun)
-  * US-Model-Building-CI (Michael)
+  * Traceability Architecture (Raphael)
+  * Migration Roadmap Scade2Open (Silvano)
+  * Model-Validation (Alexander)
+  * SysML-to-Scade  (Alexander)
+  * SysML-to-B (David)
+  * Subset-openETCS-Translation (Moritz/Michael)
+  * Test-Plan (Izaskun)
+  * Qualification-Plan (Izaskun)
+  * Model-Building-CI (Michael)
+  * openETCS User Handbook (Izaskun)
+  * CI for Modeling (Marc/Ingo)
+  * Eclipse Safety Framework (All4Tec)
+  * Bitwalker Data Dictionary (Uwe)
+
   
