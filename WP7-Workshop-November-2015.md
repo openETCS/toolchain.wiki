@@ -25,12 +25,13 @@ For the ITEA presentation and WP7 website, I would like to have (1) one paragrap
   * SysML-to-B (David)
   * Subset-openETCS-Translation (Moritz/Michael)
   * Test-Plan (Izaskun)
-  * Qualification-Plan (Izaskun)
+  * Qualification-Plan (Izaskun, Stefan)
   * Model-Building-CI (Michael)
   * openETCS User Handbook (Izaskun)
   * CI for Modeling (Marc/Ingo)
   * Eclipse Safety Framework (All4Tec)
   * Bitwalker Data Dictionary (Uwe)
+  * Acceleo-based Code Generation (Stefan)
 
 # Exploitation
 
@@ -62,5 +63,19 @@ Item | Description
 **USP** | Model-based approach, allows graphical specification, highly customisable
 **Integration Constraints:** | Eclipse, SystemC, C++ Compiler
 **Intended Users:** | System designers (Cross-Domain)
+**Conditions for Reuse:** | EUPL
+
+## Qualification Plan
+
+Item | Description
+---: | ---
+**Provider:** | SQS, TWT
+**Contact:** | Izaskun de la Torre, Stefan Rieger
+**Main Features** | Qualification plan for the openETCS tool chain (taking into account EN 50128)
+**Inputs:** | openETCS Toolchain, EN 50128
+**Outputs:** | Qualification plan
+**USP** | Qualification necessary for industrial tool application
+**Integration Constraints:** | 
+**Intended Users:** | System designers, functional safety architects, tool certifiers
 **Conditions for Reuse:** | EUPL
 
