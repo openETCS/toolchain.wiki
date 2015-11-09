@@ -50,5 +50,17 @@ Item | Description
 **Intended Users:** | Subset-26 authors and Subset-26 users (e.g. UNISYS)
 **Conditions for Reuse:** | EUPL
 
+## Acceleo-based Code Generation
 
+Item | Description
+---: | ---
+**Provider:** | TWT
+**Contact:** | Stefan Rieger
+**Main Features** | Code generator prototype from SysML to SystemC for simulation
+**Inputs:** | SysML Block Diagrams and State Charts
+**Outputs:** | SystemC class structure and state machine template
+**USP** | Model-based approach, allows graphical specification, highly customisable
+**Integration Constraints:** | Eclipse, SystemC, C++ Compiler
+**Intended Users:** | System designers (Cross-Domain)
+**Conditions for Reuse:** | EUPL
 
