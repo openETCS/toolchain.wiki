@@ -51,6 +51,18 @@ Item | Description
 **Intended Users:** | Subset-26 authors and Subset-26 users (e.g. UNISYS)
 **Conditions for Reuse:** | EUPL
 
+
+Item | Description
+---: | ---
+**Provider:** | All4tec
+**Contact:** | Jonathan Dumont
+**Main Features** | Perfom safety analysis on SysML or UML like models
+**Inputs:** | UML models, from Papyrus, MagicDraw, etc.
+**Outputs:** | Reports (XML, HTML, PDF, DOC), Trees (OpenPSA)
+**USP** | Provides a unique set of tools that enable both modelling and analysis of safety concerns, and allows a first-class interactivity between design and safety assessment activities. As this approach is based on models, each time the system model evolves, a new safety analysis can be done on the modified parts, and keeps the previous analysis on each unchanged component. This represents an important time-saving.
+**Integration Constraints:** | Java/Eclipse RCP
+**Intended Users:** | All companies needing MBSA (Model Based Safety Analysis)
+**Conditions for Reuse:** | EPL (Eclipse Public Licence)
 ## Acceleo-based Code Generation
 
 Item | Description
