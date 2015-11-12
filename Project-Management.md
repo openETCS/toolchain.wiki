@@ -1,5 +1,12 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (11-Nov-2015)
+
+* **US-Traceability:** We reached the end of the review and should decide whether the document is considered complete or needs more work [#506](https://github.com/openETCS/toolchain/issues/506).
+* **US-Scade-to-Open:** We reached the end of the review and should decide whether the document is considered complete or needs more work [#505](https://github.com/openETCS/toolchain/issues/505)
+* **Workshop in Munich:** Please provide your information for exploitation on the [Workshop Wiki](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-November-2015).
+* **TdSE:** Moritz and I presented the ReqIF-Work of openETCS at TdSE (German Systems Engineering Day, organized by the German chapter of Incose), which was well-received.
+
 ## Weekly Activities (6-Nov-2015)
 
 * **US-Traceability:** Review is currently tracked via [#506](https://github.com/openETCS/toolchain/issues/506) - please join the discussion.
