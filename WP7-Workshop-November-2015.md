@@ -20,6 +20,17 @@ For the ITEA presentation and WP7 website, I would like to have (1) one paragrap
   * ERTMS Formal Specs (Stan)
   * Traceability Architecture (Raphael)
   * Migration Roadmap Scade2Open (Silvano)
+
+   (1) description: We have evaluated possible scenarios for migrating the openETCS OBU
+model, currently developed using the proprietary Scade language, to an
+open format. This work is based on an analysis of the current modeling
+choices and the available export formats supported by the Scade
+toolsuite. The most promising scenario relies on an integration of
+behavioral description blocks inside the openETCS SysML architectural
+model.
+
+   (2) URL: [Scade2Open deliverable](https://github.com/openETCS/toolchain/blob/master/T7.3/MigrationScade2OpenAlternative/OpenETCS_MigrationScade2OpenAlternative.pdf)
+
   * Model-Validation (Alexander)
   * SysML-to-Scade  (Alexander)
   * SysML-to-B (David)
@@ -91,4 +102,3 @@ Item | Description
 **Integration Constraints:** | 
 **Intended Users:** | System designers, functional safety architects, tool certifiers
 **Conditions for Reuse:** | EUPL
-
