@@ -17,7 +17,14 @@ For the ITEA presentation and WP7 website, I would like to have (1) one paragrap
 
   * openETCS Tool (Michael)
   * openETCS Tool Build Infrastructure (Michael)
-  * ERTMS Formal Specs (Stan)
+  * ERTMSFormalSpecs (Stan)
+
+   (1) description: ERTMSFormalSpecs provides an open-source domain-specific language, designed to express the ERTMS specification in a concise and verifiable formal representation. It is understandable by domain specialists while retaining the ability to be translated to executable representations by fully automated means.
+
+As of today, ERTMSFormalSpecs is in commercial use by two customers: the ERTMS Users Group (see http://www.railwaygazette.com/news/infrastructure/single-view/view/ertms-user-group-adopts-formal-specifications-tool.html) and ThalesGroup (see http://www.railwaygazette.com/news/technology/single-view/view/thales-adopts-open-source-ertms-testing-tool.html). Both these customers use ERTMSFormalSpecs to get a boost in their ERTMS implementation projects.
+
+   (2) URL: https://www.ertmssolutions.com/products/ertmsformalspecs-open-source/ and https://github.com/ERTMSSolutions/ERTMSFormalSpecs
+
   * Traceability Architecture (Raphael)
   * Migration Roadmap Scade2Open (Silvano)
 
