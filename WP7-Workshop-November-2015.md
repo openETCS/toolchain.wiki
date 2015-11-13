@@ -102,3 +102,17 @@ Item | Description
 **Integration Constraints:** | 
 **Intended Users:** | System designers, functional safety architects, tool certifiers
 **Conditions for Reuse:** | EUPL
+
+## SysML to Time Petri Net translator
+
+Item | Description
+---: | ---
+**Provider:** | LAAS-CNRS, INPT
+**Contact:** | Silvano Dal Zilio
+**Main Features** | generation of time Petri Net models from SysML Activity Diagram for Model-Checking
+**Inputs:** | SysML Activity Diagrams
+**Outputs:** | Petri Net using the syntax of the Tina tool (export to other model-checking tools is possible)
+**USP** | Formal verification of SysML model with behavioral information that takes into account both timing-information and operation on structured data
+**Integration Constraints:** | Eclipse
+**Intended Users:** | functional safety architects
+**Conditions for Reuse:** | EUPL
