@@ -123,3 +123,17 @@ Item | Description
 **Integration Constraints:** | Eclipse
 **Intended Users:** | functional safety architects
 **Conditions for Reuse:** | EUPL
+
+## SysML to B Translator
+
+Item | Description
+---: | ---
+**Provider:** | MERCE
+**Contact:** | David Mentré
+**Main Features** | Generation of B project blueprint from SysML diagrams (structure, not behavior)
+**Inputs:** | SysML Block Diagrams (BDD, IBD) + Formal Annotation
+**Outputs:** | B project (including formal annotations)
+**USP** | Easier linking between system architects (not having a formal background) and safety critical software architects willing to use B Method for building the safety critical part of the software. Also application of Model Based Engineering approach.
+**Integration Constraints:** | Eclipse
+**Intended Users:** | Safety critical software architects
+**Conditions for Reuse:** | EUPL
