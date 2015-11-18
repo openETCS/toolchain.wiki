@@ -16,6 +16,7 @@ These are the concrete outcomes of WP7:
 For the ITEA presentation and WP7 website, I would like to have (1) one paragraph for every specific outcome and (2) a URL pointing to "more information".  Here are the outcomes - please let Michael know if anything is missing!
 
   * openETCS Tool (Michael)
+  * openETCS Tool Documentation (Michael/Izaskun)
   * openETCS Tool Build Infrastructure (Michael)
   * ERTMSFormalSpecs (Stan)
 
