@@ -1,5 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (19-Nov-2015)
+
+* **US-Traceability:** So far, the review has been extremely constructive.  There are still open review results pending, but we expect to close the review soon [#506](https://github.com/openETCS/toolchain/issues/506).
+* **US-Scade-to-Open:** Silvano published a new version a week ago, taking into account all review comments. We will decide on Friday on whether we can conclude the review [#505](https://github.com/openETCS/toolchain/issues/505).
+* **Workshop in Munich:** Thank you for your contribution to the [Workshop Wiki](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-November-2015). **Important:** At the workshop, we will decide on the demo regime for the final ITEA review. If you are interested in presenting a demo, but won't attend the workshop, let me know asap.
+* **D7.5:** We started work on the last open deliverable, D7.5, "Ecosystem Artefacts".  This was originally the responsiblity of EclipseSource, but since they dropped out of the project early, Formal Mind will provide it. We will start the review shortly and need reviewers.
+* **Issue Tracker:** Our goal is to have all open issues closed by the end of the project.  Please review issues that are assigned to you and resolve them.
+* **Missing activities:** I believe we are on top of all of our responsibilities.  Please let me know asap if you feel that we missed something.
+
 ## Weekly Activities (11-Nov-2015)
 
 * **US-Traceability:** We reached the end of the review and should decide whether the document is considered complete or needs more work [#506](https://github.com/openETCS/toolchain/issues/506).
