@@ -210,22 +210,23 @@ First step is to import .ReqIF requirements stored and managed by ProR (in the f
 
 * Then go to  « Requirement sources view »  and create ReqIF requirement source for each Subset026 chapter .ReqIF file by following next steps:
 ** Create .ReqIF requirement source (for example for chapter 3):
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/CreationOfReqIFRequirementSource.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/CreationOfReqIFRequirementSource.png]]
+
 
 ** Fill requirement source data (first page)
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/FillRequirementSourceData.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/FillRequirementSourceData.png]]
 
 ** Do the mapping between .ReqIF file and ReqCyle custom requirement data model for openETCS
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-1.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-1.png]]
 
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-2.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-2.png]]
 
 === Visualization of SRS Subset026 requirements in ReqCycle ===
 Now you can see the requirements in ReqCycle (for instance Chapter 4):
 
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/LoadRequirementSource.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/LoadRequirementSource.png]]
 
-[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/RequirementViewOpenWithChapter4.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/RequirementViewOpenWithChapter4.png]]
 
 === Import of SysML architecture model in tool chain workspace ===
 Then create another Eclipse general project for model
