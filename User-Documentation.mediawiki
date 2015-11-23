@@ -62,7 +62,7 @@ Requirements are managed with [http://eclipse.org/rmf/ Eclipse RMF].  Please che
 * [https://wiki.eclipse.org/RMF/User_Guide/Tutorial#Create_the_Model Tutorial]
 * Note that the RMF documentation is included in the built-in Help of openETCS.
 
-== Tracing Requirements and SysML Models ==
+== Tracing Requirements and SysML Models with ProR ==
 
 The Tracing Features allow the linking of *ProR Requirements* and *SysML Model Elements*.  This is realized within the requirements model by using the internal links (SpecRelations) and requirements that act as proxies to the SysML Model element.  Note that both, links and proxies, can be extended with additional attributes.
 
@@ -210,6 +210,21 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/plugin-documentation/path.png]]
 
 Finally, push Save button to save the job and its settings.
+
+== Tracing Requirements and SysML Models with ReqCycle ==
+This section mainly concerns verification of openETCS architecture expressed in SysML through Scade System.
+
+=== Overview of approach ===
+Scade System tool is used in OpenETCS project to design SysML architecture model. The format of produced model is compliant with open source Eclipse Papyrus and it is therefore possible to read SysML architecture model with Papyrus.
+ReqCycle solution, an open source solution dedicated to support traceability that is hosted by PolarSys industrial working group of Eclipse foundation, can create traceability links with Papyrus models natively. 
+ReqCycle project is defined here: [[https://www.polarsys.org/projects/polarsys.reqcycle]]
+So it is a quite simple solution with no additional development and only user level configuration.
+
+=== ReqCycle installation ===
+For openETCS tool chain, Eclipse distribution is Luna. 
+ReqCycle 0.8.0 for Luna can be installed from tutorial available here: [[https://polarsys.org/wiki/Installation_guide]]
+
+But openETCS needs some fixes more recent than 0.8.0. So after installation of 0.8.0 there is an additional installation step with upgrade to openETCS ReqCycle update site available here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCS-ReqCycle-updatesite-0.8.0-Luna.zip]]
 
 = Advanced Tasks =
 == SysML to B transformation ==
