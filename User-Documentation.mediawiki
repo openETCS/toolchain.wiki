@@ -264,20 +264,20 @@ When you created all necessary trace links for a given requirement, you can set 
 * open "properties" view (window>show view>... choose "properties view if not already open)
 * go to "fully covered" attribute and select "true" in the combo box. By default, value is "false".
 
-[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/UpdateRequirementCoverage.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/UpdateRequirementCoverage.png]]
 
 === export traceability links to .CSV format ===
 You can export all requirements and traceability links from File>export>Reqcycle>Xls and csv
 
-[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-1.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/ExportTraceability-1.png]]
 
-[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-2.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/ExportTraceability-2.png]]
 
-[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-3.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/ExportTraceability-3.png]]
 
 Then you get some CSV file that can be open with Excel. Here is an illustration of result with two links:
 
-[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/IllustrationOfCSVExport.png]]
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/IllustrationOfCSVExport.png]]
 
 
 
