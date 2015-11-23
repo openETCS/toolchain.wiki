@@ -229,8 +229,49 @@ Now you can see the requirements in ReqCycle (for instance Chapter 4):
 [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/RequirementViewOpenWithChapter4.png]]
 
 === Import of SysML architecture model in tool chain workspace ===
-Then create another Eclipse general project for model
-Import (or copy/paste) SysML model files
+* Then create another Eclipse general project for model
+* Import (or copy/paste) SysML model files from OpenETCS_EVC model.
+* Load ETCS papyrus SysML model (in project explorer view, double click on openETCS_EVC element with Papyrus icon) 
+* click « cancel » on the first popup windows that is displayed about missing profiles (we do not care of missing Scade profiles for now)
+
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/CancelMissingProfilesPopup.png]]
+
+=== Create traceability links ===
+You can use drag and drop between one requirement (from requirement view) and one model element (from model explorer view):
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/CreateTraceLinkWithDnD.png]]
+
+You can also use the traceability creator view:
+* select source, 
+* click "+" icon at the right of source area
+* select target
+* click "+" at the right of target area
+* click arrow button to display possible links: only "ArchitectureVerification" is defined, so click on it.
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/CreateTraceLinkWithTraceabilityCreator.png]]
+
+=== Visualize and manage traceability links ===
+You can see all links created (and captured) from Traceability table view and can filter links by a string:
+
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/TraceabilityTable.png]]
+
+You can also remove some links from this table. Removal of links can only be done by end user from traceability table in « transverse links » mode
+* Click « transverse links » button and select the Eclipse project that contains SysML model: it contains the traceability file (hidden file).
+* Right click on link to delete, a popup menu shows, from which you can delete the links.
+
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/deleteLink.png]]
+
+=== update requirement coverage ===
+When you created all necessary trace links for a given requirement, you can set the coverage requirement attribute. * select the concerned requirement from requirement view
+* open "properties" view (window>show view>... choose "properties view if not already open)
+* go to "fully covered" attribute and select "true" in the combo box. By default, value is "false".
+
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/UpdateRequirementCoverage.png]]
+
+=== export traceability links to .CSV format ===
+You can export all requirements and traceability links from File>export>Reqcycle>Xls and csv
+
+ExportTraceability-1.png
+
+ExportTraceability-2.png
 
 
 
