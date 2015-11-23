@@ -269,10 +269,15 @@ When you created all necessary trace links for a given requirement, you can set 
 === export traceability links to .CSV format ===
 You can export all requirements and traceability links from File>export>Reqcycle>Xls and csv
 
-ExportTraceability-1.png
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-1.png]]
 
-ExportTraceability-2.png
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-2.png]]
 
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/ExportTraceability-3.png]]
+
+Then you get some CSV file that can be open with Excel. Here is an illustration of result with two links:
+
+[[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/IllustrationOfCSVExport.png]]
 
 
 
