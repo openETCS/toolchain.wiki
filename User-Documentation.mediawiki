@@ -180,6 +180,50 @@ ReqCycle 0.8.0 for Luna can be installed from tutorial available here: [[https:/
 
 But openETCS needs some fixes more recent than 0.8.0. So after installation of 0.8.0 there is an additional installation step with upgrade to openETCS ReqCycle update site available here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCS-ReqCycle-updatesite-0.8.0-Luna.zip]]
 
+=== Setup of ReqCycle configuration for OpenETCS ===
+There is a predefined configuration for openETCS that can be downloaded here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCSReqcycle-conf.zip]]
+Note: you can also define your own configuration after following ReqCycle full tutorial available here: 
+[[https://polarsys.org/wiki/Model_Based_System_Engineering_tutorial_with_ATM_system]]
+
+If you use predefined openETCS configuration, please follow the next steps:
+In openETCS tool chain, switch to ReqCycle perspective. Go to « ReqCycle » top menu and select « initialize configuration ».  A popup is displayed.
+Say OK and select « openETCSReqCycle-Conf.zip » (from directory where you downloaded file previously).
+Restart tool chain (menu "File>restart"), that’s it
+
+Now you can go to menu "windows>preferences" and jump to ReqCycle preferences. You will see that there is a custom requirement data model with one requirement type "SRSRequirement" with some custom attributes including "kind", "implement" (like in .ReqIF files) and also "fullyCovered" to manage requirement coverage by architecture (partial or full).
+In "traceability types" you will see one relation defined: "ArchitectureVerification" that takes a requirement as source and a model element as target.
+
+=== Import of .ReqIF SRS Subset026 requirements in ReqCycle ===
+ReqCycle has to know requirements before it can support creation of traceability links to them.
+First step is to import .ReqIF requirements stored and managed by ProR (in the future ReqCycle will have the capabilities to reference those requirements. For now, an import with copy is necessary).
+
+In openETCS tool chain, create a new Eclipse general project called "Reference Requirements" and import .ReqIF files, either with "import" contextual command from selected project, else by copy/paste of .reqIF files.
+
+Then go to  « Requirement sources view »  and create ReqIF requirement source for each Subset026 chapter .ReqIF file by following next steps:
+1. Create .ReqIF requirement source (for example for chapter 3):
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/CreationOfReqIFRequirementSource.png]]
+
+2.Fill requirement source data (first page)
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/FillRequirementSourceData.png]]
+
+3. Do the mapping between .ReqIF file and ReqCyle custom requirement data model for openETCS
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-1.png]]
+
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/DoImportMapping-2.png]]
+
+=== Visualization of SRS Subset026 requirements in ReqCycle ===
+Now you can see the requirements in ReqCycle (for instance Chapter 4):
+
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/LoadRequirementSource.png]]
+
+[[https://github.com/openETCS/toolchain/tree/master/T7.3/TraceabilityArchitecture/reqCycleUse/RequirementViewOpenWithChapter4.png]]
+
+=== Import of SysML architecture model in tool chain workspace ===
+Then create another Eclipse general project for model
+Import (or copy/paste) SysML model files
+
+
+
 
 == Generating Documentation ==
 Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of HTML files) and PDF documentation from toolchain repository.
