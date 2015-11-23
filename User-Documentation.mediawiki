@@ -170,8 +170,10 @@ This section mainly concerns verification of openETCS architecture expressed in 
 
 === Overview of approach ===
 Scade System tool is used in OpenETCS project to design SysML architecture model. The format of produced model is compliant with open source Eclipse Papyrus and it is therefore possible to read SysML architecture model with Papyrus.
+
 ReqCycle solution, an open source solution dedicated to support traceability that is hosted by PolarSys industrial working group of Eclipse foundation, can create traceability links with Papyrus models natively. 
 ReqCycle project is defined here: [[https://www.polarsys.org/projects/polarsys.reqcycle]]
+
 So it is a quite simple solution with no additional development and only user level configuration.
 
 === ReqCycle installation ===
