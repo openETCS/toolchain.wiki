@@ -124,13 +124,13 @@ Traces are established with Drag&Drop from the Papyrus '''Model Explorer''' to t
 * The original spec was asking for a change tracking mechanism.  This, too, will be available as part of Toolsprint 7.  In fact, this will be realized with the existing [http://formalmind.com/en/blog/integrating-requirements-and-models suspect link plugin].  Due to a pending ProR release, this is not available yet.
 * Help improving the documentation by adding more information here.
 
-== Suspect Links ==
+=== Suspect Links ===
 
 This features allows traces to be flagged, if source or target of that link has changed.  Currently, this works for all links within requirements, as well as for links between requirements and SysML model elements (created with the [[User-Documentation#Tracing_Requirements_and_SysML_Models|tracing feature]].
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]] For now, you need to explicitly install this feature, as described [[Installation#Installing_ProR_Essentials|above]].
 
-=== Configuration ===
+==== Configuration ====
 
 The feature needs to be configured only once as follows:
 
@@ -154,7 +154,7 @@ The feature needs to be configured only once as follows:
 ** '''Target Status''' - the attribute of the flag that indicates that the target changed.
 * This completes the configuration.
 
-=== Use ===
+==== Use ====
 
 The use is simple: 
 
@@ -164,6 +164,22 @@ The use is simple:
 * If you link to a an element that is not a requirement (e.g. a SysML model element), you need to save the model for the flag to be set.
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/lamp.png]]  Tip: Typically, you see the flag only in the properties view.  But of course you can add the corresponding flags ('''SourceChanged''' and '''TargetChanged''') to your Specification View as well, giving you a quick overview of changes, if you expand the links.
+
+== Tracing Requirements and SysML Models with ReqCycle ==
+This section mainly concerns verification of openETCS architecture expressed in SysML through Scade System.
+
+=== Overview of approach ===
+Scade System tool is used in OpenETCS project to design SysML architecture model. The format of produced model is compliant with open source Eclipse Papyrus and it is therefore possible to read SysML architecture model with Papyrus.
+ReqCycle solution, an open source solution dedicated to support traceability that is hosted by PolarSys industrial working group of Eclipse foundation, can create traceability links with Papyrus models natively. 
+ReqCycle project is defined here: [[https://www.polarsys.org/projects/polarsys.reqcycle]]
+So it is a quite simple solution with no additional development and only user level configuration.
+
+=== ReqCycle installation ===
+For openETCS tool chain, Eclipse distribution is Luna. 
+ReqCycle 0.8.0 for Luna can be installed from tutorial available here: [[https://polarsys.org/wiki/Installation_guide]]
+
+But openETCS needs some fixes more recent than 0.8.0. So after installation of 0.8.0 there is an additional installation step with upgrade to openETCS ReqCycle update site available here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCS-ReqCycle-updatesite-0.8.0-Luna.zip]]
+
 
 == Generating Documentation ==
 Eclipse toolchain plug-in generates Eclipse Help documentation (a hierarchy of HTML files) and PDF documentation from toolchain repository.
@@ -211,20 +227,7 @@ C:\openETCS-win32_32\plugins\org.openetcs.toolchain
 
 Finally, push Save button to save the job and its settings.
 
-== Tracing Requirements and SysML Models with ReqCycle ==
-This section mainly concerns verification of openETCS architecture expressed in SysML through Scade System.
 
-=== Overview of approach ===
-Scade System tool is used in OpenETCS project to design SysML architecture model. The format of produced model is compliant with open source Eclipse Papyrus and it is therefore possible to read SysML architecture model with Papyrus.
-ReqCycle solution, an open source solution dedicated to support traceability that is hosted by PolarSys industrial working group of Eclipse foundation, can create traceability links with Papyrus models natively. 
-ReqCycle project is defined here: [[https://www.polarsys.org/projects/polarsys.reqcycle]]
-So it is a quite simple solution with no additional development and only user level configuration.
-
-=== ReqCycle installation ===
-For openETCS tool chain, Eclipse distribution is Luna. 
-ReqCycle 0.8.0 for Luna can be installed from tutorial available here: [[https://polarsys.org/wiki/Installation_guide]]
-
-But openETCS needs some fixes more recent than 0.8.0. So after installation of 0.8.0 there is an additional installation step with upgrade to openETCS ReqCycle update site available here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCS-ReqCycle-updatesite-0.8.0-Luna.zip]]
 
 = Advanced Tasks =
 == SysML to B transformation ==
