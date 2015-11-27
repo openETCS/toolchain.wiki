@@ -30,11 +30,3 @@ If the bug is related to a tool that is developed outside openETCS project:
 = Eclipse Basics =
 
 There is plenty of good information about Eclipse available. The first place to consult is the Help system that is part of Eclipse. You can access it via Help | Help Contents.
-
-== TODO Projects in Eclipse ==
-
--> TODO Address #12 from modeling repository here
-
-== Workspaces in Eclipse ==
-
-= Tutorial =
