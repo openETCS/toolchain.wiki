@@ -39,7 +39,10 @@ The list of the current integrated plugin and feature are the following:
 
 == Git Version Control ==
 [https://github.com/openETCS/toolchain/wiki/Introduction-to-Git]
-== TODO Modeling Blocks (SysML) ==
+
+== Modeling Blocks (SysML) ==
+
+WP3 imposes some restrictions on the use of SysML. Please consult the [Modeling Repository](https://github.com/openETCS/modeling/wiki) for more information.
 
 == Data Dictionary ==
 
