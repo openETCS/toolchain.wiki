@@ -1,19 +1,19 @@
-= TODO Toolchain basics =
-== TODO Elements ==
-the idea behind this requirements is to find a first reference to enter the tool chain. Like in short reference sheets or FAQs within this reference the elements which are of current interest (meaning which are to be touched in future use/ development) could have a short description to enable the partners to collaborate effectively within the tool chain.
+= Toolchain basics =
 
-One example could be listing for a plugin:
-* Path it resides in
-* Short description of usage/ functionality
-* Definition of data for input
-* Definition of data for output
-* Elements of current interest:
-** here a list of parameters could reside
-** definition of API for other modules
-** naming other elements/ functionality which are expected to be touched
-Including their internal data structure in case they are foreseen for use by the following tool chain
+As the toolchain is based on existing components, we will not describe them in detail here.  Rather, we provide a brief overview on how they play together:
 
-== Bug report ==
+== Eclipse ==
+
+There is plenty of good information about Eclipse available. The first place to consult is the Help system that is part of Eclipse. You can access it via Help | Help Contents.
+
+== Retrieving the model from gitHub ==
+
+The actual model is stored on the [Modeling Repository](https://github.com/openETCS/modeling). You can import directly by using the git import wizard (File | Import...). You need the following Repository URL:
+
+https://github.com/openETCS/modeling.git
+
+== Bug reports ==
+
 Bug should be reported at this address: https://github.com/openETCS/toolchain/issues.
 * Create a new issue: Just click on the new issue button
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/bug-report/new_issue.png]]
@@ -26,7 +26,3 @@ If the bug is related to a tool that is developed outside openETCS project:
 * A toolchain contributor/openETCs tool chain manager will assign this issue
 * The assignee should forward the issue to the corresponding project 
 * The assignee should put a link in the bug report issue.
-
-= Eclipse Basics =
-
-There is plenty of good information about Eclipse available. The first place to consult is the Help system that is part of Eclipse. You can access it via Help | Help Contents.
