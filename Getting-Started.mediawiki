@@ -27,7 +27,9 @@ If the bug is related to a tool that is developed outside openETCS project:
 * The assignee should forward the issue to the corresponding project 
 * The assignee should put a link in the bug report issue.
 
-= TODO Eclipse Basics =
+= Eclipse Basics =
+
+There is plenty of good information about Eclipse available. The first place to consult is the Help system that is part of Eclipse. You can access it via Help | Help Contents.
 
 == TODO Projects in Eclipse ==
 
