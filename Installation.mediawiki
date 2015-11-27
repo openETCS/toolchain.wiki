@@ -32,4 +32,6 @@ Here are the steps:
 * Follow the installation wizard.
 * The use of the feature is explained further down.
 
-= TODO Upgrade procedure =
+= Upgrade procedure =
+
+At this point, there is no automatic upgrade. Therefore, you need to download new versions from openETCS.org. You can simply extract the new archive over the old one.
