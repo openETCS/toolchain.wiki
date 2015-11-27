@@ -35,5 +35,5 @@ You can use the following icons:
 
 This section lists important terms, relevant to the toolchain:
 
-* **ReqIF** - Requirements Interchange Format, the standard used for storing requirements in openETCS
-* **SysML** - Modeling Language for systems, used by the modeling team
+* '''ReqIF''' - Requirements Interchange Format, the standard used for storing requirements in openETCS
+* '''SysML''' - Modeling Language for systems, used by the modeling team
