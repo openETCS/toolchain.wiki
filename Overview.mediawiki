@@ -31,4 +31,9 @@ You can use the following icons:
 
 [[https://raw.github.com/openETCS/toolchain/master/tool/documentation-artwork/icons/flag.png]]  Things that are flagged for later, e.g. marking things that will be implemented shortly
 
-= TODO License =
+= Terminology =
+
+This section lists important terms, relevant to the toolchain:
+
+* **ReqIF** - Requirements Interchange Format, the standard used for storing requirements in openETCS
+* **SysML** - Modeling Language for systems, used by the modeling team
