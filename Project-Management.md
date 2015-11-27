@@ -1,7 +1,14 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
-## Weekly Activities (19-Nov-2015)
+## Weekly Activities (27-Nov-2015)
+* **US-Traceability:** Review has been concluded, thank you for everybody involved!
+* **US-Scade-to-Open:** Review has been concluded, thank you for everybody involved!
+* **Workshop Munich:** At the workshop in Munich, we revised the slides for the final workshop and decided on a demo scenario.  More information will follow soon.
+* **ReqCycle bug resolved:** David discovered a bug in ReqCycle, which was resolved with the help of Raphael.
+* **New Nightly Build:** We included ReqCycle in openETCS, and we added the RT Tester GUI, which was accidentally dropped from the build.  The latest is on CloudBees, we will perform a proper release soon.
+* **D7.5 Released:** As we got no further review comments and the once found have been incorporated, we release D7.5 today.
 
+## Weekly Activities (19-Nov-2015)
 * **US-Traceability:** So far, the review has been extremely constructive.  There are still open review results pending, but we expect to close the review soon [#506](https://github.com/openETCS/toolchain/issues/506).
 * **US-Scade-to-Open:** Silvano published a new version a week ago, taking into account all review comments. We will decide on Friday on whether we can conclude the review [#505](https://github.com/openETCS/toolchain/issues/505).
 * **Workshop in Munich:** Thank you for your contribution to the [Workshop Wiki](https://github.com/openETCS/toolchain/wiki/WP7-Workshop-November-2015). **Important:** At the workshop, we will decide on the demo regime for the final ITEA review. If you are interested in presenting a demo, but won't attend the workshop, let me know asap.
