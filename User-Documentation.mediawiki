@@ -180,11 +180,7 @@ ReqCycle project is defined here: [[https://www.polarsys.org/projects/polarsys.r
 So it is a quite simple solution with no additional development and only user level configuration.
 
 === ReqCycle installation ===
-For openETCS tool chain, Eclipse distribution is Luna. 
-
-ReqCycle 0.8.0 for Luna can be installed from tutorial available here: [[https://polarsys.org/wiki/Installation_guide]]
-
-But openETCS needs some fixes more recent than 0.8.0. So after installation of 0.8.0 there is an additional installation step with upgrade to openETCS ReqCycle update site available here: [[https://github.com/openETCS/toolchain/raw/master/tool/reqcycle-update-site-0.8.0]]
+ReqCycle 0.8.1 for Luna is integrated in OpenETCS tool chain and is therefore available when you install the tool chain.
 
 === Setup of ReqCycle configuration for OpenETCS ===
 There is a predefined configuration for openETCS that can be downloaded here: [[https://github.com/openETCS/toolchain/blob/master/T7.3/TraceabilityArchitecture/reqCycleUse/openETCSReqcycle-conf.zip]]
