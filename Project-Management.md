@@ -1,5 +1,13 @@
 This page provides an overview of the project status of the openETCS toolchain workpackage.  In particular, there will be one section for each sprint.  New sprints are added on top.
 
+## Weekly Activities (04-Dec-2015)
+
+* **Itea Slides:** The slides for the final review have been uploaded. @all, plese [review them](https://github.com/openETCS/toolchain/raw/master/itea_Reviews/2015/openetcs-review-final-wp7.pdf).
+* **Demo Script:** I created [#512](https://github.com/openETCS/toolchain/issues/512) for the demo script. Please help to complete it.
+* **WP7 artefacts:** We created a list on our [wiki entry page](https://github.com/openETCS/toolchain/wiki#workpackage-artefacts). All committers, please review and add missing artefacts.
+* **Product Backlog:** We will shortly close three WP7-related backlog items, US-Traceability, US-Scade-to-Open and US-Toolchain-CI-Automation. Please speak up if there is a reason not to do this.
+* **Closing open issues:** We're in the process of resolving open issues - there are just [5 left](https://github.com/openETCS/toolchain/issues). Please help by reviewing and closing your issues.
+
 ## Weekly Activities (27-Nov-2015)
 * **US-Traceability:** Review has been concluded, thank you for everybody involved!
 * **US-Scade-to-Open:** Review has been concluded, thank you for everybody involved!
