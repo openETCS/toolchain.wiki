@@ -62,7 +62,7 @@ The scope of a single requirement ID is a paragraph of text. Requirement IDs are
 
 How to?
 Let us take an example:
-[https://cloud.githubusercontent.com/assets/26249/4934025/6d0831a2-659d-11e4-9d93-5d8fb7082c5f.png]
+[[https://cloud.githubusercontent.com/assets/26249/4934025/6d0831a2-659d-11e4-9d93-5d8fb7082c5f.png]]
 Suppose we want to identify the fifth paragraph in the above example i.e
 
 1.Find the current running number of the baseList. That is the list which includes the chapter number. In this example this number equals 3.5.3.7. This is our initial ID.
