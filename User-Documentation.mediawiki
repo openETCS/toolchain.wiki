@@ -63,15 +63,15 @@ The scope of a single requirement ID is a paragraph of text. Requirement IDs are
 How to?
 Let us take an example:
 [[https://cloud.githubusercontent.com/assets/26249/4934025/6d0831a2-659d-11e4-9d93-5d8fb7082c5f.png]]
-Suppose we want to identify the fifth paragraph in the above example i.e
+
+Suppose we want to identify the fifth paragraph in the above example i.e ("End Of Mission is performed").
 
 1.Find the current running number of the baseList. That is the list which includes the chapter number. In this example this number equals 3.5.3.7. This is our initial ID.
-Count the number of paragraphs in this list item starting with 1 and append this number in square brackets to the ID if it is greater than 1.
+2. Count the number of paragraphs in this list item starting with 1 and append this number in square brackets to the ID if it is greater than 1.
 Note: For the first iteration in the example there is only one such paragraph (If the establishment...). Hence, we do not append anything. In the second iteration there are two such paragraphs (The on-board shall... + If this request is not...). Hence, the second one will receive an [2] appendix.
 Until you arrived at your target paragraph: Append any running number of sublists and remove leading or trailing characters (such as braces). If the current sublist is bulleted then the level string always becomes [*][n](with n being the running number of that bullet starting at 1). Prefix this new level with a dot (.) and append it to the ID.
 Note: a) is the identifier of one such sublist item. The trailing brace will be removed. The bullet points form another (less significant) sublist.
-Do step 3.
-Do step 4 or break.
+
 This will result in the following requirement ID:
 
 3.5.3.7.a[2].[*][2]
